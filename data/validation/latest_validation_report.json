@@ -1,31 +1,13 @@
 {
-  "validation_timestamp": "2026-05-22T23:23:01.355216Z",
+  "validation_timestamp": "2026-05-22T23:34:32.222511Z",
   "data_root": "F:\\Script-Projects\\ais-rts\\data",
   "summary": {
     "total_errors": 0,
-    "total_warnings": 66,
+    "total_warnings": 63,
     "passed": true
   },
   "errors": [],
   "warnings": [
-    {
-      "type": "missing_file",
-      "layer": "derived",
-      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\resolved_dependencies.json",
-      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\resolved_dependencies.json"
-    },
-    {
-      "type": "missing_file",
-      "layer": "derived",
-      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\impact_relationships.json",
-      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\impact_relationships.json"
-    },
-    {
-      "type": "missing_file",
-      "layer": "derived",
-      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\scope_candidates.json",
-      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\scope_candidates.json"
-    },
     {
       "type": "invalid_enum_value",
       "file": "imports.json",
