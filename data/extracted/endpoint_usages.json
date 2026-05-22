@@ -1,31 +1,31 @@
 [
   {
-    "usage_id": "use_4e46426a6c5d",
-    "endpoint_id": "ep_804e460dc52a",
+    "usage_id": "use_fe32a2b53361",
+    "endpoint_id": "ep_6cca1b96d71c",
     "file_id": "ccf43bc021fc1777",
     "file_path": "src\\test_endpoint_usage.py",
     "start_line": 19,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_a9cf011ed5cb",
-    "endpoint_id": "ep_25fabcdd2dfb",
+    "usage_id": "use_eff57073faa6",
+    "endpoint_id": "ep_6cca1b96d71c",
     "file_id": "ccf43bc021fc1777",
     "file_path": "src\\test_endpoint_usage.py",
     "start_line": 20,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_a4b7a2a5ed99",
-    "endpoint_id": "ep_af1bcedfb147",
+    "usage_id": "use_1241fc32f1a3",
+    "endpoint_id": "ep_89ccc8686eeb",
     "file_id": "ccf43bc021fc1777",
     "file_path": "src\\test_endpoint_usage.py",
     "start_line": 25,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_03da23fc107d",
-    "endpoint_id": "ep_cc882ead67bb",
+    "usage_id": "use_c3e01fc03a6a",
+    "endpoint_id": "ep_89ccc8686eeb",
     "file_id": "ccf43bc021fc1777",
     "file_path": "src\\test_endpoint_usage.py",
     "start_line": 26,
@@ -80,67 +80,67 @@
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_46e86310ec45",
+    "usage_id": "use_2be7b8050a95",
     "endpoint_id": "ep_5641c4dc5b8c",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 44,
+    "start_line": 48,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_e04c62cce759",
+    "usage_id": "use_1f9d09419b55",
     "endpoint_id": "ep_2b8237521ac1",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 44,
+    "start_line": 48,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_7b9bcb10429c",
+    "usage_id": "use_947e918aa227",
     "endpoint_id": "ep_65a6a591065a",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 44,
+    "start_line": 48,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_354acd592a8f",
+    "usage_id": "use_92c2e9f4d302",
     "endpoint_id": "ep_af1bcedfb147",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 51,
+    "start_line": 55,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_d4bc98bbf0a1",
+    "usage_id": "use_7df27a7fb08a",
     "endpoint_id": "ep_cc882ead67bb",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 51,
+    "start_line": 55,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_960996f88e0c",
+    "usage_id": "use_49041542b379",
     "endpoint_id": "ep_123509db1b20",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 51,
+    "start_line": 55,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_c9b596377b17",
+    "usage_id": "use_e7580935348e",
     "endpoint_id": "ep_d64482b9bf83",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 58,
+    "start_line": 62,
     "edge_type": "ENTRYPOINT_TO"
   },
   {
-    "usage_id": "use_8a83075677d7",
+    "usage_id": "use_d813bbb37db1",
     "endpoint_id": "ep_60363d9646fc",
     "file_id": "ff4d7b29ab847a91",
     "file_path": "src\\extractors\\endpoint_extractor.py",
-    "start_line": 58,
+    "start_line": 62,
     "edge_type": "ENTRYPOINT_TO"
   }
 ]

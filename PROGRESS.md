@@ -24,7 +24,16 @@
 - [x] Detect basic data entities
 
 ### Phase 7 — Endpoint Extraction
-- [ ] Detect entrypoints
+- [x] Detect entrypoints
+- [x] Add project_id to endpoint records (canonical contract §16)
+- [x] Use deterministic ep_ hash prefix for endpoint IDs
+- [x] Extract function name from decorated def via look-ahead
+- [x] Extract docstring descriptions from decorated functions
+- [x] Pull project_id from project_manifest.json at runtime
+- [x] Conform endpoint_bindings.json to canonical contract §17
+- [x] Rename endpoint_usages.json → endpoint_bindings.json
+- [x] Add project_id, target_kind, target_id, binding_type to binding records
+- [x] Use deterministic epbind_ prefix for binding IDs
 
 ### Phase 8 — Rule-Based Classification
 - [ ] Classify file types using path/name rules
