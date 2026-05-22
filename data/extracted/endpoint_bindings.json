@@ -1,0 +1,164 @@
+[
+  {
+    "endpoint_binding_id": "epbind_fe32a2b53361",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_6cca1b96d71c",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_eff57073faa6",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_6cca1b96d71c",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_1241fc32f1a3",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_89ccc8686eeb",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_c3e01fc03a6a",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_89ccc8686eeb",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_83dcb79d4d00",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_d64482b9bf83",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_3d69131f65c6",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_60363d9646fc",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_472c8040398f",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_804e460dc52a",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_6b8e9bd47c6b",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_394babe1ae79",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_88dd087711ed",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_af1bcedfb147",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_3664e141626c",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_60363d9646fc",
+    "target_kind": "file",
+    "target_id": "ccf43bc021fc1777",
+    "target_path": "src\\test_endpoint_usage.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_2be7b8050a95",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_5641c4dc5b8c",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_1f9d09419b55",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_2b8237521ac1",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_947e918aa227",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_65a6a591065a",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_92c2e9f4d302",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_af1bcedfb147",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_7df27a7fb08a",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_cc882ead67bb",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_49041542b379",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_123509db1b20",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_e7580935348e",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_d64482b9bf83",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_d813bbb37db1",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_60363d9646fc",
+    "target_kind": "file",
+    "target_id": "ff4d7b29ab847a91",
+    "target_path": "src\\extractors\\endpoint_extractor.py",
+    "binding_type": "entrypoint_to"
+  }
+]
