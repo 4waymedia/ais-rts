@@ -1,0 +1,146 @@
+[
+  {
+    "usage_id": "use_4e46426a6c5d",
+    "endpoint_id": "ep_804e460dc52a",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 19,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_a9cf011ed5cb",
+    "endpoint_id": "ep_25fabcdd2dfb",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 20,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_a4b7a2a5ed99",
+    "endpoint_id": "ep_af1bcedfb147",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 25,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_03da23fc107d",
+    "endpoint_id": "ep_cc882ead67bb",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 26,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_83dcb79d4d00",
+    "endpoint_id": "ep_d64482b9bf83",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 31,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_3d69131f65c6",
+    "endpoint_id": "ep_60363d9646fc",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 32,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_472c8040398f",
+    "endpoint_id": "ep_804e460dc52a",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 38,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_6b8e9bd47c6b",
+    "endpoint_id": "ep_394babe1ae79",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 42,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_88dd087711ed",
+    "endpoint_id": "ep_af1bcedfb147",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 46,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_3664e141626c",
+    "endpoint_id": "ep_60363d9646fc",
+    "file_id": "ccf43bc021fc1777",
+    "file_path": "src\\test_endpoint_usage.py",
+    "start_line": 50,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_46e86310ec45",
+    "endpoint_id": "ep_5641c4dc5b8c",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 44,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_e04c62cce759",
+    "endpoint_id": "ep_2b8237521ac1",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 44,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_7b9bcb10429c",
+    "endpoint_id": "ep_65a6a591065a",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 44,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_354acd592a8f",
+    "endpoint_id": "ep_af1bcedfb147",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 51,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_d4bc98bbf0a1",
+    "endpoint_id": "ep_cc882ead67bb",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 51,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_960996f88e0c",
+    "endpoint_id": "ep_123509db1b20",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 51,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_c9b596377b17",
+    "endpoint_id": "ep_d64482b9bf83",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 58,
+    "edge_type": "ENTRYPOINT_TO"
+  },
+  {
+    "usage_id": "use_8a83075677d7",
+    "endpoint_id": "ep_60363d9646fc",
+    "file_id": "ff4d7b29ab847a91",
+    "file_path": "src\\extractors\\endpoint_extractor.py",
+    "start_line": 58,
+    "edge_type": "ENTRYPOINT_TO"
+  }
+]

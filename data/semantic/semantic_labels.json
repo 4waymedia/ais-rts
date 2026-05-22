@@ -1,0 +1,1257 @@
+{
+  "project_root": "F:\\Script-Projects\\ais-rts",
+  "input": "data/extracted/file_type_classifications.json",
+  "symbols_input": null,
+  "file_count": 31,
+  "semantic_label_count": 31,
+  "symbols_count": 0,
+  "semantic_labels": [
+    {
+      "file_id": "6ebdb617a8104a77",
+      "path": "CLAUDE.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "50afff13b7d1bfc0",
+      "path": "dev_log.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.2525,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2525
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "c693279643b8cd5d",
+      "path": "LICENSE",
+      "file_type": "unknown",
+      "semantic_labels": {
+        "responsibility": "general_purpose",
+        "feature": "general_purpose",
+        "importance": 0.1975,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "unknown"
+          },
+          {
+            "signal": "responsibility",
+            "value": "general_purpose"
+          },
+          {
+            "signal": "feature",
+            "value": "general_purpose"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1975
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "43b65f5aa80a1aef",
+      "path": "output.txt",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.2525,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2525
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "142edaf483569fed",
+      "path": "PROGRESS.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "b335630551682c19",
+      "path": "README.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "project_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "project_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "fa9b972ce4475070",
+      "path": "test_print.py",
+      "file_type": "test",
+      "semantic_labels": {
+        "responsibility": "test_coverage",
+        "feature": "testing_infrastructure",
+        "importance": 0.2475,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "test"
+          },
+          {
+            "signal": "responsibility",
+            "value": "test_coverage"
+          },
+          {
+            "signal": "feature",
+            "value": "testing_infrastructure"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2475
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "c3f55c7be9763af2",
+      "path": "docs/00_terminology.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "02dc020d6db7093a",
+      "path": "docs/01_repo_structure.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "9b4f1edf7affbc2e",
+      "path": "docs/02_v1_build_plan.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "api_layer",
+        "importance": 0.3525,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "api_layer"
+          },
+          {
+            "signal": "importance",
+            "value": 0.3525
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_environment",
+            "value": true
+          },
+          {
+            "signal": "uses_fastapi",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "ecc1132c237f63fd",
+      "path": "docs/03_progressive_initialization.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "a56b281c53111957",
+      "path": "docs/04_canonical_json_contracts.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "api_layer",
+        "importance": 0.2925,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "api_layer"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2925
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_fastapi",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "6a53d3b573c24735",
+      "path": "docs/05_v1_entities_and_relationships.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "api_layer",
+        "importance": 0.3325,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "api_layer"
+          },
+          {
+            "signal": "importance",
+            "value": 0.3325
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_environment",
+            "value": true
+          },
+          {
+            "signal": "uses_fastapi",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "b6a1f7d1b52e9b37",
+      "path": "docs/06_implementation_spec.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.2125,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2125
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "4abea3b5517ac9dd",
+      "path": "docs/07_agent_protocol.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.2125,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2125
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "cbc28214473f9e97",
+      "path": "docs/08_intent_to_scope_engine.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.2125,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2125
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "99ee304bb25f382c",
+      "path": "docs/09_scope_response_examples.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "documentation",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "documentation"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "29eb28448902198d",
+      "path": "docs/10_measurement_and_validation.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "5a3761062e0e4524",
+      "path": "docs/11_tooling_and_integration_notes.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "8491da62e7f0777a",
+      "path": "docs/12_mcp_server_enforcement_model.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.2125,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.2125
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "core_path_indicator",
+            "value": "model"
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "21c23d19a3f98f88",
+      "path": "docs/13_ais_rts_mcp_core_tools_outline.md",
+      "file_type": "documentation",
+      "semantic_labels": {
+        "responsibility": "technical_documentation",
+        "feature": "data_modeling",
+        "importance": 0.1725,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "documentation"
+          },
+          {
+            "signal": "responsibility",
+            "value": "technical_documentation"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.1725
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "core_path_indicator",
+            "value": "core"
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "8eed3351c6ed537d",
+      "path": "src/test_config_usage.py",
+      "file_type": "test",
+      "semantic_labels": {
+        "responsibility": "test_coverage",
+        "feature": "testing_infrastructure",
+        "importance": 0.5625,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "test"
+          },
+          {
+            "signal": "responsibility",
+            "value": "test_coverage"
+          },
+          {
+            "signal": "feature",
+            "value": "testing_infrastructure"
+          },
+          {
+            "signal": "importance",
+            "value": 0.5625
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "core_path_indicator",
+            "value": "config"
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_environment",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "77c1945c5a6990d2",
+      "path": "src/test_data_entity_usage.py",
+      "file_type": "test",
+      "semantic_labels": {
+        "responsibility": "test_coverage",
+        "feature": "testing_infrastructure",
+        "importance": 0.7625,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "test"
+          },
+          {
+            "signal": "responsibility",
+            "value": "test_coverage"
+          },
+          {
+            "signal": "feature",
+            "value": "testing_infrastructure"
+          },
+          {
+            "signal": "importance",
+            "value": 0.7625
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "ccf43bc021fc1777",
+      "path": "src/test_endpoint_usage.py",
+      "file_type": "test",
+      "semantic_labels": {
+        "responsibility": "test_coverage",
+        "feature": "testing_infrastructure",
+        "importance": 0.5625,
+        "is_core": false,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "test"
+          },
+          {
+            "signal": "responsibility",
+            "value": "test_coverage"
+          },
+          {
+            "signal": "feature",
+            "value": "testing_infrastructure"
+          },
+          {
+            "signal": "importance",
+            "value": 0.5625
+          },
+          {
+            "signal": "is_core",
+            "value": false
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_fastapi",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "9e21347730ca3984",
+      "path": "src/extractors/config_extractor.py",
+      "file_type": "config",
+      "semantic_labels": {
+        "responsibility": "configuration_management",
+        "feature": "configuration_system",
+        "importance": 0.677,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "config"
+          },
+          {
+            "signal": "responsibility",
+            "value": "configuration_management"
+          },
+          {
+            "signal": "feature",
+            "value": "configuration_system"
+          },
+          {
+            "signal": "importance",
+            "value": 0.677
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "core_path_indicator",
+            "value": "config"
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_environment",
+            "value": true
+          },
+          {
+            "signal": "uses_ai_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "7b22aec8088ef5b0",
+      "path": "src/extractors/data_entity_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "data_modeling",
+        "importance": 0.742,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.742
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "ff4d7b29ab847a91",
+      "path": "src/extractors/endpoint_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "api_layer",
+        "importance": 0.822,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "api_layer"
+          },
+          {
+            "signal": "importance",
+            "value": 0.822
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_fastapi",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "11149aee5ea20b49",
+      "path": "src/extractors/file_discovery_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "data_modeling",
+        "importance": 0.742,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.742
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "1e434a2bb5769a38",
+      "path": "src/extractors/import_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "testing_infrastructure",
+        "importance": 0.682,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "testing_infrastructure"
+          },
+          {
+            "signal": "importance",
+            "value": 0.682
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          },
+          {
+            "signal": "uses_database_terms",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "859e97b1fcfd348e",
+      "path": "src/extractors/project_manifest_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "data_modeling",
+        "importance": 0.742,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.742
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "file_id": "c92904434eff1ea8",
+      "path": "src/extractors/python_symbol_extractor.py",
+      "file_type": "service",
+      "semantic_labels": {
+        "responsibility": "business_logic",
+        "feature": "data_modeling",
+        "importance": 0.722,
+        "is_core": true,
+        "signals": [
+          {
+            "signal": "file_type",
+            "value": "service"
+          },
+          {
+            "signal": "responsibility",
+            "value": "business_logic"
+          },
+          {
+            "signal": "feature",
+            "value": "data_modeling"
+          },
+          {
+            "signal": "importance",
+            "value": 0.722
+          },
+          {
+            "signal": "is_core",
+            "value": true
+          },
+          {
+            "signal": "has_classes",
+            "value": true
+          },
+          {
+            "signal": "has_functions",
+            "value": true
+          }
+        ]
+      }
+    }
+  ]
+}

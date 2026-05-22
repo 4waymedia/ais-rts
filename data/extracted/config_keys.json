@@ -1,0 +1,10 @@
+[
+  "API_KEY",
+  "DATABASE_URL",
+  "DEBUG",
+  "DEBUG_MODE",
+  "PORT",
+  "SECRET_KEY",
+  "app_config.json",
+  "get_db_config"
+]

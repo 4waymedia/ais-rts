@@ -1,0 +1,218 @@
+[
+  {
+    "data_entity_id": "de_a94a8fe5ccb1",
+    "name": "test",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_999a3419d995",
+    "name": "os",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_3611ac014cd3",
+    "name": "environ",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_3cc1d5a427a4",
+    "name": "settings",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_c57e08af28c8",
+    "name": "loader",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_5b7dcd14a4fa",
+    "name": "users",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_965840381640",
+    "name": "orders",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_b2cf580557ef",
+    "name": "profiles",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_781791f54cc0",
+    "name": "sessions",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_9f8a2389a20c",
+    "name": "User",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_fcbdc4c271c8",
+    "name": "session",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_68c2cc7f0cea",
+    "name": "Model",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4471f74a0ff5",
+    "name": "pathlib",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_02d7d3475883",
+    "name": "typing",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_de73eac0c305",
+    "name": "an",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_dfba7aade086",
+    "name": "config",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_6ed7efe0ffde",
+    "name": "cfg",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_ebd250a49109",
+    "name": "config_loader",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_6e3604888c4b",
+    "name": "Python",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_990e084bf113",
+    "name": "file_info",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_c3ee137d4f22",
+    "name": "table",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_c5beef2de776",
+    "name": "manifest",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_486093918ff3",
+    "name": "descending",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_98f54143ab4e",
+    "name": "project",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_19e4f8a38b2b",
+    "name": "dotted",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_6ca33ad04dbc",
+    "name": "known",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_582681c2eae0",
+    "name": "package",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_4580485d482a",
+    "name": "modules",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_799905602fe0",
+    "name": "target_file_info",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_86f7e437faa5",
+    "name": "a",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_89ffad089c04",
+    "name": "datetime",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_828d338a9b04",
+    "name": "source",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_c24c0248770a",
+    "name": "ast",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_0f7d0d088b6e",
+    "name": "simple",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_a1f13b3bc20a",
+    "name": "files",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_d87c448044de",
+    "name": "all",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  }
+]

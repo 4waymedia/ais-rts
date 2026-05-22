@@ -1,0 +1,16 @@
+{
+  "project_name": "ais-rts",
+  "root_path": "F:\\Script-Projects\\ais-rts",
+  "primary_language": "python",
+  "included_paths": [
+    "."
+  ],
+  "excluded_paths": [
+    "venv",
+    ".git",
+    "__pycache__",
+    "data"
+  ],
+  "scan_timestamp": "2026-05-22T02:50:58.288089Z",
+  "scan_version": "1.0.0"
+}

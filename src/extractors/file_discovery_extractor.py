@@ -1,0 +1,124 @@
+import json
+import hashlib
+import os
+from pathlib import Path
+from typing import Dict, Any, List, Set
+
+class FileDiscoveryExtractor:
+    """
+    Discovers files and folders in the project, generating stable IDs and metadata.
+    """
+
+    def __init__(self, project_root: str, manifest: Dict[str, Any]):
+        self.project_root = Path(project_root).resolve()
+        self.included_paths = [self.project_root / p for p in manifest.get("included_paths", ["."])]
+        self.excluded_paths = [self.project_root / p for p in manifest.get("excluded_paths", [])]
+        
+        self.folders: List[Dict[str, Any]] = []
+        self.files: List[Dict[str, Any]] = []
+
+    def _generate_id(self, path: Path) -> str:
+        """Generates a stable, deterministic ID based on the normalized relative path."""
+        relative_path = path.relative_to(self.project_root)
+        return hashlib.sha256(str(relative_path).encode("utf-8")).hexdigest()[:16]
+
+    def _get_file_hash(self, filepath: Path) -> str:
+        """Generates a SHA-256 hash of the file content."""
+        hasher = hashlib.sha256()
+        with open(filepath, "rb") as f:
+            for chunk in iter(lambda: f.read(4096), b""):
+                hasher.update(chunk)
+        return hasher.hexdigest()
+
+    def _get_line_count(self, filepath: Path) -> int:
+        """Counts the number of lines in a file."""
+        try:
+            with open(filepath, "r", encoding="utf-8", errors="replace") as f:
+                return sum(1 for _ in f)
+        except Exception:
+            return 0
+
+    def _is_excluded(self, path: Path) -> bool:
+        """Checks if a path is in the excluded list."""
+        for excluded in self.excluded_paths:
+            if path == excluded or excluded in path.parents:
+                return True
+        return False
+
+    def discover(self) -> None:
+        """Traverses the filesystem and populates folders and files lists."""
+        visited_folders: Set[str] = set()
+
+        for base_path in self.included_paths:
+            if not base_path.exists():
+                continue
+
+            for root, dirs, files in os.walk(base_path):
+                current_root = Path(root).resolve()
+
+                # Filter directories in-place to prevent os.walk from descending into excluded ones
+                dirs[:] = [d for d in dirs if not self._is_excluded(current_root / d)]
+
+                if self._is_excluded(current_root):
+                    continue
+
+                # 1. Process Folder
+                folder_id = self._generate_id(current_root)
+                if folder_id not in visited_folders:
+                    parent_path = current_root.parent
+                    parent_id = self._generate_id(parent_path) if parent_path.is_relative_to(self.project_root) else "root"
+                    
+                    self.folders.append({
+                        "folder_id": folder_id,
+                        "path": str(current_root.relative_to(self.project_root)),
+                        "name": current_root.name,
+                        "parent_id": parent_id
+                    })
+                    visited_folders.add(folder_id)
+
+                # 2. Process Files
+                for file in files:
+                    file_path = current_root / file
+                    if self._is_excluded(file_path):
+                        continue
+
+                    try:
+                        stats = file_path.stat()
+                        self.files.append({
+                            "file_id": self._generate_id(file_path),
+                            "path": str(file_path.relative_to(self.project_root)),
+                            "name": file,
+                            "extension": file_path.suffix,
+                            "size_bytes": stats.st_size,
+                            "line_count": self._get_line_count(file_path),
+                            "hash": self._get_file_hash(file_path)
+                        })
+                    except Exception as e:
+                        print(f"Error processing file {file_path}: {e}")
+
+    def save(self, output_dir: str) -> None:
+        """Saves the discovered folders and files to JSON."""
+        out_path = Path(output_dir)
+        out_path.mkdir(parents=True, exist_ok=True)
+
+        with open(out_path / "folders.json", "w", encoding="utf-8") as f:
+            json.dump(self.folders, f, indent=2)
+
+        with open(out_path / "files.json", "w", encoding="utf-8") as f:
+            json.dump(self.files, f, indent=2)
+
+if __name__ == "__main__":
+    # Test execution
+    manifest_path = Path("data/extracted/project_manifest.json")
+    if not manifest_path.exists():
+        print("Error: project_manifest.json not found. Run the manifest extractor first.")
+    else:
+        with open(manifest_path, "r") as f:
+            manifest_data = json.load(f)
+
+        extractor = FileDiscoveryExtractor(".", manifest_data)
+        print("Starting discovery...")
+        extractor.discover()
+        extractor.save("data/extracted")
+        print(f"Discovery complete. Found {len(extractor.folders)} folders and {len(extractor.files)} files.")
+        print("Results saved to data/extracted/")
