@@ -1,0 +1,385 @@
+[
+  {
+    "scope_candidate_id": "sc_b2555e8f30dd",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "8eed3351c6ed537d",
+    "candidate_path": "src\\test_config_usage.py",
+    "relevance_score": 0.65,
+    "match_reasons": [
+      "data_entity_usage:8",
+      "feature_match:testing_infrastructure"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_47acc53e7737",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "77c1945c5a6990d2",
+    "candidate_path": "src\\test_data_entity_usage.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:28",
+      "feature_match:testing_infrastructure"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_6b6d0f958f3e",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "9e21347730ca3984",
+    "candidate_path": "src\\extractors\\config_extractor.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:19",
+      "feature_match:configuration_system"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_a2fd2d718123",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "7b22aec8088ef5b0",
+    "candidate_path": "src\\extractors\\data_entity_extractor.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:24",
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_218204ff4982",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "ff4d7b29ab847a91",
+    "candidate_path": "src\\extractors\\endpoint_extractor.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:14",
+      "feature_match:api_layer"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_fc370c7c52c5",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "1e434a2bb5769a38",
+    "candidate_path": "src\\extractors\\import_extractor.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:21",
+      "feature_match:testing_infrastructure"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_4e0eca67e2e7",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "c92904434eff1ea8",
+    "candidate_path": "src\\extractors\\python_symbol_extractor.py",
+    "relevance_score": 0.5,
+    "match_reasons": [
+      "data_entity_usage:12",
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_ec5cfbe987e5",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "11149aee5ea20b49",
+    "candidate_path": "src\\extractors\\file_discovery_extractor.py",
+    "relevance_score": 0.45,
+    "match_reasons": [
+      "data_entity_usage:5",
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_a9830bc17c53",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "859e97b1fcfd348e",
+    "candidate_path": "src\\extractors\\project_manifest_extractor.py",
+    "relevance_score": 0.35,
+    "match_reasons": [
+      "data_entity_usage:3",
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_223da30d97df",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "ccf43bc021fc1777",
+    "candidate_path": "src\\test_endpoint_usage.py",
+    "relevance_score": 0.3,
+    "match_reasons": [
+      "data_entity_usage:2",
+      "feature_match:testing_infrastructure"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_cf5428f1e27b",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "fa9b972ce4475070",
+    "candidate_path": "test_print.py",
+    "relevance_score": 0.25,
+    "match_reasons": [
+      "data_entity_usage:1",
+      "feature_match:testing_infrastructure"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_7c37a1acd876",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "6ebdb617a8104a77",
+    "candidate_path": "CLAUDE.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_78b01ea36227",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "50afff13b7d1bfc0",
+    "candidate_path": "dev_log.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_e1b2ff6c5245",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "c693279643b8cd5d",
+    "candidate_path": "LICENSE",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:general_purpose"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_29ad217a86ab",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "43b65f5aa80a1aef",
+    "candidate_path": "output.txt",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_7d5d0db9c00c",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "142edaf483569fed",
+    "candidate_path": "PROGRESS.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_69e2b19a8ca4",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "b335630551682c19",
+    "candidate_path": "README.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_3d42823aaea1",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "c3f55c7be9763af2",
+    "candidate_path": "docs\\00_terminology.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_bb7e50bc6aa1",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "02dc020d6db7093a",
+    "candidate_path": "docs\\01_repo_structure.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_79addf905028",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "9b4f1edf7affbc2e",
+    "candidate_path": "docs\\02_v1_build_plan.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:api_layer"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_95313518cff5",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "ecc1132c237f63fd",
+    "candidate_path": "docs\\03_progressive_initialization.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_260325411c24",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "a56b281c53111957",
+    "candidate_path": "docs\\04_canonical_json_contracts.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:api_layer"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_86b2018355b2",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "6a53d3b573c24735",
+    "candidate_path": "docs\\05_v1_entities_and_relationships.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:api_layer"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_4f41ae3f6391",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "b6a1f7d1b52e9b37",
+    "candidate_path": "docs\\06_implementation_spec.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_2ea067e6d501",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "4abea3b5517ac9dd",
+    "candidate_path": "docs\\07_agent_protocol.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_70fce44ec893",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "cbc28214473f9e97",
+    "candidate_path": "docs\\08_intent_to_scope_engine.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_49c7b51ca467",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "99ee304bb25f382c",
+    "candidate_path": "docs\\09_scope_response_examples.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:documentation"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_4f66c22f896e",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "29eb28448902198d",
+    "candidate_path": "docs\\10_measurement_and_validation.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_ccb862b15c89",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "5a3761062e0e4524",
+    "candidate_path": "docs\\11_tooling_and_integration_notes.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_2ddac5e3daf0",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "8491da62e7f0777a",
+    "candidate_path": "docs\\12_mcp_server_enforcement_model.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  },
+  {
+    "scope_candidate_id": "sc_16e5ebca2b82",
+    "project_id": "proj_ais_rts",
+    "request_id": "req_initial_scan",
+    "candidate_kind": "file",
+    "candidate_id": "21c23d19a3f98f88",
+    "candidate_path": "docs\\13_ais_rts_mcp_core_tools_outline.md",
+    "relevance_score": 0.2,
+    "match_reasons": [
+      "feature_match:data_modeling"
+    ]
+  }
+]

@@ -66,10 +66,14 @@
 - [x] Fix all data issues: missing fields, empty fields, wrong ID prefixes, broken cross-references
 - [x] Output: data/validation/latest_validation_report.json
 - [x] Build fix_data_issues.py for automated data repair
-- [ ] 66 warnings remain (missing derived files, ID prefix mismatches in legacy extractors) — tracked for Phase 11+13
+- [ ] 63 warnings remain (ID prefix mismatches in legacy extractors) — tracked for Phase 13
 
 ### Phase 11 — Derived Relationships
-- [ ] Generate derived graph-neutral relationships
+- [x] Generate derived graph-neutral relationships
+- [x] Build derived_relationship_generator.py in src/graph/
+- [x] Output resolved_dependencies.json (DEPENDS_ON links from internal imports)
+- [x] Output impact_relationships.json (LIKELY_IMPACTS from shared entities/configs/entrypoints)
+- [x] Output scope_candidates.json (intermediate ranking layer for scope queries)
 
 ### Phase 12 — Kùzu Projection
 - [ ] Load canonical records into Kùzu
