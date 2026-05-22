@@ -6,34 +6,34 @@
     "extension": ".md",
     "size_bytes": 3646,
     "line_count": 88,
-    "hash": "751947208947ced2ddf75906a2e0d0d22f264d9eda65c77331afa744c7e223c0",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "751947208947ced2ddf75906a2e0d0d22f264d9eda65c77331afa744c7e223c0"
   },
   {
     "file_id": "50afff13b7d1bfc0",
     "path": "dev_log.md",
     "name": "dev_log.md",
     "extension": ".md",
-    "size_bytes": 0,
-    "line_count": 0,
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "size_bytes": 277,
+    "line_count": 11,
+    "hash": "4aac95cecaf456382f9e76cac13292d63f9a422321e536d2b1da9c2b48fc2e0b"
+  },
+  {
+    "file_id": "254eb93b0b5325c4",
+    "path": "file_classifier.py",
+    "name": "file_classifier.py",
+    "extension": ".py",
+    "size_bytes": 18845,
+    "line_count": 534,
+    "hash": "7f46fe4cceb9401b1c2d9e66d97bdc14920dba12bac81f2397fc3787bdb298a5"
   },
   {
     "file_id": "c693279643b8cd5d",
     "path": "LICENSE",
     "name": "LICENSE",
-    "extension": ".txt",
+    "extension": "",
     "size_bytes": 1082,
     "line_count": 21,
-    "hash": "1917561219b0faebe88d41a9de88ffd465ce9198b960a37d961b95747622f972",
-    "project_id": "proj_ais_rts",
-    "language": "unknown",
-    "file_type": "unknown"
+    "hash": "1917561219b0faebe88d41a9de88ffd465ce9198b960a37d961b95747622f972"
   },
   {
     "file_id": "43b65f5aa80a1aef",
@@ -42,22 +42,16 @@
     "extension": ".txt",
     "size_bytes": 0,
     "line_count": 0,
-    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "project_id": "proj_ais_rts",
-    "language": "text",
-    "file_type": "unknown"
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
     "file_id": "142edaf483569fed",
     "path": "PROGRESS.md",
     "name": "PROGRESS.md",
     "extension": ".md",
-    "size_bytes": 1889,
-    "line_count": 78,
-    "hash": "32d0d29f8f4500f4aceebb67dfb6a8300b9a0f0894269fd28517c30778f568d0",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "size_bytes": 5436,
+    "line_count": 124,
+    "hash": "adb035d56ca1290c62eef7deb13939bf5b15a1ae2e09416d7a298b8b06ac305a"
   },
   {
     "file_id": "b335630551682c19",
@@ -66,10 +60,25 @@
     "extension": ".md",
     "size_bytes": 5298,
     "line_count": 143,
-    "hash": "22e767f13bc7fafa5a80acc3a4fdc600d62ef47c816acd3e19e51741145dd321",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "22e767f13bc7fafa5a80acc3a4fdc600d62ef47c816acd3e19e51741145dd321"
+  },
+  {
+    "file_id": "4d7c51b1efe9043e",
+    "path": "requirements.txt",
+    "name": "requirements.txt",
+    "extension": ".txt",
+    "size_bytes": 14,
+    "line_count": 1,
+    "hash": "4a2ba1fcac37c7b93a393702233fe6e0f84fa51317e7c2bc4f3041b1be2879c9"
+  },
+  {
+    "file_id": "60f61ab7a8d1910d",
+    "path": "setup.py",
+    "name": "setup.py",
+    "extension": ".py",
+    "size_bytes": 19162,
+    "line_count": 531,
+    "hash": "a3aad860aa6a4191a4e6189a1c538c6273a4c98b227a02b5f7b10044f6e870c1"
   },
   {
     "file_id": "fa9b972ce4475070",
@@ -78,10 +87,7 @@
     "extension": ".py",
     "size_bytes": 83,
     "line_count": 3,
-    "hash": "28c695d8bb619515145e68a8d5b7f957811161fccaa5c8e652e7d10171ba9f19",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "28c695d8bb619515145e68a8d5b7f957811161fccaa5c8e652e7d10171ba9f19"
   },
   {
     "file_id": "c3f55c7be9763af2",
@@ -90,10 +96,7 @@
     "extension": ".md",
     "size_bytes": 2697,
     "line_count": 119,
-    "hash": "66cfd55dc2f53747171c47f1bc99edc3e4c45d1b1701d2405e7bad2689491f49",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "66cfd55dc2f53747171c47f1bc99edc3e4c45d1b1701d2405e7bad2689491f49"
   },
   {
     "file_id": "02dc020d6db7093a",
@@ -102,22 +105,16 @@
     "extension": ".md",
     "size_bytes": 2926,
     "line_count": 89,
-    "hash": "9b66127e8e724505d83afb7c7994d277a58bdd010be964226b08d4ddce77e98f",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "9b66127e8e724505d83afb7c7994d277a58bdd010be964226b08d4ddce77e98f"
   },
   {
     "file_id": "9b4f1edf7affbc2e",
     "path": "docs\\02_v1_build_plan.md",
     "name": "02_v1_build_plan.md",
     "extension": ".md",
-    "size_bytes": 6946,
-    "line_count": 399,
-    "hash": "3e161dc6dfed64654b2dfe07850278923523b1c5f150fc0112e99e04852a34db",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "size_bytes": 10589,
+    "line_count": 431,
+    "hash": "02565dbc3ba1eeccb56fb2c4d9633492b47339db769f7726b166a32583a45fc1"
   },
   {
     "file_id": "ecc1132c237f63fd",
@@ -126,10 +123,7 @@
     "extension": ".md",
     "size_bytes": 11767,
     "line_count": 392,
-    "hash": "621406688cc08dbc8bd97943a2e7710b1c3f3c35af0a1eb3e2ca7416f9cabff1",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "621406688cc08dbc8bd97943a2e7710b1c3f3c35af0a1eb3e2ca7416f9cabff1"
   },
   {
     "file_id": "a56b281c53111957",
@@ -138,10 +132,7 @@
     "extension": ".md",
     "size_bytes": 17771,
     "line_count": 761,
-    "hash": "7b959087e3789c21007f1e9d1d59cec591219d7748fae09482e1050a5039f696",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "7b959087e3789c21007f1e9d1d59cec591219d7748fae09482e1050a5039f696"
   },
   {
     "file_id": "6a53d3b573c24735",
@@ -150,10 +141,7 @@
     "extension": ".md",
     "size_bytes": 17143,
     "line_count": 1014,
-    "hash": "b47dc2b2dc25327a93830c9f6ffda0d365e9ccbb87b86877c43ebadbf67c0f8d",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "b47dc2b2dc25327a93830c9f6ffda0d365e9ccbb87b86877c43ebadbf67c0f8d"
   },
   {
     "file_id": "b6a1f7d1b52e9b37",
@@ -162,10 +150,7 @@
     "extension": ".md",
     "size_bytes": 15841,
     "line_count": 654,
-    "hash": "21d7281eaa663e5fb65452da9a2877b38226380af04b312c41543108657b0507",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "21d7281eaa663e5fb65452da9a2877b38226380af04b312c41543108657b0507"
   },
   {
     "file_id": "4abea3b5517ac9dd",
@@ -174,10 +159,7 @@
     "extension": ".md",
     "size_bytes": 4215,
     "line_count": 164,
-    "hash": "d1c3828e2ad756c9fed64c5e6f1389620587e263ccda0344b2b6bcd9b7010651",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "d1c3828e2ad756c9fed64c5e6f1389620587e263ccda0344b2b6bcd9b7010651"
   },
   {
     "file_id": "cbc28214473f9e97",
@@ -186,10 +168,7 @@
     "extension": ".md",
     "size_bytes": 7637,
     "line_count": 325,
-    "hash": "43d292173099f7a084ec6e8a6ebbe92a19d2d76dd50750e20e7ed5181db7407d",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "43d292173099f7a084ec6e8a6ebbe92a19d2d76dd50750e20e7ed5181db7407d"
   },
   {
     "file_id": "99ee304bb25f382c",
@@ -198,10 +177,7 @@
     "extension": ".md",
     "size_bytes": 7687,
     "line_count": 369,
-    "hash": "c03d8fd4c0d1d93e848b519c847f2fac3ff78b80592a8ac92bc98cb55bfa0c06",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "c03d8fd4c0d1d93e848b519c847f2fac3ff78b80592a8ac92bc98cb55bfa0c06"
   },
   {
     "file_id": "29eb28448902198d",
@@ -210,10 +186,7 @@
     "extension": ".md",
     "size_bytes": 3949,
     "line_count": 152,
-    "hash": "c823429392ae15f44e87b774c3c4c15435a7956bb6a86182f23cc8aee070c72d",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "c823429392ae15f44e87b774c3c4c15435a7956bb6a86182f23cc8aee070c72d"
   },
   {
     "file_id": "5a3761062e0e4524",
@@ -222,10 +195,7 @@
     "extension": ".md",
     "size_bytes": 4409,
     "line_count": 196,
-    "hash": "556ee661a047563f2033bd356447475677e8eeee32846165a8de5d2a257b5ae1",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "556ee661a047563f2033bd356447475677e8eeee32846165a8de5d2a257b5ae1"
   },
   {
     "file_id": "8491da62e7f0777a",
@@ -234,10 +204,7 @@
     "extension": ".md",
     "size_bytes": 11607,
     "line_count": 582,
-    "hash": "af1df8532d10a87519bde35ec6a341daa6f8ea97714843da453aaed511f90422",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "af1df8532d10a87519bde35ec6a341daa6f8ea97714843da453aaed511f90422"
   },
   {
     "file_id": "21c23d19a3f98f88",
@@ -246,10 +213,25 @@
     "extension": ".md",
     "size_bytes": 32001,
     "line_count": 1387,
-    "hash": "31721b4dc13cf0464c2612d09d90e2d819f15dcaa3785d2c2baec28ac80ba85d",
-    "project_id": "proj_ais_rts",
-    "language": "markdown",
-    "file_type": "unknown"
+    "hash": "31721b4dc13cf0464c2612d09d90e2d819f15dcaa3785d2c2baec28ac80ba85d"
+  },
+  {
+    "file_id": "c6cad3929c71e60b",
+    "path": "hooks\\pre-commit.py",
+    "name": "pre-commit.py",
+    "extension": ".py",
+    "size_bytes": 3683,
+    "line_count": 119,
+    "hash": "627911e1830f3faede9c7b1595f8dfb6b15a7f0aa44c33b5f09ea0416a4c8b15"
+  },
+  {
+    "file_id": "cc18300735163609",
+    "path": "scripts\\run_all_extractors.py",
+    "name": "run_all_extractors.py",
+    "extension": ".py",
+    "size_bytes": 7614,
+    "line_count": 202,
+    "hash": "cd6c8d89be01f62ee86c1fb243cee3b0f722074b9f9af017bedbacf7bb96783b"
   },
   {
     "file_id": "8eed3351c6ed537d",
@@ -258,10 +240,7 @@
     "extension": ".py",
     "size_bytes": 814,
     "line_count": 40,
-    "hash": "971191336184baf7f6dfc1fcc1fb14427ca87f7907cd9976b6aeb97897481551",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "971191336184baf7f6dfc1fcc1fb14427ca87f7907cd9976b6aeb97897481551"
   },
   {
     "file_id": "77c1945c5a6990d2",
@@ -270,22 +249,34 @@
     "extension": ".py",
     "size_bytes": 3160,
     "line_count": 107,
-    "hash": "b282801b8dbe3d8ec3070d0b17d60e387c8f36c9a5f3a2f0c2084cac2d661d8d",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "b282801b8dbe3d8ec3070d0b17d60e387c8f36c9a5f3a2f0c2084cac2d661d8d"
   },
   {
     "file_id": "ccf43bc021fc1777",
     "path": "src\\test_endpoint_usage.py",
     "name": "test_endpoint_usage.py",
     "extension": ".py",
-    "size_bytes": 1220,
+    "size_bytes": 1273,
     "line_count": 53,
-    "hash": "b56ea069cd6ea981f60f8e626772af12348925cd8178b7476953f92bab425f45",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "57c7627773d606e1540d361b50467ca12199fae10f6282ef4b427f03f823395e"
+  },
+  {
+    "file_id": "5651dc85ec998b93",
+    "path": "src\\classifiers\\file_classifier.py",
+    "name": "file_classifier.py",
+    "extension": ".py",
+    "size_bytes": 18845,
+    "line_count": 534,
+    "hash": "7f46fe4cceb9401b1c2d9e66d97bdc14920dba12bac81f2397fc3787bdb298a5"
+  },
+  {
+    "file_id": "2d19d7363ebbe8b4",
+    "path": "src\\classifiers\\semantic_classifier.py",
+    "name": "semantic_classifier.py",
+    "extension": ".py",
+    "size_bytes": 45858,
+    "line_count": 1113,
+    "hash": "626007a54b412072060a03ba875421ee7df3e6273c79fda73820b5858dd1f7c2"
   },
   {
     "file_id": "9e21347730ca3984",
@@ -294,34 +285,34 @@
     "extension": ".py",
     "size_bytes": 15926,
     "line_count": 445,
-    "hash": "d6835d0d171cc585ae25804aa3ea1008657262ccf03670ca0724278124265a3d",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "d6835d0d171cc585ae25804aa3ea1008657262ccf03670ca0724278124265a3d"
   },
   {
     "file_id": "7b22aec8088ef5b0",
     "path": "src\\extractors\\data_entity_extractor.py",
     "name": "data_entity_extractor.py",
     "extension": ".py",
-    "size_bytes": 7558,
-    "line_count": 189,
-    "hash": "197229d3cf70e3aba1c8166742441cfe6c48047c33571d9dcaefd4ce6d657cdc",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "size_bytes": 8455,
+    "line_count": 205,
+    "hash": "985f9dc2ec0c6d203386836a8f2d3f3d77dd68ee71d0d55205360ebeca8b950b"
   },
   {
     "file_id": "ff4d7b29ab847a91",
     "path": "src\\extractors\\endpoint_extractor.py",
     "name": "endpoint_extractor.py",
     "extension": ".py",
-    "size_bytes": 8365,
-    "line_count": 211,
-    "hash": "3a46901162c49ac06a2bf02ad7db33c36c75ca6a2b423035e31586284e1cd54d",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "size_bytes": 14370,
+    "line_count": 335,
+    "hash": "90b968676bf85cdac5c22047fd63f71d79e6358e2b69a55b05a8d7e823930bdf"
+  },
+  {
+    "file_id": "097dcd27e2d60989",
+    "path": "src\\extractors\\file_classifier.py",
+    "name": "file_classifier.py",
+    "extension": ".py",
+    "size_bytes": 18845,
+    "line_count": 534,
+    "hash": "7f46fe4cceb9401b1c2d9e66d97bdc14920dba12bac81f2397fc3787bdb298a5"
   },
   {
     "file_id": "11149aee5ea20b49",
@@ -330,10 +321,7 @@
     "extension": ".py",
     "size_bytes": 5176,
     "line_count": 124,
-    "hash": "e589e338619b14626269559cb74b0c9cc670b681da511fad1c1e97b51517f642",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "e589e338619b14626269559cb74b0c9cc670b681da511fad1c1e97b51517f642"
   },
   {
     "file_id": "1e434a2bb5769a38",
@@ -342,10 +330,7 @@
     "extension": ".py",
     "size_bytes": 18665,
     "line_count": 452,
-    "hash": "41cb0211aeaa6c68f14d545270303764bc880a63a80ccbe155a6cf004447925a",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "41cb0211aeaa6c68f14d545270303764bc880a63a80ccbe155a6cf004447925a"
   },
   {
     "file_id": "859e97b1fcfd348e",
@@ -354,10 +339,7 @@
     "extension": ".py",
     "size_bytes": 2283,
     "line_count": 62,
-    "hash": "d583b3507c422179c602c238dc76ec29a17920ac7b0ddb67063d6a996a032463",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "d583b3507c422179c602c238dc76ec29a17920ac7b0ddb67063d6a996a032463"
   },
   {
     "file_id": "c92904434eff1ea8",
@@ -366,9 +348,87 @@
     "extension": ".py",
     "size_bytes": 14653,
     "line_count": 375,
-    "hash": "b47eb912afd48946386065df894e831078c74f684cd57e82ee01a1c73f50d2a9",
-    "project_id": "proj_ais_rts",
-    "language": "python",
-    "file_type": "unknown"
+    "hash": "b47eb912afd48946386065df894e831078c74f684cd57e82ee01a1c73f50d2a9"
+  },
+  {
+    "file_id": "5550e7fdb78b1a26",
+    "path": "src\\extractors\\semantic_classifier.py",
+    "name": "semantic_classifier.py",
+    "extension": ".py",
+    "size_bytes": 24843,
+    "line_count": 743,
+    "hash": "279145274d69b49e26c446b483874eb503e9c88e92ee2123f378c8d0605e1362"
+  },
+  {
+    "file_id": "6b63311366658a30",
+    "path": "src\\extractors\\__pycache__\\file_discovery_extractor.cpython-311.pyc",
+    "name": "file_discovery_extractor.cpython-311.pyc",
+    "extension": ".pyc",
+    "size_bytes": 9784,
+    "line_count": 109,
+    "hash": "0dea7a89e4507c25af5ed35558cd08ec449831b6efde492814049fb281926e8e"
+  },
+  {
+    "file_id": "a464439f51865da6",
+    "path": "src\\extractors\\__pycache__\\project_manifest_extractor.cpython-311.pyc",
+    "name": "project_manifest_extractor.cpython-311.pyc",
+    "extension": ".pyc",
+    "size_bytes": 4041,
+    "line_count": 38,
+    "hash": "8861162b4ae1bdcac4743d065350f3b01969cd03f41978975f0ac1474e9cc5d2"
+  },
+  {
+    "file_id": "ff67ea0546486746",
+    "path": "src\\graph\\derived_relationship_generator.py",
+    "name": "derived_relationship_generator.py",
+    "extension": ".py",
+    "size_bytes": 33046,
+    "line_count": 769,
+    "hash": "83396a8d065c86a243741d09f0f931cc1e4db59c80735a697328ad513a686cb6"
+  },
+  {
+    "file_id": "04664dddc249f347",
+    "path": "src\\validation\\contract_validator.py",
+    "name": "contract_validator.py",
+    "extension": ".py",
+    "size_bytes": 23953,
+    "line_count": 574,
+    "hash": "5d5a0450f9a827c259cf049f3ad7cb1c45acd34d02c4eff09051baf60e04396a"
+  },
+  {
+    "file_id": "d514760f6a8287d8",
+    "path": "src\\validation\\fix_data_issues.py",
+    "name": "fix_data_issues.py",
+    "extension": ".py",
+    "size_bytes": 4410,
+    "line_count": 110,
+    "hash": "f7fa7bced7275331129bffa4cd4e3772232033e2217e98fa91f44cddfbc6fe53"
+  },
+  {
+    "file_id": "214076ae681c00c6",
+    "path": "tests\\utils\\fixture_loader.py",
+    "name": "fixture_loader.py",
+    "extension": ".py",
+    "size_bytes": 1792,
+    "line_count": 46,
+    "hash": "2bb5e6d4421a772602fc8bf690a3f0f40c479f3c3751d99dc64c475064546f8c"
+  },
+  {
+    "file_id": "478ae9aca54efc29",
+    "path": "tests\\utils\\json_compare.py",
+    "name": "json_compare.py",
+    "extension": ".py",
+    "size_bytes": 2465,
+    "line_count": 67,
+    "hash": "74039f65895987ba313fa54a735c0d1206b23f8a0b83fd2df5816e7a47d4f1a2"
+  },
+  {
+    "file_id": "f50ffca122cb1e6c",
+    "path": "tests\\utils\\snapshot.py",
+    "name": "snapshot.py",
+    "extension": ".py",
+    "size_bytes": 2681,
+    "line_count": 76,
+    "hash": "1123132236c3e1028570a7f2306f32f41a55e35ef1b1b758f0f28df102c69c05"
   }
 ]

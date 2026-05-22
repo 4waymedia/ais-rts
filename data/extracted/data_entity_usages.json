@@ -1,5 +1,165 @@
 [
   {
+    "entity_usage_id": "entuse_115298f02f52",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 33
+  },
+  {
+    "entity_usage_id": "entuse_a4b05cdf7354",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_cbe850e8967c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6ef98568a038",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 307
+  },
+  {
+    "entity_usage_id": "entuse_fc81c51c32a5",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_971c419dd609",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 384
+  },
+  {
+    "entity_usage_id": "entuse_cd02521f4c77",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 387
+  },
+  {
+    "entity_usage_id": "entuse_551383dc4a43",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4c24b2612e94",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 415
+  },
+  {
+    "entity_usage_id": "entuse_a8d9fadfbb7b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 417
+  },
+  {
+    "entity_usage_id": "entuse_f90d6462cf70",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3150ecd5e029",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 430
+  },
+  {
+    "entity_usage_id": "entuse_64a9ffe936ac",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_64a9ffe936ac",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_519853278ea2",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_140f86aae51a",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 442
+  },
+  {
+    "entity_usage_id": "entuse_f580791bbe75",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 479
+  },
+  {
+    "entity_usage_id": "entuse_1ad03f737916",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "254eb93b0b5325c4",
+    "source_path": "file_classifier.py",
+    "usage_type": "read",
+    "line_number": 482
+  },
+  {
+    "entity_usage_id": "entuse_332c7456f927",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "60f61ab7a8d1910d",
+    "source_path": "setup.py",
+    "usage_type": "read",
+    "line_number": 33
+  },
+  {
+    "entity_usage_id": "entuse_d1896e3fa870",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_ecabce61fb8c",
+    "source_kind": "file",
+    "source_id": "60f61ab7a8d1910d",
+    "source_path": "setup.py",
+    "usage_type": "read",
+    "line_number": 204
+  },
+  {
+    "entity_usage_id": "entuse_895b7435baa8",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3030e728f154",
+    "source_kind": "file",
+    "source_id": "60f61ab7a8d1910d",
+    "source_path": "setup.py",
+    "usage_type": "read",
+    "line_number": 442
+  },
+  {
     "entity_usage_id": "entuse_bb2cc71257f2",
     "project_id": "ais-rts",
     "data_entity_id": "de_a94a8fe5ccb1",
@@ -8,6 +168,46 @@
     "source_path": "test_print.py",
     "usage_type": "read",
     "line_number": 1
+  },
+  {
+    "entity_usage_id": "entuse_08d8d52db9f7",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "c6cad3929c71e60b",
+    "source_path": "hooks\\pre-commit.py",
+    "usage_type": "read",
+    "line_number": 30
+  },
+  {
+    "entity_usage_id": "entuse_a964ac57881b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3611ac014cd3",
+    "source_kind": "file",
+    "source_id": "c6cad3929c71e60b",
+    "source_path": "hooks\\pre-commit.py",
+    "usage_type": "read",
+    "line_number": 36
+  },
+  {
+    "entity_usage_id": "entuse_895128b76193",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "cc18300735163609",
+    "source_path": "scripts\\run_all_extractors.py",
+    "usage_type": "read",
+    "line_number": 36
+  },
+  {
+    "entity_usage_id": "entuse_3b448f16805e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_90f775f10468",
+    "source_kind": "file",
+    "source_id": "cc18300735163609",
+    "source_path": "scripts\\run_all_extractors.py",
+    "usage_type": "read",
+    "line_number": 115
   },
   {
     "entity_usage_id": "entuse_0baa78038484",
@@ -388,6 +588,446 @@
     "source_path": "src\\test_endpoint_usage.py",
     "usage_type": "read",
     "line_number": 38
+  },
+  {
+    "entity_usage_id": "entuse_c40e01789454",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 33
+  },
+  {
+    "entity_usage_id": "entuse_15a214e7e421",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_ebc0a6e18888",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6ef98568a038",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 307
+  },
+  {
+    "entity_usage_id": "entuse_00ac9db03bcb",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_971c419dd609",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 384
+  },
+  {
+    "entity_usage_id": "entuse_3b9a3c842ada",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 387
+  },
+  {
+    "entity_usage_id": "entuse_a46d7de956e7",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4c24b2612e94",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 415
+  },
+  {
+    "entity_usage_id": "entuse_9458f7db836f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 417
+  },
+  {
+    "entity_usage_id": "entuse_e6a0d4492aa4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3150ecd5e029",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 430
+  },
+  {
+    "entity_usage_id": "entuse_fbfab0f21fce",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_fbfab0f21fce",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_52c98b7edf80",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_140f86aae51a",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 442
+  },
+  {
+    "entity_usage_id": "entuse_86e8f36a7d90",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 479
+  },
+  {
+    "entity_usage_id": "entuse_4cbc2698b95c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "5651dc85ec998b93",
+    "source_path": "src\\classifiers\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 482
+  },
+  {
+    "entity_usage_id": "entuse_1daf623f5431",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 40
+  },
+  {
+    "entity_usage_id": "entuse_05c745eef053",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 41
+  },
+  {
+    "entity_usage_id": "entuse_db2df2d588cc",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 443
+  },
+  {
+    "entity_usage_id": "entuse_65f4af9b8205",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_1c8a1fea140b",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 454
+  },
+  {
+    "entity_usage_id": "entuse_54ac3ba19f40",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_fcd6053585de",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 455
+  },
+  {
+    "entity_usage_id": "entuse_11f0bfb6b117",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6f862b59f641",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 474
+  },
+  {
+    "entity_usage_id": "entuse_683d98c56ff9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3439a9789940",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 486
+  },
+  {
+    "entity_usage_id": "entuse_90448e0a2246",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 494
+  },
+  {
+    "entity_usage_id": "entuse_3630bd714e4e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 498
+  },
+  {
+    "entity_usage_id": "entuse_3630bd714e4e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 498
+  },
+  {
+    "entity_usage_id": "entuse_850ecc26ec8b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 499
+  },
+  {
+    "entity_usage_id": "entuse_1ab1d3209900",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 500
+  },
+  {
+    "entity_usage_id": "entuse_b104e9f609fc",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 511
+  },
+  {
+    "entity_usage_id": "entuse_b104e9f609fc",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_810a25d76c31",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 511
+  },
+  {
+    "entity_usage_id": "entuse_aef78603b80a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6c831aa3525a",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 532
+  },
+  {
+    "entity_usage_id": "entuse_59d924e27f34",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_366f3eea33aa",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 536
+  },
+  {
+    "entity_usage_id": "entuse_bfb2079fdb58",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_999a3419d995",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 628
+  },
+  {
+    "entity_usage_id": "entuse_842267e1d940",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_fceb54ac844e",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 659
+  },
+  {
+    "entity_usage_id": "entuse_bbc9fe8f913c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_fceb54ac844e",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 705
+  },
+  {
+    "entity_usage_id": "entuse_304df9367233",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_b6589fc6ab0d",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 794
+  },
+  {
+    "entity_usage_id": "entuse_a7e9fac281ee",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a0287565469",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 848
+  },
+  {
+    "entity_usage_id": "entuse_a96ee1ab22c0",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a0287565469",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 908
+  },
+  {
+    "entity_usage_id": "entuse_4e81194346ab",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_b97063b5d95e",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 958
+  },
+  {
+    "entity_usage_id": "entuse_7194802f059f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_db7c8cf91385",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 964
+  },
+  {
+    "entity_usage_id": "entuse_a45fb22846c5",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 966
+  },
+  {
+    "entity_usage_id": "entuse_a45fb22846c5",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 966
+  },
+  {
+    "entity_usage_id": "entuse_fe7afee25519",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_db7c8cf91385",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 972
+  },
+  {
+    "entity_usage_id": "entuse_ebdd7f6534d4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 975
+  },
+  {
+    "entity_usage_id": "entuse_3662175a326a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 998
+  },
+  {
+    "entity_usage_id": "entuse_350d306dbbc1",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c5beef2de776",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 1078
+  },
+  {
+    "entity_usage_id": "entuse_350d306dbbc1",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c5beef2de776",
+    "source_kind": "file",
+    "source_id": "2d19d7363ebbe8b4",
+    "source_path": "src\\classifiers\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 1078
   },
   {
     "entity_usage_id": "entuse_2ee3b0db0934",
@@ -960,6 +1600,136 @@
     "line_number": 321
   },
   {
+    "entity_usage_id": "entuse_55ae536cedea",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 33
+  },
+  {
+    "entity_usage_id": "entuse_1b7395b55714",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_01cf315a7f06",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6ef98568a038",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 307
+  },
+  {
+    "entity_usage_id": "entuse_e4edb1343626",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_971c419dd609",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 384
+  },
+  {
+    "entity_usage_id": "entuse_b4179bdc013b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 387
+  },
+  {
+    "entity_usage_id": "entuse_1e856673db17",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4c24b2612e94",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 415
+  },
+  {
+    "entity_usage_id": "entuse_f53eea1a7305",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 417
+  },
+  {
+    "entity_usage_id": "entuse_a83fc6ba5fdc",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3150ecd5e029",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 430
+  },
+  {
+    "entity_usage_id": "entuse_885f0c685522",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_885f0c685522",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c94067f17bbe",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 432
+  },
+  {
+    "entity_usage_id": "entuse_1eaba04f2db0",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_140f86aae51a",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 442
+  },
+  {
+    "entity_usage_id": "entuse_711df8414846",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 479
+  },
+  {
+    "entity_usage_id": "entuse_a7a94bd37e67",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "097dcd27e2d60989",
+    "source_path": "src\\extractors\\file_classifier.py",
+    "usage_type": "read",
+    "line_number": 482
+  },
+  {
     "entity_usage_id": "entuse_c865af10b302",
     "project_id": "ais-rts",
     "data_entity_id": "de_4471f74a0ff5",
@@ -1368,5 +2138,1285 @@
     "source_path": "src\\extractors\\python_symbol_extractor.py",
     "usage_type": "read",
     "line_number": 331
+  },
+  {
+    "entity_usage_id": "entuse_b6eaac417ebb",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 36
+  },
+  {
+    "entity_usage_id": "entuse_7e1bc5a23485",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 37
+  },
+  {
+    "entity_usage_id": "entuse_8bbfc69b836e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 245
+  },
+  {
+    "entity_usage_id": "entuse_da66f5ad4899",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_999a3419d995",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 326
+  },
+  {
+    "entity_usage_id": "entuse_20cfd14a4c69",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_fceb54ac844e",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 357
+  },
+  {
+    "entity_usage_id": "entuse_912e1caee0c6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_fceb54ac844e",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 403
+  },
+  {
+    "entity_usage_id": "entuse_4dd5f40f05ba",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_b6589fc6ab0d",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 407
+  },
+  {
+    "entity_usage_id": "entuse_57d0c201a9a9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a0287565469",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 472
+  },
+  {
+    "entity_usage_id": "entuse_ad2be9f46b62",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_999a3419d995",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 577
+  },
+  {
+    "entity_usage_id": "entuse_7d515cce72c4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_db7c8cf91385",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 598
+  },
+  {
+    "entity_usage_id": "entuse_d6fdb727bbd3",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 600
+  },
+  {
+    "entity_usage_id": "entuse_d6fdb727bbd3",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 600
+  },
+  {
+    "entity_usage_id": "entuse_67249a20fb7a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_db7c8cf91385",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 606
+  },
+  {
+    "entity_usage_id": "entuse_fb7dc9cf901c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_990e084bf113",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 609
+  },
+  {
+    "entity_usage_id": "entuse_922807098ef6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "5550e7fdb78b1a26",
+    "source_path": "src\\extractors\\semantic_classifier.py",
+    "usage_type": "read",
+    "line_number": 633
+  },
+  {
+    "entity_usage_id": "entuse_d47af7ba6b8d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_322a48f101a9",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 4
+  },
+  {
+    "entity_usage_id": "entuse_8e94d9ddf837",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_d18aac96b905",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 9
+  },
+  {
+    "entity_usage_id": "entuse_8e907d47f6cf",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_649d69d4a033",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 15
+  },
+  {
+    "entity_usage_id": "entuse_902c43f9d85f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_89ffad089c04",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 27
+  },
+  {
+    "entity_usage_id": "entuse_0272dc18189a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 28
+  },
+  {
+    "entity_usage_id": "entuse_98a3003f5382",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 29
+  },
+  {
+    "entity_usage_id": "entuse_47cbbb4bbe4d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_322a48f101a9",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_9fd960b9e832",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_bbccdf2efb33",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 107
+  },
+  {
+    "entity_usage_id": "entuse_d6568a97045b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_001a02cd0c7b",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 136
+  },
+  {
+    "entity_usage_id": "entuse_d0013fd1a00f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_600ccd1b7156",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 197
+  },
+  {
+    "entity_usage_id": "entuse_5099887a3971",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_881baaede9ab",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 202
+  },
+  {
+    "entity_usage_id": "entuse_12c695063469",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6454bd9297c1",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 207
+  },
+  {
+    "entity_usage_id": "entuse_a30b7777f06f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_d1f10048a3c7",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 212
+  },
+  {
+    "entity_usage_id": "entuse_34b34d9596fc",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_afffdd08d81d",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 216
+  },
+  {
+    "entity_usage_id": "entuse_c4cb131ab7db",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a98199c80e8",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 272
+  },
+  {
+    "entity_usage_id": "entuse_0bf938104d9b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 286
+  },
+  {
+    "entity_usage_id": "entuse_0bf938104d9b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 286
+  },
+  {
+    "entity_usage_id": "entuse_f6d32bb2c22a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 291
+  },
+  {
+    "entity_usage_id": "entuse_9261674b5df9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 295
+  },
+  {
+    "entity_usage_id": "entuse_2ad9afc07260",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 304
+  },
+  {
+    "entity_usage_id": "entuse_a8152c6d3ef9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 316
+  },
+  {
+    "entity_usage_id": "entuse_390c569ee955",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 330
+  },
+  {
+    "entity_usage_id": "entuse_a435d3a180a1",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 345
+  },
+  {
+    "entity_usage_id": "entuse_024e0254c117",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 347
+  },
+  {
+    "entity_usage_id": "entuse_2919ca0d8df4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 356
+  },
+  {
+    "entity_usage_id": "entuse_6544e58a4f83",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 358
+  },
+  {
+    "entity_usage_id": "entuse_f7ee226c533d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4a9fb8d92972",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 367
+  },
+  {
+    "entity_usage_id": "entuse_83e413e796eb",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4a9fb8d92972",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 369
+  },
+  {
+    "entity_usage_id": "entuse_59be6948cf0d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_026ab2fab046",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 375
+  },
+  {
+    "entity_usage_id": "entuse_f4bc01099285",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 378
+  },
+  {
+    "entity_usage_id": "entuse_f4bc01099285",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 378
+  },
+  {
+    "entity_usage_id": "entuse_944b87f98ca4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 382
+  },
+  {
+    "entity_usage_id": "entuse_dbbee7ab9542",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 386
+  },
+  {
+    "entity_usage_id": "entuse_d3a28b7f0bc7",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 389
+  },
+  {
+    "entity_usage_id": "entuse_5d3034f92c87",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 411
+  },
+  {
+    "entity_usage_id": "entuse_5d3034f92c87",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 411
+  },
+  {
+    "entity_usage_id": "entuse_0aeee9a51184",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 415
+  },
+  {
+    "entity_usage_id": "entuse_3d84cb93fc0d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 419
+  },
+  {
+    "entity_usage_id": "entuse_8f38abd21874",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 422
+  },
+  {
+    "entity_usage_id": "entuse_a68f6e0deb51",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_26d0f3d8eb6e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 442
+  },
+  {
+    "entity_usage_id": "entuse_42ef36eb7ff3",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 450
+  },
+  {
+    "entity_usage_id": "entuse_371b5ac4c45a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 451
+  },
+  {
+    "entity_usage_id": "entuse_4c1c1f3ea9b4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4a8858013fa7",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 467
+  },
+  {
+    "entity_usage_id": "entuse_81267ef49a77",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_e711631380ef",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 468
+  },
+  {
+    "entity_usage_id": "entuse_479217905705",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 496
+  },
+  {
+    "entity_usage_id": "entuse_745f8b7086ca",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 497
+  },
+  {
+    "entity_usage_id": "entuse_682903014262",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_38cbdaa7d256",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 512
+  },
+  {
+    "entity_usage_id": "entuse_6d36563ae155",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6ed7efe0ffde",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 513
+  },
+  {
+    "entity_usage_id": "entuse_11d62db10fd2",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4a9fb8d92972",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 541
+  },
+  {
+    "entity_usage_id": "entuse_c48b3d0cec56",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4a9fb8d92972",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 542
+  },
+  {
+    "entity_usage_id": "entuse_41b2ce5b37f2",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_31dba6126ece",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 557
+  },
+  {
+    "entity_usage_id": "entuse_02b23be351fa",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 597
+  },
+  {
+    "entity_usage_id": "entuse_02b23be351fa",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 597
+  },
+  {
+    "entity_usage_id": "entuse_328bdd14650c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 598
+  },
+  {
+    "entity_usage_id": "entuse_283115b7d116",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 601
+  },
+  {
+    "entity_usage_id": "entuse_ef7f937a614d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 604
+  },
+  {
+    "entity_usage_id": "entuse_974bca002761",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_e1e1a0024192",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 606
+  },
+  {
+    "entity_usage_id": "entuse_7a9ef6dbddcf",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 611
+  },
+  {
+    "entity_usage_id": "entuse_4d109ab2fd54",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_1ae39aa0fd19",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 613
+  },
+  {
+    "entity_usage_id": "entuse_fae6cbad15f0",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c629ba0ed338",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 618
+  },
+  {
+    "entity_usage_id": "entuse_14c898662182",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_76c7872c9845",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 620
+  },
+  {
+    "entity_usage_id": "entuse_1ccd3eab2785",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3f4bb586f04a",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 626
+  },
+  {
+    "entity_usage_id": "entuse_929c36d9b652",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3f4bb586f04a",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 627
+  },
+  {
+    "entity_usage_id": "entuse_9a8296fed12d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3f4bb586f04a",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 628
+  },
+  {
+    "entity_usage_id": "entuse_2d34946af235",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a98199c80e8",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 632
+  },
+  {
+    "entity_usage_id": "entuse_4c4cc0bf4c1b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a98199c80e8",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 633
+  },
+  {
+    "entity_usage_id": "entuse_b52648d2bd70",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3a98199c80e8",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 634
+  },
+  {
+    "entity_usage_id": "entuse_10ec3b3e0130",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_e1e1a0024192",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 637
+  },
+  {
+    "entity_usage_id": "entuse_fd48665fa7e7",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_1ae39aa0fd19",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 638
+  },
+  {
+    "entity_usage_id": "entuse_5dfbaaabbfb1",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_76c7872c9845",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 639
+  },
+  {
+    "entity_usage_id": "entuse_9360a9c76a3a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_cb1b8b6f9336",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 642
+  },
+  {
+    "entity_usage_id": "entuse_3f942fa3ccae",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_e1e1a0024192",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 669
+  },
+  {
+    "entity_usage_id": "entuse_945f115102ad",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_1ae39aa0fd19",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 671
+  },
+  {
+    "entity_usage_id": "entuse_78688b46d226",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_9168f47c6864",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 675
+  },
+  {
+    "entity_usage_id": "entuse_6fbc75a92340",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_6454bd9297c1",
+    "source_kind": "file",
+    "source_id": "ff67ea0546486746",
+    "source_path": "src\\graph\\derived_relationship_generator.py",
+    "usage_type": "read",
+    "line_number": 676
+  },
+  {
+    "entity_usage_id": "entuse_9c770f527aa9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_89ffad089c04",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 24
+  },
+  {
+    "entity_usage_id": "entuse_1929b927fc43",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 25
+  },
+  {
+    "entity_usage_id": "entuse_5c53ba5cb083",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 26
+  },
+  {
+    "entity_usage_id": "entuse_bede4c4e5f54",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_bbccdf2efb33",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 329
+  },
+  {
+    "entity_usage_id": "entuse_1c466476dd49",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_98ac9ced9b6d",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 338
+  },
+  {
+    "entity_usage_id": "entuse_6ccf2b29a02e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 382
+  },
+  {
+    "entity_usage_id": "entuse_de9c97f24386",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 392
+  },
+  {
+    "entity_usage_id": "entuse_768ea56a6654",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 401
+  },
+  {
+    "entity_usage_id": "entuse_6b4cf412d5a8",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 410
+  },
+  {
+    "entity_usage_id": "entuse_a01374f1bf10",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 422
+  },
+  {
+    "entity_usage_id": "entuse_52f197f04d2f",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 434
+  },
+  {
+    "entity_usage_id": "entuse_417dd922716b",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 443
+  },
+  {
+    "entity_usage_id": "entuse_01feaf91e76e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 464
+  },
+  {
+    "entity_usage_id": "entuse_db1fafadd5f8",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_b7699a1cad98",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 468
+  },
+  {
+    "entity_usage_id": "entuse_fd5a17f69122",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_a17c9aaa61e8",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 475
+  },
+  {
+    "entity_usage_id": "entuse_d427b32cc947",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4683e789c34c",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 479
+  },
+  {
+    "entity_usage_id": "entuse_b48f6ba7f9c0",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_275a700078f0",
+    "source_kind": "file",
+    "source_id": "04664dddc249f347",
+    "source_path": "src\\validation\\contract_validator.py",
+    "usage_type": "read",
+    "line_number": 485
+  },
+  {
+    "entity_usage_id": "entuse_234db82ee799",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 7
+  },
+  {
+    "entity_usage_id": "entuse_e6ea52b9029a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_8c59afd24db0",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 28
+  },
+  {
+    "entity_usage_id": "entuse_2033c10be349",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_46d31bfac7db",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 42
+  },
+  {
+    "entity_usage_id": "entuse_c75e01e8a18d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_46d31bfac7db",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 43
+  },
+  {
+    "entity_usage_id": "entuse_3bcb4c61c9b6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_e74b86fd13cf",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 44
+  },
+  {
+    "entity_usage_id": "entuse_a1a2987ddd3a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_46d31bfac7db",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 44
+  },
+  {
+    "entity_usage_id": "entuse_55ecc40104c6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_46d31bfac7db",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 46
+  },
+  {
+    "entity_usage_id": "entuse_55ecc40104c6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_46d31bfac7db",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 46
+  },
+  {
+    "entity_usage_id": "entuse_805a2cc6f717",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_9dedc4d1fb26",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 55
+  },
+  {
+    "entity_usage_id": "entuse_dd6acb290970",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 89
+  },
+  {
+    "entity_usage_id": "entuse_1c20a5e7fd03",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 90
+  },
+  {
+    "entity_usage_id": "entuse_0672884acf14",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 91
+  },
+  {
+    "entity_usage_id": "entuse_6d0cd4682e6e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 92
+  },
+  {
+    "entity_usage_id": "entuse_73564d3b7587",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "source_kind": "file",
+    "source_id": "d514760f6a8287d8",
+    "source_path": "src\\validation\\fix_data_issues.py",
+    "usage_type": "read",
+    "line_number": 93
+  },
+  {
+    "entity_usage_id": "entuse_794e1c80a5c9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "214076ae681c00c6",
+    "source_path": "tests\\utils\\fixture_loader.py",
+    "usage_type": "read",
+    "line_number": 8
+  },
+  {
+    "entity_usage_id": "entuse_0e65f6ae58ab",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "214076ae681c00c6",
+    "source_path": "tests\\utils\\fixture_loader.py",
+    "usage_type": "read",
+    "line_number": 9
+  },
+  {
+    "entity_usage_id": "entuse_b477eff53210",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_40380bc1d358",
+    "source_kind": "file",
+    "source_id": "214076ae681c00c6",
+    "source_path": "tests\\utils\\fixture_loader.py",
+    "usage_type": "read",
+    "line_number": 36
+  },
+  {
+    "entity_usage_id": "entuse_9ed54e079569",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_40380bc1d358",
+    "source_kind": "file",
+    "source_id": "214076ae681c00c6",
+    "source_path": "tests\\utils\\fixture_loader.py",
+    "usage_type": "read",
+    "line_number": 42
+  },
+  {
+    "entity_usage_id": "entuse_a74f9e2bae47",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "478ae9aca54efc29",
+    "source_path": "tests\\utils\\json_compare.py",
+    "usage_type": "read",
+    "line_number": 7
+  },
+  {
+    "entity_usage_id": "entuse_97978206d3e3",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4471f74a0ff5",
+    "source_kind": "file",
+    "source_id": "f50ffca122cb1e6c",
+    "source_path": "tests\\utils\\snapshot.py",
+    "usage_type": "read",
+    "line_number": 9
+  },
+  {
+    "entity_usage_id": "entuse_161cfa2b90b5",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "f50ffca122cb1e6c",
+    "source_path": "tests\\utils\\snapshot.py",
+    "usage_type": "read",
+    "line_number": 10
   }
 ]
