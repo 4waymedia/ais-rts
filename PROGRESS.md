@@ -22,6 +22,10 @@
 
 ### Phase 6 — Data Entity Extraction
 - [x] Detect basic data entities
+- [x] Add project_id to data_entity records (canonical contract §12)
+- [x] Conform data_entity_usage records to canonical contract §13
+- [x] Rename usage_id → entity_usage_id (prefix entuse_)
+- [x] Add project_id, source_kind, source_id, source_path, usage_type, line_number to usage records
 
 ### Phase 7 — Endpoint Extraction
 - [x] Detect entrypoints
@@ -36,10 +40,22 @@
 - [x] Use deterministic epbind_ prefix for binding IDs
 
 ### Phase 8 — Rule-Based Classification
-- [ ] Classify file types using path/name rules
+- [x] Classify file types using path/name rules
+- [x] Rule set covers: test, route, cli, worker, model, schema, config, sql, prompt, component, helper, service, documentation
+- [x] Path-based matching with confidence scoring and signals
+- [x] Fallback extension-based classification for unknown types
+- [x] Outputs to data/extracted/file_type_classifications.json
+- [x] Copied to src/classifiers/file_classifier.py for proper project structure
 
 ### Phase 9 — Semantic Classification
-- [ ] Add semantic labels
+- [x] Add semantic labels (responsibility, feature, importance, core-file status)
+- [x] Output responsibilities.json conforming to contract §18
+- [x] Output features.json conforming to contract §19
+- [x] Output file_semantics.json conforming to contract §20
+- [x] Output symbol_semantics.json conforming to contract §21
+- [x] based on qualified names and symbol types
+- [x] project_id auto-loaded from manifest
+- [x] Move semantic classification logic from src/extractors/ to src/classifiers/
 
 ### Phase 10 — Contract Validation
 - [ ] Validate canonical contracts

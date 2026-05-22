@@ -35,9 +35,10 @@ class DataEntityExtractor:
     Extracts data entities (tables, models, etc.) and their usages from Python files.
     """
 
-    def __init__(self, project_root: str, files_metadata: List[Dict[str, Any]]):
+    def __init__(self, project_root: str, files_metadata: List[Dict[str, Any]], project_id: str = "unknown"):
         self.project_root = Path(project_root).resolve()
         self.files_metadata = files_metadata
+        self.project_id = project_id
         
         # Patterns for detection
         # 1. SQL Table Names: Look for keywords followed by a name (simplified)
@@ -69,13 +70,14 @@ class DataEntityExtractor:
 
     def _make_usage_id(self, entity_id: str, file_id: str, line: int) -> str:
         raw = f"{entity_id}:{file_id}:{line}"
-        return f"use_{hashlib.sha1(raw.encode('utf-8')).hexdigest()[:12]}"
+        return f"entuse_{hashlib.sha1(raw.encode('utf-8')).hexdigest()[:12]}"
 
     def _record_entity(self, name: str, entity_type: str):
         if name not in self.entities:
             entity_id = self._make_entity_id(name)
             self.entities[name] = {
                 "data_entity_id": entity_id,
+                "project_id": self.project_id,
                 "name": name,
                 "entity_type": entity_type,
                 "description": f"Detected via regex as {entity_type}"
@@ -94,12 +96,14 @@ class DataEntityExtractor:
         usage_id = self._make_usage_id(entity["data_entity_id"], file_id, line)
         
         self.usages.append({
-            "usage_id": usage_id,
+            "entity_usage_id": usage_id,
+            "project_id": self.project_id,
             "data_entity_id": entity["data_entity_id"],
-            "file_id": file_id,
-            "file_path": file_path,
-            "start_line": line,
-            "edge_type": "READS_ENTITY" # Defaulting to READS for simplicity in V1
+            "source_kind": "file",
+            "source_id": file_id,
+            "source_path": file_path,
+            "usage_type": "read",
+            "line_number": line
         })
 
     def extract(self) -> List[Dict[str, Any]]:
@@ -173,13 +177,25 @@ class DataEntityExtractor:
 
 if __name__ == "__main__":
     files_path = Path("data/extracted/files.json")
+    manifest_path = Path("data/extracted/project_manifest.json")
+
     if not files_path.exists():
         print("Error: files.json not found. Run discovery first.")
     else:
+        # Load project manifest to extract project_id
+        project_id = "unknown"
+        if manifest_path.exists():
+            try:
+                with manifest_path.open("r", encoding="utf-8") as f:
+                    manifest = json.load(f)
+                project_id = manifest.get("project_id", manifest.get("project_name", "unknown"))
+            except Exception as e:
+                print(f"Warning: Could not read manifest: {e}")
+
         with files_path.open("r", encoding="utf-8") as f:
             files_data = json.load(f)
 
-        extractor = DataEntityExtractor(".", files_data)
+        extractor = DataEntityExtractor(".", files_data, project_id=project_id)
         print("Starting data entity extraction...")
         usages = extractor.extract()
         output_path = extractor.save("data/extracted")

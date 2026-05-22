@@ -1,0 +1,467 @@
+[
+  {
+    "file_semantic_id": "filesem_10ca8a69f36f",
+    "project_id": "ais-rts",
+    "file_id": "6ebdb617a8104a77",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for CLAUDE. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_5c69012b0b63",
+    "project_id": "ais-rts",
+    "file_id": "50afff13b7d1bfc0",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for dev_log. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_40ec5f64fc1b",
+    "project_id": "ais-rts",
+    "file_id": "c693279643b8cd5d",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Unknown file for LICENSE. Responsibility: general purpose.",
+    "importance_score": 0.1975,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_74df382c63a0",
+    "project_id": "ais-rts",
+    "file_id": "43b65f5aa80a1aef",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for output. Responsibility: technical documentation.",
+    "importance_score": 0.2525,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_81da31923e58",
+    "project_id": "ais-rts",
+    "file_id": "142edaf483569fed",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for PROGRESS. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_d5966912997a",
+    "project_id": "ais-rts",
+    "file_id": "b335630551682c19",
+    "responsibility_ids": [
+      "resp_project_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for README. Responsibility: project documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_33f7734a7eb4",
+    "project_id": "ais-rts",
+    "file_id": "fa9b972ce4475070",
+    "responsibility_ids": [
+      "resp_test_coverage"
+    ],
+    "feature_ids": [
+      "feat_testing_infrastructure"
+    ],
+    "summary": "Tests for verifying code behavior in test_print. Responsibility: test coverage.",
+    "importance_score": 0.2475,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_709d6cddfa62",
+    "project_id": "ais-rts",
+    "file_id": "c3f55c7be9763af2",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for 00_terminology. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_f69a4e9fd445",
+    "project_id": "ais-rts",
+    "file_id": "02dc020d6db7093a",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for 01_repo_structure. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_4b824fe3bb3b",
+    "project_id": "ais-rts",
+    "file_id": "9b4f1edf7affbc2e",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_api_layer"
+    ],
+    "summary": "Documentation for 02_v1_build_plan. Responsibility: technical documentation.",
+    "importance_score": 0.3525,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_93a341899482",
+    "project_id": "ais-rts",
+    "file_id": "ecc1132c237f63fd",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 03_progressive_initialization. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_56c2c940ff11",
+    "project_id": "ais-rts",
+    "file_id": "a56b281c53111957",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_api_layer"
+    ],
+    "summary": "Documentation for 04_canonical_json_contracts. Responsibility: technical documentation.",
+    "importance_score": 0.2925,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_f6fa24f36758",
+    "project_id": "ais-rts",
+    "file_id": "6a53d3b573c24735",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_api_layer"
+    ],
+    "summary": "Documentation for 05_v1_entities_and_relationships. Responsibility: technical documentation.",
+    "importance_score": 0.3325,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_f37578bb8103",
+    "project_id": "ais-rts",
+    "file_id": "b6a1f7d1b52e9b37",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 06_implementation_spec. Responsibility: technical documentation.",
+    "importance_score": 0.2125,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_5e8b239d10c3",
+    "project_id": "ais-rts",
+    "file_id": "4abea3b5517ac9dd",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 07_agent_protocol. Responsibility: technical documentation.",
+    "importance_score": 0.2125,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_4e90d5f3a3e6",
+    "project_id": "ais-rts",
+    "file_id": "cbc28214473f9e97",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for 08_intent_to_scope_engine. Responsibility: technical documentation.",
+    "importance_score": 0.2125,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_4f168152c571",
+    "project_id": "ais-rts",
+    "file_id": "99ee304bb25f382c",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_documentation"
+    ],
+    "summary": "Documentation for 09_scope_response_examples. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_e45db613e3b4",
+    "project_id": "ais-rts",
+    "file_id": "29eb28448902198d",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 10_measurement_and_validation. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_cd8416adc521",
+    "project_id": "ais-rts",
+    "file_id": "5a3761062e0e4524",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 11_tooling_and_integration_notes. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_a8b2f7c280ff",
+    "project_id": "ais-rts",
+    "file_id": "8491da62e7f0777a",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 12_mcp_server_enforcement_model. Responsibility: technical documentation.",
+    "importance_score": 0.2125,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_c14216ce21b8",
+    "project_id": "ais-rts",
+    "file_id": "21c23d19a3f98f88",
+    "responsibility_ids": [
+      "resp_technical_documentation"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Documentation for 13_ais_rts_mcp_core_tools_outline. Responsibility: technical documentation.",
+    "importance_score": 0.1725,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_0aab1dcb263e",
+    "project_id": "ais-rts",
+    "file_id": "8eed3351c6ed537d",
+    "responsibility_ids": [
+      "resp_test_coverage"
+    ],
+    "feature_ids": [
+      "feat_testing_infrastructure"
+    ],
+    "summary": "Tests for verifying code behavior in test_config_usage. Responsibility: test coverage.",
+    "importance_score": 0.5625,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_cc5e81455f19",
+    "project_id": "ais-rts",
+    "file_id": "77c1945c5a6990d2",
+    "responsibility_ids": [
+      "resp_test_coverage"
+    ],
+    "feature_ids": [
+      "feat_testing_infrastructure"
+    ],
+    "summary": "Tests for verifying code behavior in test_data_entity_usage. Responsibility: test coverage.",
+    "importance_score": 0.7625,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_a118f78fd21a",
+    "project_id": "ais-rts",
+    "file_id": "ccf43bc021fc1777",
+    "responsibility_ids": [
+      "resp_test_coverage"
+    ],
+    "feature_ids": [
+      "feat_testing_infrastructure"
+    ],
+    "summary": "Tests for verifying code behavior in test_endpoint_usage. Responsibility: test coverage.",
+    "importance_score": 0.5625,
+    "is_core_file": false,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_7b1d440d0bd2",
+    "project_id": "ais-rts",
+    "file_id": "9e21347730ca3984",
+    "responsibility_ids": [
+      "resp_configuration_management"
+    ],
+    "feature_ids": [
+      "feat_configuration_system"
+    ],
+    "summary": "Configuration definitions for config_extractor. Responsibility: configuration management.",
+    "importance_score": 0.677,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_a7ae556d12d7",
+    "project_id": "ais-rts",
+    "file_id": "7b22aec8088ef5b0",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Service layer for data_entity_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.742,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_b29b1a094fd2",
+    "project_id": "ais-rts",
+    "file_id": "ff4d7b29ab847a91",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_api_layer"
+    ],
+    "summary": "Service layer for endpoint_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.762,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_d865fb5f331c",
+    "project_id": "ais-rts",
+    "file_id": "11149aee5ea20b49",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Service layer for file_discovery_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.742,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_56ebfeb5529a",
+    "project_id": "ais-rts",
+    "file_id": "1e434a2bb5769a38",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_testing_infrastructure"
+    ],
+    "summary": "Service layer for import_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.682,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_021d4ef8c4eb",
+    "project_id": "ais-rts",
+    "file_id": "859e97b1fcfd348e",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Service layer for project_manifest_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.742,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  },
+  {
+    "file_semantic_id": "filesem_ce4022644bf8",
+    "project_id": "ais-rts",
+    "file_id": "c92904434eff1ea8",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_data_modeling"
+    ],
+    "summary": "Service layer for python_symbol_extractor business logic. Responsibility: business logic.",
+    "importance_score": 0.722,
+    "is_core_file": true,
+    "classification_origin": "rule"
+  }
+]

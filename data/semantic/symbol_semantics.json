@@ -1,0 +1,170 @@
+[
+  {
+    "symbol_semantic_id": "symsem_913acc1dc257",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_bf63ab5a3aabddf4",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_business_logic"
+    ],
+    "summary": "Discovers files and folders in the project, generating stable IDs and metadata.",
+    "importance_score": 0.8,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_d5d3cde8d0a6",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_3e396f036437df8d",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Method __init__.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_6f5638d4f782",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_7414624e2ecd8e79",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Generates a stable, deterministic ID based on the normalized relative path.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_27115dc6ef58",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_3755538ccf4b28e7",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Generates a SHA-256 hash of the file content.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_bb30860b8994",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_0178fba32966ff23",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Counts the number of lines in a file.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_85e8d4e56a4c",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_34fcf0df27fdad2c",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Checks if a path is in the excluded list.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_ec9fbd37d0f2",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_51f10bfe74a207f3",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Traverses the filesystem and populates folders and files lists.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_389e08a5be4f",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_8ca542f3643d7ec1",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Saves the discovered folders and files to JSON.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_47ffc6a2e531",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_738edfe23a534da6",
+    "responsibility_ids": [
+      "resp_business_logic"
+    ],
+    "feature_ids": [
+      "feat_business_logic"
+    ],
+    "summary": "Extracts and saves the project manifest for AIS-RTS.",
+    "importance_score": 0.8,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_61890e8a44d5",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_759a7eaa09070786",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Method __init__.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_e89fc913aa57",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_f35f0c3dc1f65093",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Generates the project manifest dictionary.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  },
+  {
+    "symbol_semantic_id": "symsem_1042f7fb1b61",
+    "project_id": "ais-rts",
+    "symbol_id": "sym_a743303fb08a812e",
+    "responsibility_ids": [
+      "resp_general_purpose"
+    ],
+    "feature_ids": [
+      "feat_general_purpose"
+    ],
+    "summary": "Saves the manifest to the canonical JSON location.",
+    "importance_score": 0.6,
+    "classification_origin": "rule"
+  }
+]
