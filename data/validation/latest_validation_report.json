@@ -1,0 +1,669 @@
+{
+  "validation_timestamp": "2026-05-22T23:23:01.355216Z",
+  "data_root": "F:\\Script-Projects\\ais-rts\\data",
+  "summary": {
+    "total_errors": 0,
+    "total_warnings": 66,
+    "passed": true
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "type": "missing_file",
+      "layer": "derived",
+      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\resolved_dependencies.json",
+      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\resolved_dependencies.json"
+    },
+    {
+      "type": "missing_file",
+      "layer": "derived",
+      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\impact_relationships.json",
+      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\impact_relationships.json"
+    },
+    {
+      "type": "missing_file",
+      "layer": "derived",
+      "file": "F:\\Script-Projects\\ais-rts\\data\\derived\\scope_candidates.json",
+      "message": "Expected canonical file not found: F:\\Script-Projects\\ais-rts\\data\\derived\\scope_candidates.json"
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 0,
+      "record_id": "imp_0a1b144ff54886db",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 1,
+      "record_id": "imp_cf0d8f8c45afeecf",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 2,
+      "record_id": "imp_22ebe955f7ce4388",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 3,
+      "record_id": "imp_0a739bce7f654683",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 9,
+      "record_id": "imp_5059f9445cfabb58",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "imports.json",
+      "record_index": 10,
+      "record_id": "imp_911fddaad35a9f94",
+      "field": "import_type",
+      "value": "import",
+      "allowed_values": [
+        "module",
+        "from_import",
+        "star_import"
+      ],
+      "message": "Field 'import_type' has value 'import' which is not in allowed set: ['module', 'from_import', 'star_import']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 0,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "env_get",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'env_get' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 1,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "env_environ_get",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'env_environ_get' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 3,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "settings_get",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'settings_get' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 4,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "config_subscript",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'config_subscript' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 5,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "cfg_attribute",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'cfg_attribute' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 6,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "config_loader_method",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'config_loader_method' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "invalid_enum_value",
+      "file": "config_usages.json",
+      "record_index": 7,
+      "record_id": "8eed3351c6ed537d",
+      "field": "usage_type",
+      "value": "config_loader_method",
+      "allowed_values": [
+        "read",
+        "write",
+        "default_definition"
+      ],
+      "message": "Field 'usage_type' has value 'config_loader_method' which is not in allowed set: ['read', 'write', 'default_definition']."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 0,
+      "field": "folder_id",
+      "value": "cdb4ee2aea69cc6a",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value 'cdb4ee2aea69cc6a' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 1,
+      "field": "folder_id",
+      "value": "46b42b4229cd7a39",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '46b42b4229cd7a39' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 2,
+      "field": "folder_id",
+      "value": "25a6634263c1b1f6",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '25a6634263c1b1f6' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 3,
+      "field": "folder_id",
+      "value": "598b0aa4858c0b54",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '598b0aa4858c0b54' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 4,
+      "field": "folder_id",
+      "value": "3e749f4d83f27ff2",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '3e749f4d83f27ff2' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 5,
+      "field": "folder_id",
+      "value": "42dcecefad14ea2b",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '42dcecefad14ea2b' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 6,
+      "field": "folder_id",
+      "value": "258c6b6fd60ff233",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '258c6b6fd60ff233' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 7,
+      "field": "folder_id",
+      "value": "af186e58c9af8dee",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value 'af186e58c9af8dee' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 8,
+      "field": "folder_id",
+      "value": "50fab3482d81b864",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '50fab3482d81b864' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 9,
+      "field": "folder_id",
+      "value": "ccbff9acbcd55f14",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value 'ccbff9acbcd55f14' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "folders.json",
+      "record_index": 10,
+      "field": "folder_id",
+      "value": "59830ebc3a418411",
+      "expected_prefix": "fld_",
+      "message": "Field 'folder_id' has value '59830ebc3a418411' which does not start with expected prefix 'fld_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 0,
+      "field": "file_id",
+      "value": "6ebdb617a8104a77",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '6ebdb617a8104a77' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 1,
+      "field": "file_id",
+      "value": "50afff13b7d1bfc0",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '50afff13b7d1bfc0' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 2,
+      "field": "file_id",
+      "value": "c693279643b8cd5d",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'c693279643b8cd5d' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 3,
+      "field": "file_id",
+      "value": "43b65f5aa80a1aef",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '43b65f5aa80a1aef' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 4,
+      "field": "file_id",
+      "value": "142edaf483569fed",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '142edaf483569fed' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 5,
+      "field": "file_id",
+      "value": "b335630551682c19",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'b335630551682c19' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 6,
+      "field": "file_id",
+      "value": "fa9b972ce4475070",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'fa9b972ce4475070' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 7,
+      "field": "file_id",
+      "value": "c3f55c7be9763af2",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'c3f55c7be9763af2' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 8,
+      "field": "file_id",
+      "value": "02dc020d6db7093a",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '02dc020d6db7093a' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 9,
+      "field": "file_id",
+      "value": "9b4f1edf7affbc2e",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '9b4f1edf7affbc2e' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 10,
+      "field": "file_id",
+      "value": "ecc1132c237f63fd",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'ecc1132c237f63fd' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 11,
+      "field": "file_id",
+      "value": "a56b281c53111957",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'a56b281c53111957' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 12,
+      "field": "file_id",
+      "value": "6a53d3b573c24735",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '6a53d3b573c24735' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 13,
+      "field": "file_id",
+      "value": "b6a1f7d1b52e9b37",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'b6a1f7d1b52e9b37' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 14,
+      "field": "file_id",
+      "value": "4abea3b5517ac9dd",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '4abea3b5517ac9dd' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 15,
+      "field": "file_id",
+      "value": "cbc28214473f9e97",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'cbc28214473f9e97' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 16,
+      "field": "file_id",
+      "value": "99ee304bb25f382c",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '99ee304bb25f382c' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 17,
+      "field": "file_id",
+      "value": "29eb28448902198d",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '29eb28448902198d' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 18,
+      "field": "file_id",
+      "value": "5a3761062e0e4524",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '5a3761062e0e4524' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 19,
+      "field": "file_id",
+      "value": "8491da62e7f0777a",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '8491da62e7f0777a' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 20,
+      "field": "file_id",
+      "value": "21c23d19a3f98f88",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '21c23d19a3f98f88' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 21,
+      "field": "file_id",
+      "value": "8eed3351c6ed537d",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '8eed3351c6ed537d' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 22,
+      "field": "file_id",
+      "value": "77c1945c5a6990d2",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '77c1945c5a6990d2' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 23,
+      "field": "file_id",
+      "value": "ccf43bc021fc1777",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'ccf43bc021fc1777' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 24,
+      "field": "file_id",
+      "value": "9e21347730ca3984",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '9e21347730ca3984' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 25,
+      "field": "file_id",
+      "value": "7b22aec8088ef5b0",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '7b22aec8088ef5b0' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 26,
+      "field": "file_id",
+      "value": "ff4d7b29ab847a91",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'ff4d7b29ab847a91' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 27,
+      "field": "file_id",
+      "value": "11149aee5ea20b49",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '11149aee5ea20b49' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 28,
+      "field": "file_id",
+      "value": "1e434a2bb5769a38",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '1e434a2bb5769a38' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 29,
+      "field": "file_id",
+      "value": "859e97b1fcfd348e",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value '859e97b1fcfd348e' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "files.json",
+      "record_index": 30,
+      "field": "file_id",
+      "value": "c92904434eff1ea8",
+      "expected_prefix": "file_",
+      "message": "Field 'file_id' has value 'c92904434eff1ea8' which does not start with expected prefix 'file_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 0,
+      "field": "config_usage_id",
+      "value": "cfg_8030f4880fff2d2c",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_8030f4880fff2d2c' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 1,
+      "field": "config_usage_id",
+      "value": "cfg_9be41bfdd8a6f2b6",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_9be41bfdd8a6f2b6' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 2,
+      "field": "config_usage_id",
+      "value": "cfg_ce75b3be2d636689",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_ce75b3be2d636689' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 3,
+      "field": "config_usage_id",
+      "value": "cfg_7a9ce86f756e012f",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_7a9ce86f756e012f' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 4,
+      "field": "config_usage_id",
+      "value": "cfg_1186e17ac5a68962",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_1186e17ac5a68962' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 5,
+      "field": "config_usage_id",
+      "value": "cfg_378c4be5edb0883a",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_378c4be5edb0883a' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 6,
+      "field": "config_usage_id",
+      "value": "cfg_ebeefdfd707970c2",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_ebeefdfd707970c2' which does not start with expected prefix 'cfguse_'."
+    },
+    {
+      "type": "unexpected_id_prefix",
+      "file": "config_usages.json",
+      "record_index": 7,
+      "field": "config_usage_id",
+      "value": "cfg_f4c01154df22f112",
+      "expected_prefix": "cfguse_",
+      "message": "Field 'config_usage_id' has value 'cfg_f4c01154df22f112' which does not start with expected prefix 'cfguse_'."
+    }
+  ],
+  "checks_performed": {
+    "file_existence": true,
+    "required_fields": true,
+    "stable_ids": true,
+    "enum_values": true,
+    "cross_references": true
+  }
+}

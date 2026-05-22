@@ -15,7 +15,9 @@
     "docstring_summary": "Discovers files and folders in the project, generating stable IDs and metadata.",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_3e396f036437df8d",
@@ -33,7 +35,9 @@
     "docstring_summary": "",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_7414624e2ecd8e79",
@@ -51,7 +55,9 @@
     "docstring_summary": "Generates a stable, deterministic ID based on the normalized relative path.",
     "is_async": false,
     "is_private": true,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_3755538ccf4b28e7",
@@ -69,7 +75,9 @@
     "docstring_summary": "Generates a SHA-256 hash of the file content.",
     "is_async": false,
     "is_private": true,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_0178fba32966ff23",
@@ -87,7 +95,9 @@
     "docstring_summary": "Counts the number of lines in a file.",
     "is_async": false,
     "is_private": true,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_34fcf0df27fdad2c",
@@ -105,7 +115,9 @@
     "docstring_summary": "Checks if a path is in the excluded list.",
     "is_async": false,
     "is_private": true,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_51f10bfe74a207f3",
@@ -123,7 +135,9 @@
     "docstring_summary": "Traverses the filesystem and populates folders and files lists.",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_8ca542f3643d7ec1",
@@ -141,7 +155,9 @@
     "docstring_summary": "Saves the discovered folders and files to JSON.",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\file_discovery_extractor.py"
   },
   {
     "symbol_id": "sym_738edfe23a534da6",
@@ -159,7 +175,9 @@
     "docstring_summary": "Extracts and saves the project manifest for AIS-RTS.",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\project_manifest_extractor.py"
   },
   {
     "symbol_id": "sym_759a7eaa09070786",
@@ -177,7 +195,9 @@
     "docstring_summary": "",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\project_manifest_extractor.py"
   },
   {
     "symbol_id": "sym_f35f0c3dc1f65093",
@@ -195,7 +215,9 @@
     "docstring_summary": "Generates the project manifest dictionary.",
     "is_async": false,
     "is_private": false,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\project_manifest_extractor.py"
   },
   {
     "symbol_id": "sym_a743303fb08a812e",
@@ -213,6 +235,8 @@
     "docstring_summary": "Saves the manifest to the canonical JSON location.",
     "is_async": false,
     "is_private": true,
-    "is_entrypoint": false
+    "is_entrypoint": false,
+    "project_id": "proj_ais_rts",
+    "file_path": "src\\extractors\\project_manifest_extractor.py"
   }
 ]
