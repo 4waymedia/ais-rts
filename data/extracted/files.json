@@ -42,7 +42,7 @@
     "extension": ".md",
     "size_bytes": 1889,
     "line_count": 78,
-    "hash": "fdae4a9f51499c129f1e6ff0f3343d30d63776f3bfc8796f3d6a1d6556c8939f"
+    "hash": "32d0d29f8f4500f4aceebb67dfb6a8300b9a0f0894269fd28517c30778f568d0"
   },
   {
     "file_id": "b335630551682c19",
@@ -202,9 +202,18 @@
     "path": "src\\test_data_entity_usage.py",
     "name": "test_data_entity_usage.py",
     "extension": ".py",
-    "size_bytes": 903,
-    "line_count": 31,
-    "hash": "e324e107f8072314071b430b8093093b0a5f2c8b89d5cc1a1b43d95c62662f97"
+    "size_bytes": 3160,
+    "line_count": 107,
+    "hash": "b282801b8dbe3d8ec3070d0b17d60e387c8f36c9a5f3a2f0c2084cac2d661d8d"
+  },
+  {
+    "file_id": "ccf43bc021fc1777",
+    "path": "src\\test_endpoint_usage.py",
+    "name": "test_endpoint_usage.py",
+    "extension": ".py",
+    "size_bytes": 1220,
+    "line_count": 53,
+    "hash": "b56ea069cd6ea981f60f8e626772af12348925cd8178b7476953f92bab425f45"
   },
   {
     "file_id": "9e21347730ca3984",
@@ -223,6 +232,15 @@
     "size_bytes": 7558,
     "line_count": 189,
     "hash": "197229d3cf70e3aba1c8166742441cfe6c48047c33571d9dcaefd4ce6d657cdc"
+  },
+  {
+    "file_id": "ff4d7b29ab847a91",
+    "path": "src\\extractors\\endpoint_extractor.py",
+    "name": "endpoint_extractor.py",
+    "extension": ".py",
+    "size_bytes": 8365,
+    "line_count": 211,
+    "hash": "3a46901162c49ac06a2bf02ad7db33c36c75ca6a2b423035e31586284e1cd54d"
   },
   {
     "file_id": "11149aee5ea20b49",

@@ -1,0 +1,79 @@
+[
+  {
+    "endpoint_id": "ep_804e460dc52a",
+    "name": "app_get_users",
+    "endpoint_type": "api_route",
+    "identifier": "/users",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_25fabcdd2dfb",
+    "name": "router_post_items_{item_id}",
+    "endpoint_type": "api_route",
+    "identifier": "/items/{item_id}",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_af1bcedfb147",
+    "name": "cli_click_command",
+    "endpoint_type": "cli_command",
+    "identifier": "command",
+    "description": "Detected via regex as cli_command"
+  },
+  {
+    "endpoint_id": "ep_cc882ead67bb",
+    "name": "cli_typer_command",
+    "endpoint_type": "cli_command",
+    "identifier": "command",
+    "description": "Detected via regex as cli_command"
+  },
+  {
+    "endpoint_id": "ep_d64482b9bf83",
+    "name": "worker_app_task",
+    "endpoint_type": "worker_job",
+    "identifier": "background_task",
+    "description": "Detected via regex as worker_job"
+  },
+  {
+    "endpoint_id": "ep_60363d9646fc",
+    "name": "worker_celery_task",
+    "endpoint_type": "worker_job",
+    "identifier": "background_task",
+    "description": "Detected via regex as worker_job"
+  },
+  {
+    "endpoint_id": "ep_394babe1ae79",
+    "name": "router_post_items_123",
+    "endpoint_type": "api_route",
+    "identifier": "/items/123",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_5641c4dc5b8c",
+    "name": "app_get_path",
+    "endpoint_type": "api_route",
+    "identifier": "/path",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_2b8237521ac1",
+    "name": "router_post_path",
+    "endpoint_type": "api_route",
+    "identifier": "/path",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_65a6a591065a",
+    "name": "blueprint_route_path",
+    "endpoint_type": "api_route",
+    "identifier": "/path",
+    "description": "Detected via regex as api_route"
+  },
+  {
+    "endpoint_id": "ep_123509db1b20",
+    "name": "cli_click_group",
+    "endpoint_type": "cli_command",
+    "identifier": "group",
+    "description": "Detected via regex as cli_command"
+  }
+]
