@@ -48,7 +48,14 @@
 - [x] Copied to src/classifiers/file_classifier.py for proper project structure
 
 ### Phase 9 — Semantic Classification
-- [ ] Add semantic labels
+- [x] Add semantic labels (responsibility, feature, importance, core-file status)
+- [x] Output responsibilities.json conforming to contract §18
+- [x] Output features.json conforming to contract §19
+- [x] Output file_semantics.json conforming to contract §20
+- [x] Output symbol_semantics.json conforming to contract §21
+- [x] based on qualified names and symbol types
+- [x] project_id auto-loaded from manifest
+- [x] Move semantic classification logic from src/extractors/ to src/classifiers/
 
 ### Phase 10 — Contract Validation
 - [ ] Validate canonical contracts

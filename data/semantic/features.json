@@ -1,0 +1,50 @@
+[
+  {
+    "feature_id": "feat_api_layer",
+    "project_id": "ais-rts",
+    "name": "Api Layer",
+    "slug": "api_layer",
+    "category": "api",
+    "description": "API layer for external communication."
+  },
+  {
+    "feature_id": "feat_configuration_system",
+    "project_id": "ais-rts",
+    "name": "Configuration System",
+    "slug": "configuration_system",
+    "category": "configuration",
+    "description": "Application configuration management system."
+  },
+  {
+    "feature_id": "feat_data_modeling",
+    "project_id": "ais-rts",
+    "name": "Data Modeling",
+    "slug": "data_modeling",
+    "category": "data_management",
+    "description": "Data modeling and schema definition."
+  },
+  {
+    "feature_id": "feat_documentation",
+    "project_id": "ais-rts",
+    "name": "Documentation",
+    "slug": "documentation",
+    "category": "documentation",
+    "description": "Project documentation and guides."
+  },
+  {
+    "feature_id": "feat_general_purpose",
+    "project_id": "ais-rts",
+    "name": "General Purpose",
+    "slug": "general_purpose",
+    "category": "general",
+    "description": "General purpose functionality."
+  },
+  {
+    "feature_id": "feat_testing_infrastructure",
+    "project_id": "ais-rts",
+    "name": "Testing Infrastructure",
+    "slug": "testing_infrastructure",
+    "category": "testing",
+    "description": "Testing infrastructure for verifying code behavior."
+  }
+]
