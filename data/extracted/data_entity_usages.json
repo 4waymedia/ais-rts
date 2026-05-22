@@ -1,0 +1,834 @@
+[
+  {
+    "usage_id": "use_bb2cc71257f2",
+    "data_entity_id": "de_a94a8fe5ccb1",
+    "file_id": "fa9b972ce4475070",
+    "file_path": "test_print.py",
+    "start_line": 1,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0baa78038484",
+    "data_entity_id": "de_999a3419d995",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 3,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_39bc70cac3f2",
+    "data_entity_id": "de_999a3419d995",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 4,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_8cf93eb6e339",
+    "data_entity_id": "de_3611ac014cd3",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 6,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_63653b23402c",
+    "data_entity_id": "de_3611ac014cd3",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 7,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_444e5303dbc5",
+    "data_entity_id": "de_3cc1d5a427a4",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 12,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2e5dc4474827",
+    "data_entity_id": "de_3cc1d5a427a4",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 14,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c5ffcc0506f1",
+    "data_entity_id": "de_c57e08af28c8",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 27,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0a01b202fb53",
+    "data_entity_id": "de_c57e08af28c8",
+    "file_id": "8eed3351c6ed537d",
+    "file_path": "src\\test_config_usage.py",
+    "start_line": 33,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_12c6dc273666",
+    "data_entity_id": "de_5b7dcd14a4fa",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 5,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e12040be2978",
+    "data_entity_id": "de_965840381640",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 6,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ab351878f318",
+    "data_entity_id": "de_b2cf580557ef",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 7,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ff02a5c437a5",
+    "data_entity_id": "de_781791f54cc0",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 8,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_3054a3985c40",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 16,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0054fc924f33",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 17,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_6a3f2c668900",
+    "data_entity_id": "de_fcbdc4c271c8",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 17,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e384398d52bc",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 18,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ae7e0d9913bf",
+    "data_entity_id": "de_fcbdc4c271c8",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 18,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_690d751659b2",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 21,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_8f2d3275dfad",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 23,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_dd9408d6d187",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 24,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_8403a3f974d3",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "77c1945c5a6990d2",
+    "file_path": "src\\test_data_entity_usage.py",
+    "start_line": 25,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2ee3b0db0934",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 29,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2ebfa6a3bdd9",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 30,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_67d4bcd44d99",
+    "data_entity_id": "de_de73eac0c305",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 93,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_fea44cd30b62",
+    "data_entity_id": "de_999a3419d995",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 184,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_27cf75d8b7c8",
+    "data_entity_id": "de_3611ac014cd3",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 184,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_5fe885de2cda",
+    "data_entity_id": "de_dfba7aade086",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 184,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_511d9f3ae279",
+    "data_entity_id": "de_999a3419d995",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 189,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_516e1f86d86a",
+    "data_entity_id": "de_3611ac014cd3",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 208,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2e4529129f38",
+    "data_entity_id": "de_3cc1d5a427a4",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 232,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_71b4e45e0c67",
+    "data_entity_id": "de_dfba7aade086",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 232,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_d9d445191463",
+    "data_entity_id": "de_6ed7efe0ffde",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 232,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_1a37ef961e93",
+    "data_entity_id": "de_c57e08af28c8",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 247,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_08e1caf2aa37",
+    "data_entity_id": "de_ebd250a49109",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 247,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2a2ec27e3d16",
+    "data_entity_id": "de_6e3604888c4b",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 349,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_3b4af21fca21",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 362,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_a17fa5158c6d",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 365,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_4488f0b7cf22",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 384,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_db2b6c0e2922",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 385,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_63ecd9686355",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "9e21347730ca3984",
+    "file_path": "src\\extractors\\config_extractor.py",
+    "start_line": 399,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ab8709d142fe",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 22,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ab8709d142fe",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 22,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e5fc45ec4488",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 29,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_008e63b1d4b0",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 30,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_b70e6576abc9",
+    "data_entity_id": "de_6e3604888c4b",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 35,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1d1b2ee3a16",
+    "data_entity_id": "de_c3ee137d4f22",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 44,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1d1b2ee3a16",
+    "data_entity_id": "de_c3ee137d4f22",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 44,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1d1b2ee3a16",
+    "data_entity_id": "de_c3ee137d4f22",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 44,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1d1b2ee3a16",
+    "data_entity_id": "de_c3ee137d4f22",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 44,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1d1b2ee3a16",
+    "data_entity_id": "de_c3ee137d4f22",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 44,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_1a553d47c71d",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 50,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_1a553d47c71d",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 50,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0003347b2ee6",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 51,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0003347b2ee6",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 51,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0003347b2ee6",
+    "data_entity_id": "de_9f8a2389a20c",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 51,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_85f19a3cdfe3",
+    "data_entity_id": "de_fcbdc4c271c8",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 51,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_df57c2864a57",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 57,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_df57c2864a57",
+    "data_entity_id": "de_68c2cc7f0cea",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 57,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2594314594af",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 107,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e53040e45dd5",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 110,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_16711eaef0f6",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 147,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c80b36818a22",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "7b22aec8088ef5b0",
+    "file_path": "src\\extractors\\data_entity_extractor.py",
+    "start_line": 148,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c865af10b302",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "11149aee5ea20b49",
+    "file_path": "src\\extractors\\file_discovery_extractor.py",
+    "start_line": 4,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_f8cf6dc9772e",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "11149aee5ea20b49",
+    "file_path": "src\\extractors\\file_discovery_extractor.py",
+    "start_line": 5,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e2b9f8586435",
+    "data_entity_id": "de_c5beef2de776",
+    "file_id": "11149aee5ea20b49",
+    "file_path": "src\\extractors\\file_discovery_extractor.py",
+    "start_line": 14,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_6ad4812ba2b5",
+    "data_entity_id": "de_c5beef2de776",
+    "file_id": "11149aee5ea20b49",
+    "file_path": "src\\extractors\\file_discovery_extractor.py",
+    "start_line": 15,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c20348ef8a6b",
+    "data_entity_id": "de_486093918ff3",
+    "file_id": "11149aee5ea20b49",
+    "file_path": "src\\extractors\\file_discovery_extractor.py",
+    "start_line": 59,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_f56ff7aff7ac",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 34,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e1b6cd3c205c",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 35,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_6f24c5019594",
+    "data_entity_id": "de_98f54143ab4e",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 40,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_474b0f7d3468",
+    "data_entity_id": "de_19e4f8a38b2b",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 82,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_0beafa28a6b6",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 86,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_e207e8224077",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 89,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_983070ab5351",
+    "data_entity_id": "de_6ca33ad04dbc",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 111,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_2d79ece5f27f",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 122,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_7515dd601cf0",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 125,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_999176e3d2f7",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 171,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_52c75f4be6df",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 172,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_9b9883cf7097",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 182,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_6449c7c0df41",
+    "data_entity_id": "de_582681c2eae0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 206,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_b58a84e3bd4b",
+    "data_entity_id": "de_4580485d482a",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 227,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_b42a88c91f5f",
+    "data_entity_id": "de_799905602fe0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 295,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_d2cb1575da2d",
+    "data_entity_id": "de_799905602fe0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 296,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_64341d6b4afe",
+    "data_entity_id": "de_799905602fe0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 315,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_9225f8906389",
+    "data_entity_id": "de_799905602fe0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 316,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_957842c7ba6a",
+    "data_entity_id": "de_86f7e437faa5",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 340,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_4d8f94eea4d5",
+    "data_entity_id": "de_582681c2eae0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 341,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_9fb5026811bd",
+    "data_entity_id": "de_582681c2eae0",
+    "file_id": "1e434a2bb5769a38",
+    "file_path": "src\\extractors\\import_extractor.py",
+    "start_line": 368,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_5ccdb4a8c3bc",
+    "data_entity_id": "de_89ffad089c04",
+    "file_id": "859e97b1fcfd348e",
+    "file_path": "src\\extractors\\project_manifest_extractor.py",
+    "start_line": 4,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_33cb556ebac5",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "859e97b1fcfd348e",
+    "file_path": "src\\extractors\\project_manifest_extractor.py",
+    "start_line": 5,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_9c0b60ed9911",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "859e97b1fcfd348e",
+    "file_path": "src\\extractors\\project_manifest_extractor.py",
+    "start_line": 6,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_be39b67a19b9",
+    "data_entity_id": "de_828d338a9b04",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 4,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c9b0d9a504f5",
+    "data_entity_id": "de_4471f74a0ff5",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 31,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_a6843b90fc92",
+    "data_entity_id": "de_02d7d3475883",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 32,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_1aff2175637d",
+    "data_entity_id": "de_86f7e437faa5",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 41,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_7087ffc2aa65",
+    "data_entity_id": "de_c24c0248770a",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 58,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_773952ad2b48",
+    "data_entity_id": "de_86f7e437faa5",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 83,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_98a93e6f2ee8",
+    "data_entity_id": "de_0f7d0d088b6e",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 239,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_74d28d771a73",
+    "data_entity_id": "de_a1f13b3bc20a",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 296,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_f3d240600414",
+    "data_entity_id": "de_d87c448044de",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 305,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_c834031f019d",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 309,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_3eab86c62f19",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 312,
+    "edge_type": "READS_ENTITY"
+  },
+  {
+    "usage_id": "use_ec99a67172e9",
+    "data_entity_id": "de_990e084bf113",
+    "file_id": "c92904434eff1ea8",
+    "file_path": "src\\extractors\\python_symbol_extractor.py",
+    "start_line": 331,
+    "edge_type": "READS_ENTITY"
+  }
+]

@@ -1,277 +1,143 @@
-AIS-RTS
+# AIS-RTS
 
-The top goal of AIS-RTS is to eliminate AI hallucination in software projects. No more guessing function names, assuming classes exist, inventing parameters, or relying on imagined architecture. AIS-RTS gives AI a verified structural understanding of the real codebase so planning and code generation happen from facts, not assumptions.
+**AI Scope Relationship Tracking System**
 
-AIS-RTS is a Scope Relationship Tracking System that helps AI and developers understand exactly what parts of a codebase are involved in a requested change before code is modified. It transforms files, symbols, dependencies, configs, data entities, and workflows into a compact intelligence layer so AI can work from precise scope instead of blindly consuming large parts of a repository.
+AIS-RTS is a codebase intelligence layer designed to eliminate project-level AI hallucination in software development. Its purpose is to stop AI agents from guessing function names, inventing classes, assuming parameters exist, or relying on imagined architecture.
 
-AIS-RTS is designed around three core ideas: extract reliable structural facts from real codebases, classify meaning such as responsibilities and feature ownership, and answer natural-language scope queries with tight, actionable context. It supports progressive initialization for large projects, allowing users to scan one file, one folder, or one request area at a time, then expand outward through guided recursive suggestions. The long-term goal is to make AI-assisted coding safer, faster, and far more context-aware.
+AIS-RTS gives AI and developers a verified structural understanding of a real codebase before planning or code generation begins.
 
-Anti-Hallucination Principle
+## Core Thesis
 
-AIS-RTS must reduce or eliminate project-level hallucination by ensuring that AI works from verified code facts whenever verification is possible. The system should extract and validate real files, symbols, parameters, dependencies, configs, and interfaces before they are used in planning or code generation. Inferred and suggested information must remain clearly labeled and must never be presented as verified project truth.
+AI coding fails most often when the model starts from incomplete or imagined project context.
 
-# ais-rts
-AI Scope RTS
+AIS-RTS solves this by transforming source files, symbols, imports, dependencies, configs, data entities, entrypoints, features, and workflows into a compact relationship-aware intelligence layer.
 
-Scope Relationship Tracking System
-1. Purpose
+When a user says something like:
 
-The purpose of this system is to create a structured intelligence layer for a codebase that helps AI and developers quickly understand how a project is organized, how its parts connect, and what is involved when a change is requested.
+> “We need to change the login flow.”
 
-Instead of forcing AI to read large portions of the repository every time a feature, bug fix, or enhancement is requested, this system will provide a small, precise, relationship-driven context model that identifies the files, classes, functions, dependencies, configs, and operations relevant to the task.
+AIS-RTS should not force the user to know where login lives. The system should resolve the request into an exact, verified scope map:
 
-This system is intended to reduce wasted context, improve code accuracy, speed up implementation planning, and give AI a much stronger understanding of scope before code changes begin.
+- the files involved
+- the symbols involved
+- the routes or entrypoints involved
+- the dependencies involved
+- the configs involved
+- the database or data entities involved
+- the likely impact areas
+- the recommended review order
+- the areas that should not be touched
 
-2. Core Problem We Are Solving
+The user brings intent. AIS-RTS returns scope.
 
-Modern projects grow into large collections of files, classes, helpers, configs, workers, routes, and services. Even when the code is well organized, AI often lacks a reliable way to understand:
+## What AIS-RTS Does
 
-which files matter for a requested change
-how files relate to each other
-which functions or classes are responsible for specific behavior
-what upstream and downstream dependencies exist
-what configs, database tables, routes, or workflows are affected
-what the smallest safe edit scope should be
+AIS-RTS converts a repository from a pile of files into a navigable project intelligence system.
 
-Without this structure, AI tends to:
+It answers questions like:
 
-inspect too much code
-miss critical dependencies
-misunderstand responsibility boundaries
-propose incomplete fixes
-create unnecessary or risky changes
+- What files are involved in this request?
+- What classes, functions, or methods control this behavior?
+- What depends on this file or symbol?
+- What configs or environment variables influence this area?
+- What data entities are read or written?
+- What routes, CLI scripts, workers, or scheduled jobs enter this workflow?
+- What is the smallest safe change surface?
+- What should an AI agent inspect before editing?
 
-We need a system that converts the codebase into a compact relationship map so AI can reason about changes with far greater precision.
+## Anti-Hallucination Principle
 
-3. Vision
+AIS-RTS must reduce or eliminate project-level hallucination by ensuring that AI works from verified code facts whenever verification is possible.
 
-We are building a codebase context intelligence system that maps project structure into meaningful relationships.
+Verified facts include:
 
-The vision is to make a repository understandable not just as folders and source files, but as a living system of:
+- real file paths
+- real symbols
+- real signatures
+- real imports
+- real config keys
+- real data entity references
+- real entrypoints
+- real dependency links
 
-files
-symbols
-dependencies
-responsibilities
-features
-workflows
-data entities
-configuration influence
-change impact paths
+Inferred information must remain clearly labeled as inferred, derived, or AI-classified. It must never be presented as verified project truth.
 
-This will allow AI to query the project like an intelligent system rather than treating it like a pile of text.
+## Guiding Principle
 
-4. Desired Result
+> Graph the meaning, not the exhaust.
 
-The desired result is a system that can take a request such as:
+AIS-RTS should not store every tiny detail of a codebase. It should store the relationships that improve scope selection, change safety, dependency understanding, feature mapping, and AI context compression.
 
-“Add a feature”
-“Fix this bug”
-“Improve this workflow”
-“Refactor this module”
-“Find what controls this process”
+## System Layers
 
-and produce a small, high-value scope response showing:
+AIS-RTS is organized around these layers:
 
-the most relevant files
-the most relevant classes and functions
-related dependencies
-affected configs and data models
-workflow connections
-likely impact zones
-recommended order of review
+1. **Extraction Layer** — collects structural facts from source files.
+2. **Semantic Classification Layer** — labels responsibilities, features, workflow roles, and importance.
+3. **Canonical Metadata Layer** — stores durable JSON records as the source of truth.
+4. **Graph Projection Layer** — projects canonical data into Kùzu for traversal.
+5. **Scope Query / AI Context Layer** — converts a user request into a compact scope packet.
+6. **MCP / Agent Interface Layer** — lets AI tools ask AIS-RTS for exact project scope before editing.
 
-In short, the system should tell AI:
+## Intent-to-Scope Engine
 
-what matters, why it matters, and what is connected to it.
+The most important product behavior is intent-to-scope resolution.
 
-5. What We Are Creating
+Example:
 
-We are creating a scope relationship tracking system that scans a project and builds a structured model of code relationships.
+```txt
+User: We need to change the login flow.
+```
 
-This model will identify and connect:
+AIS-RTS should respond with a scope packet that identifies the login feature, relevant backend routes, frontend components, auth helpers, cookie/session logic, config keys, data entities, tests, dependency risks, and recommended read order.
 
-folders and files
-file types
-imports and dependencies
-classes, functions, methods, constants, and definitions
-responsibilities of files and symbols
-related features and workflows
-config keys and environment variables
-database entities and tables
-entrypoints such as routes, CLI scripts, and workers
-change impact relationships
+The user should not need to remember where a feature lives. AIS-RTS should identify the project areas relevant to the topic and declare them with exact code references.
 
-This data will then be stored in a compact, queryable structure, with Kùzu serving as the graph traversal layer for relationship-heavy queries.
+## Progressive Initialization
 
-6. High-Level Plan
-Phase 1 — Define the System
+AIS-RTS supports incremental onboarding.
 
-Establish the project goals, scope, terminology, and success criteria.
+Users can start with:
 
-This phase defines:
+- a full project scan
+- a folder scan
+- a file scan
+- a natural-language request-driven scan
 
-purpose
-architecture direction
-what entities we track
-what relationships matter
-what outputs AI needs
-Phase 2 — Build the Extraction Layer
+Project intelligence can grow from a single file, to a folder, to a subsystem, to a feature area, to the full project.
 
-Create a scanner that analyzes the repository and extracts structured facts from the codebase.
+## Documentation Map
 
-Examples:
+Read these docs in order:
 
-files and folders
-file type
-imports
-classes
-functions
-config usage
-route definitions
-DB table references
-Phase 3 — Build the Semantic Layer
+1. `docs/implementation_spec.md`
+2. `docs/v1_entities_and_relationships.md`
+3. `docs/canonical_json_contracts.md`
+4. `docs/progressive_initialization.md`
+5. `docs/intent_to_scope_engine.md`
+6. `docs/agent_protocol.md`
+7. `docs/v1_build_plan.md`
+8. `docs/scope_response_examples.md`
+9. `docs/tooling_and_integration_notes.md`
+10. `docs/measurement_and_validation.md`
 
-Add classification and meaning on top of raw extracted facts.
+AI coding agents should read `CLAUDE.md` before making changes.
 
-Examples:
+## V1 Status
 
-file responsibility
-feature ownership
-workflow role
-likely impact relevance
-operational category
-Phase 4 — Load Into Graph Structure
+AIS-RTS V1 is focused on:
 
-Store the extracted and classified metadata into a graph model that supports relationship traversal.
+- Python-only static extraction
+- canonical JSON contracts
+- stable project/symbol/file/entity IDs
+- rule-based file classification
+- optional AI semantic classification
+- Kùzu graph projection
+- compact AI-ready scope responses
+- request-driven scope lookup
 
-Kùzu will be used here as the scope relationship engine.
+V1 does not attempt full runtime tracing, full type inference, perfect framework resolution, or automatic code modification.
 
-Phase 5 — Create Scope Output for AI
+## Short Positioning Statement
 
-Build a system that takes a user request and returns a compact scope package containing only the most relevant project context.
-
-Phase 6 — Integrate With AI Coding Workflow
-
-Use the scope package as the first step before code generation, review, bug fixing, or feature planning.
-
-7. Main Functional Goal
-
-The main functional goal is:
-
-When a user asks for a change, the system should identify the smallest accurate set of code context needed for AI to understand and work on that request safely and effectively.
-
-That means the system should answer questions like:
-
-What files are directly involved?
-What symbols define the behavior?
-What other files are connected?
-What configs or data models influence this?
-What else could break if this changes?
-What should be reviewed before editing?
-8. Benefits
-Better AI Accuracy
-
-AI receives relationship-based context instead of guessing from limited text windows.
-
-Smaller Context Windows
-
-Instead of feeding many files into the model, we provide a compact structure showing the exact scope.
-
-Faster Development
-
-Developers and AI can locate the relevant code paths much faster.
-
-Safer Changes
-
-The system improves awareness of dependencies, related components, and likely impact zones.
-
-Better Refactoring
-
-It becomes easier to identify tightly coupled areas, dead-end helpers, and hidden dependencies.
-
-Better Onboarding
-
-New developers or AI agents can understand the project more quickly.
-
-Better Planning
-
-Before editing anything, the system can identify what the request actually touches.
-
-Reusable Intelligence Layer
-
-The graph and metadata can be reused for:
-
-feature planning
-code review
-debugging
-architecture analysis
-documentation generation
-dependency audits
-AI copilots
-change risk summaries
-9. Why This Matters for AI
-
-AI performs best when it knows:
-
-the relevant scope
-the structure of responsibility
-what is upstream and downstream
-which files are central versus peripheral
-
-Raw code search is not enough.
-
-Vector search may find related text, but it does not reliably explain:
-
-dependency chains
-ownership boundaries
-execution paths
-workflow relationships
-change impact
-
-This system gives AI a structured reasoning map, which is much closer to how a strong engineer approaches a codebase.
-
-10. Guiding Principle
-
-A key principle for this system should be:
-
-Graph the meaning, not the exhaust.
-
-We do not want to store every tiny code detail.
-We want to store the relationships that help AI and developers reason about change.
-
-That means we prioritize:
-
-structure
-responsibility
-connection
-impact
-relevance
-
-over raw volume.
-
-11. Success Criteria
-
-The system is successful if it can reliably do the following:
-
-Identify the files most relevant to a requested feature or fix
-Identify the classes/functions that control the behavior
-Show dependencies and related impact zones
-Surface important configs, tables, routes, or workflows involved
-Produce a compact context package for AI
-Reduce unnecessary file loading and guesswork
-Improve implementation confidence and change safety
-12. Simple Project Summary
-
-This project creates a structured relationship model of a codebase so AI can understand exactly what files, functions, dependencies, and workflows are involved in a request before making changes. The result is a compact, intelligent context layer that improves accuracy, reduces wasted context, speeds up implementation, and makes project-scale AI coding far more reliable.
-
-13. Strong Internal Positioning Statement
-
-You can use this as a clean project description:
-
-The Scope Relationship Tracking System is a codebase intelligence layer that transforms files, symbols, dependencies, and workflows into a compact relationship graph, allowing AI to understand change scope with precision before generating or modifying code.
-
-14. Short Founder-Style Version
-
-We are building a context intelligence system for software projects. Instead of making AI read large parts of a repository blindly, this system identifies the exact files, classes, functions, dependencies, and operational relationships involved in a request, giving AI a precise scope map before any code is written.
-
+AIS-RTS is a source intelligence layer for AI coding agents. It generates compact, validated, freshness-aware project maps that let agents understand scope, relationships, and change impact without rereading the entire codebase.
