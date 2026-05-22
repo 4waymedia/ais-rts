@@ -6,6 +6,38 @@ This document converts the AIS-RTS architecture into an implementation sequence.
 
 V1 should stay narrow, practical, and testable.
 
+## Metrics and how AIS-RTS improves them
+
+* **total tokens used**
+  AIS-RTS reduces token usage by generating a compact project map, similar in spirit to LSDF, so the AI does not need to load large amounts of raw code just to understand the repo. It also uses extracted relationships, semantic classification, and scoped file/symbol targeting so only the most relevant context is loaded for a request.
+
+* **files opened**
+  AIS-RTS reduces unnecessary file opening by resolving a request into a ranked set of likely relevant files, symbols, configs, and workflows before editing begins. Instead of browsing broadly, the AI can start from a tight working set.
+
+* **unnecessary files opened**
+  AIS-RTS lowers unnecessary file reads by using relationship-aware scope resolution, semantic classification, and dependency tracing to filter out files that are adjacent but not actually needed for the requested change. This helps prevent repo wandering.
+
+* **time to first correct edit**
+  AIS-RTS improves time to first correct edit by identifying the most likely change zones early: the files, symbols, routes, configs, or entities most directly connected to the request. This reduces time spent exploring, guessing, and validating the wrong areas.
+
+* **correction turns**
+  AIS-RTS reduces correction turns by grounding the AI in real project structure before changes begin. Through scope resolution, symbol lookup, dependency awareness, and edit-scope validation, the AI is more likely to make the right change on the first or second pass instead of needing repeated backtracking.
+
+* **hallucinated names**
+  AIS-RTS reduces hallucinated files, functions, classes, config keys, and entities by maintaining an extracted registry of actual project symbols and relationships. Instead of inventing likely names, the AI can resolve and reference verified code structures directly.
+
+* **search/grep operations**
+  AIS-RTS reduces repetitive search and grep usage by replacing blind textual hunting with structured lookup tools and a semantic source-map layer. The system can answer where relevant files, symbols, dependencies, and configs are located without repeatedly scanning the raw repo.
+
+* **source-map lookups**
+  AIS-RTS is expected to increase useful source-map lookups because those lookups are the efficient alternative to brute-force searching. As AIS-RTS matures, more context gathering should come from project intelligence queries rather than manual grep-style exploration.
+
+* **context warning frequency**
+  AIS-RTS improves context warning behavior by identifying when the AI is missing required scope before making an edit. For example, it can detect when a request likely depends on unread config files, related routes, upstream callers, or downstream impacts. This helps prevent false confidence and unsafe partial edits.
+
+* **task completion in one session**
+  AIS-RTS improves one-session task completion by combining compact context, scope resolution, ranked file targeting, grounded symbol lookup, and dependency-aware impact analysis. The goal is to help the AI understand enough of the correct scope up front that the task can be completed without repeated restart cycles or major replanning.
+
 ## V1 Target
 
 AIS-RTS V1 should be able to:

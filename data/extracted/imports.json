@@ -19,7 +19,11 @@
     "target_file_path": null,
     "start_line": 2,
     "end_line": 2,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "fa9b972ce4475070",
+    "source_path": "test_print.py",
+    "import_text": "import sys"
   },
   {
     "import_id": "imp_cf0d8f8c45afeecf",
@@ -41,7 +45,11 @@
     "target_file_path": null,
     "start_line": 1,
     "end_line": 1,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "import json"
   },
   {
     "import_id": "imp_22ebe955f7ce4388",
@@ -63,7 +71,11 @@
     "target_file_path": null,
     "start_line": 2,
     "end_line": 2,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "import hashlib"
   },
   {
     "import_id": "imp_0a739bce7f654683",
@@ -85,7 +97,11 @@
     "target_file_path": null,
     "start_line": 3,
     "end_line": 3,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "import os"
   },
   {
     "import_id": "imp_5841860e4c7debd4",
@@ -107,7 +123,11 @@
     "target_file_path": null,
     "start_line": 4,
     "end_line": 4,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "from src.extractors.file_discovery_extractor import pathlib.Path"
   },
   {
     "import_id": "imp_3c8c5602f4bf1242",
@@ -129,7 +149,11 @@
     "target_file_path": null,
     "start_line": 5,
     "end_line": 5,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "from src.extractors.file_discovery_extractor import typing.Dict"
   },
   {
     "import_id": "imp_e293d740bf543906",
@@ -151,7 +175,11 @@
     "target_file_path": null,
     "start_line": 5,
     "end_line": 5,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "from src.extractors.file_discovery_extractor import typing.Any"
   },
   {
     "import_id": "imp_920a457cd8729d33",
@@ -173,7 +201,11 @@
     "target_file_path": null,
     "start_line": 5,
     "end_line": 5,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "from src.extractors.file_discovery_extractor import typing.List"
   },
   {
     "import_id": "imp_86bcab7a0753e899",
@@ -195,7 +227,11 @@
     "target_file_path": null,
     "start_line": 5,
     "end_line": 5,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "11149aee5ea20b49",
+    "source_path": "src\\extractors\\file_discovery_extractor.py",
+    "import_text": "from src.extractors.file_discovery_extractor import typing.Set"
   },
   {
     "import_id": "imp_5059f9445cfabb58",
@@ -217,7 +253,11 @@
     "target_file_path": null,
     "start_line": 1,
     "end_line": 1,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "import json"
   },
   {
     "import_id": "imp_911fddaad35a9f94",
@@ -239,7 +279,11 @@
     "target_file_path": null,
     "start_line": 3,
     "end_line": 3,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "import os"
   },
   {
     "import_id": "imp_9bf2f388f43ccc96",
@@ -261,7 +305,11 @@
     "target_file_path": null,
     "start_line": 4,
     "end_line": 4,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "from src.extractors.project_manifest_extractor import datetime.datetime"
   },
   {
     "import_id": "imp_1312cab98d51cbbb",
@@ -283,7 +331,11 @@
     "target_file_path": null,
     "start_line": 5,
     "end_line": 5,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "from src.extractors.project_manifest_extractor import pathlib.Path"
   },
   {
     "import_id": "imp_003767307b2cc2f4",
@@ -305,7 +357,11 @@
     "target_file_path": null,
     "start_line": 6,
     "end_line": 6,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "from src.extractors.project_manifest_extractor import typing.Dict"
   },
   {
     "import_id": "imp_db730985a76a1b08",
@@ -327,7 +383,11 @@
     "target_file_path": null,
     "start_line": 6,
     "end_line": 6,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "from src.extractors.project_manifest_extractor import typing.Any"
   },
   {
     "import_id": "imp_ca8cbf688acef6e2",
@@ -349,6 +409,10 @@
     "target_file_path": null,
     "start_line": 6,
     "end_line": 6,
-    "risk_flags": []
+    "risk_flags": [],
+    "project_id": "proj_ais_rts",
+    "source_file_id": "859e97b1fcfd348e",
+    "source_path": "src\\extractors\\project_manifest_extractor.py",
+    "import_text": "from src.extractors.project_manifest_extractor import typing.List"
   }
 ]

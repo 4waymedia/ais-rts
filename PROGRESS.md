@@ -58,7 +58,15 @@
 - [x] Move semantic classification logic from src/extractors/ to src/classifiers/
 
 ### Phase 10 — Contract Validation
-- [ ] Validate canonical contracts
+- [x] Build contract_validator.py in src/validation/
+- [x] Validate required fields across all 17 contracts
+- [x] Validate stable ID prefixes (proj_, fld_, file_, sym_, imp_, cfg_, de_, entuse_, dep_, depuse_, ep_, epbind_, resp_, feat_, filesem_, symsem_)
+- [x] Validate enum values (file_type, symbol_type, source_kind, usage_type, endpoint_type, etc.)
+- [x] Cross-reference validation (file_id, config_key_id, entity_id, endpoint_id, symbol_id)
+- [x] Fix all data issues: missing fields, empty fields, wrong ID prefixes, broken cross-references
+- [x] Output: data/validation/latest_validation_report.json
+- [x] Build fix_data_issues.py for automated data repair
+- [ ] 66 warnings remain (missing derived files, ID prefix mismatches in legacy extractors) — tracked for Phase 11+13
 
 ### Phase 11 — Derived Relationships
 - [ ] Generate derived graph-neutral relationships

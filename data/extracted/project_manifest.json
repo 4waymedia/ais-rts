@@ -12,5 +12,7 @@
     "data"
   ],
   "scan_timestamp": "2026-05-22T02:50:58.288089Z",
-  "scan_version": "1.0.0"
+  "scan_version": "1.0.0",
+  "project_id": "proj_ais_rts",
+  "name": "ais-rts"
 }
