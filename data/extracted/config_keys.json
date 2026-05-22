@@ -1,58 +1,12 @@
 [
-  {
-    "config_key_id": "cfg_159500287c06",
-    "project_id": "proj_ais_rts",
-    "name": "API_KEY",
-    "source_type": "env_var",
-    "description": "Configuration key: API_KEY"
-  },
-  {
-    "config_key_id": "cfg_01d2f16edf3f",
-    "project_id": "proj_ais_rts",
-    "name": "DATABASE_URL",
-    "source_type": "env_var",
-    "description": "Configuration key: DATABASE_URL"
-  },
-  {
-    "config_key_id": "cfg_3f67e8f4eecf",
-    "project_id": "proj_ais_rts",
-    "name": "DEBUG",
-    "source_type": "env_var",
-    "description": "Configuration key: DEBUG"
-  },
-  {
-    "config_key_id": "cfg_d59e0a547c60",
-    "project_id": "proj_ais_rts",
-    "name": "DEBUG_MODE",
-    "source_type": "env_var",
-    "description": "Configuration key: DEBUG_MODE"
-  },
-  {
-    "config_key_id": "cfg_124a65c4b692",
-    "project_id": "proj_ais_rts",
-    "name": "PORT",
-    "source_type": "env_var",
-    "description": "Configuration key: PORT"
-  },
-  {
-    "config_key_id": "cfg_576956b5291a",
-    "project_id": "proj_ais_rts",
-    "name": "SECRET_KEY",
-    "source_type": "env_var",
-    "description": "Configuration key: SECRET_KEY"
-  },
-  {
-    "config_key_id": "cfg_04476e43275e",
-    "project_id": "proj_ais_rts",
-    "name": "app_config.json",
-    "source_type": "yaml_config",
-    "description": "Configuration key: app_config.json"
-  },
-  {
-    "config_key_id": "cfg_19b9e49bf146",
-    "project_id": "proj_ais_rts",
-    "name": "get_db_config",
-    "source_type": "env_var",
-    "description": "Configuration key: get_db_config"
-  }
+  "AIS_RTS_STRICT",
+  "API_KEY",
+  "DATABASE_URL",
+  "DEBUG",
+  "DEBUG_MODE",
+  "PORT",
+  "SECRET_KEY",
+  "app_config.json",
+  "get_db_config",
+  "name"
 ]

@@ -2,8 +2,17 @@
 
 ## V1 Build Plan Status
 
-### Phase 0 — Repository Setup
+### Phase 0 — Development Environment and Repository Setup
 - [x] Create initial repo structure
+- [x] Build setup.py (4 install tiers: core, Kùzu, Qdrant/MCP, git hooks)
+- [x] Build scripts/run_all_extractors.py (pipeline runner for Phases 1–11)
+- [x] Build hooks/pre-commit.py (git hook template for commit-time validation)
+- [x] Stdlib-only core extraction (zero external pip dependencies for Phases 1–10)
+- [x] Kùzu as the only hard graph dependency (Phase 12)
+- [x] Qdrant, MCP SDK, pre-commit as optional install tiers
+- [x] setup.py verifies Python 3.10+, stdlib modules, SQLite
+- [x] setup.py generates requirements.txt from installed packages
+- [x] setup.py creates all project directories automatically
 
 ### Phase 1 — Project Manifest
 - [x] Build project manifest generation

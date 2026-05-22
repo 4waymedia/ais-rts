@@ -1,5 +1,82 @@
 [
   {
+    "data_entity_id": "de_4471f74a0ff5",
+    "project_id": "ais-rts",
+    "name": "pathlib",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_02d7d3475883",
+    "project_id": "ais-rts",
+    "name": "typing",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_6ef98568a038",
+    "project_id": "ais-rts",
+    "name": "fallback_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_971c419dd609",
+    "project_id": "ais-rts",
+    "name": "file",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_c94067f17bbe",
+    "project_id": "ais-rts",
+    "name": "file_metadata",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4c24b2612e94",
+    "project_id": "ais-rts",
+    "name": "metadata",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_3150ecd5e029",
+    "project_id": "ais-rts",
+    "name": "path",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_140f86aae51a",
+    "project_id": "ais-rts",
+    "name": "input",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_a17c9aaa61e8",
+    "project_id": "ais-rts",
+    "name": "data",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_ecabce61fb8c",
+    "project_id": "ais-rts",
+    "name": "qdrant_client",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_3030e728f154",
+    "project_id": "ais-rts",
+    "name": "args",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
     "data_entity_id": "de_a94a8fe5ccb1",
     "project_id": "ais-rts",
     "name": "test",
@@ -7,16 +84,23 @@
     "description": "Detected via regex as table"
   },
   {
-    "data_entity_id": "de_999a3419d995",
+    "data_entity_id": "de_3611ac014cd3",
     "project_id": "ais-rts",
-    "name": "os",
+    "name": "environ",
     "entity_type": "model",
     "description": "Detected via regex as model"
   },
   {
-    "data_entity_id": "de_3611ac014cd3",
+    "data_entity_id": "de_90f775f10468",
     "project_id": "ais-rts",
-    "name": "environ",
+    "name": "extractors",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_999a3419d995",
+    "project_id": "ais-rts",
+    "name": "os",
     "entity_type": "model",
     "description": "Detected via regex as model"
   },
@@ -33,13 +117,6 @@
     "name": "loader",
     "entity_type": "model",
     "description": "Detected via regex as model"
-  },
-  {
-    "data_entity_id": "de_02d7d3475883",
-    "project_id": "ais-rts",
-    "name": "typing",
-    "entity_type": "table",
-    "description": "Detected via regex as table"
   },
   {
     "data_entity_id": "de_5b7dcd14a4fa",
@@ -112,11 +189,102 @@
     "description": "Detected via regex as model"
   },
   {
-    "data_entity_id": "de_4471f74a0ff5",
+    "data_entity_id": "de_990e084bf113",
     "project_id": "ais-rts",
-    "name": "pathlib",
+    "name": "file_info",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_1c8a1fea140b",
+    "project_id": "ais-rts",
+    "name": "responsibility_names",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_fcd6053585de",
+    "project_id": "ais-rts",
+    "name": "feature_names",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_6f862b59f641",
+    "project_id": "ais-rts",
+    "name": "RESPONSIBILITY_DESCRIPTIONS",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_3439a9789940",
+    "project_id": "ais-rts",
+    "name": "FEATURE_DESCRIPTIONS",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_810a25d76c31",
+    "project_id": "ais-rts",
+    "name": "symbol",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_6c831aa3525a",
+    "project_id": "ais-rts",
+    "name": "RESPONSIBILITY_SLUGS",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_366f3eea33aa",
+    "project_id": "ais-rts",
+    "name": "FEATURE_SLUGS",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_fceb54ac844e",
+    "project_id": "ais-rts",
+    "name": "default_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_b6589fc6ab0d",
+    "project_id": "ais-rts",
+    "name": "0",
     "entity_type": "table",
     "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_3a0287565469",
+    "project_id": "ais-rts",
+    "name": "importance_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_b97063b5d95e",
+    "project_id": "ais-rts",
+    "name": "summary_parts",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_db7c8cf91385",
+    "project_id": "ais-rts",
+    "name": "possible",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_c5beef2de776",
+    "project_id": "ais-rts",
+    "name": "manifest",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
   },
   {
     "data_entity_id": "de_de73eac0c305",
@@ -154,25 +322,11 @@
     "description": "Detected via regex as table"
   },
   {
-    "data_entity_id": "de_990e084bf113",
-    "project_id": "ais-rts",
-    "name": "file_info",
-    "entity_type": "model",
-    "description": "Detected via regex as model"
-  },
-  {
     "data_entity_id": "de_c3ee137d4f22",
     "project_id": "ais-rts",
     "name": "table",
     "entity_type": "table",
     "description": "Detected via regex as table"
-  },
-  {
-    "data_entity_id": "de_c5beef2de776",
-    "project_id": "ais-rts",
-    "name": "manifest",
-    "entity_type": "model",
-    "description": "Detected via regex as model"
   },
   {
     "data_entity_id": "de_bbccdf2efb33",
@@ -285,5 +439,243 @@
     "name": "all",
     "entity_type": "table",
     "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_322a48f101a9",
+    "project_id": "ais-rts",
+    "name": "extracted",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_d18aac96b905",
+    "project_id": "ais-rts",
+    "name": "shared",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_649d69d4a033",
+    "project_id": "ais-rts",
+    "name": "imports",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_001a02cd0c7b",
+    "project_id": "ais-rts",
+    "name": "project_manifest",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_600ccd1b7156",
+    "project_id": "ais-rts",
+    "name": "de",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_881baaede9ab",
+    "project_id": "ais-rts",
+    "name": "ep",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_6454bd9297c1",
+    "project_id": "ais-rts",
+    "name": "feat",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_d1f10048a3c7",
+    "project_id": "ais-rts",
+    "name": "resp",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_afffdd08d81d",
+    "project_id": "ais-rts",
+    "name": "folder",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_3a98199c80e8",
+    "project_id": "ais-rts",
+    "name": "file_obj",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_7ebbccbf2a9e",
+    "project_id": "ais-rts",
+    "name": "imp",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_c629ba0ed338",
+    "project_id": "ais-rts",
+    "name": "usage",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4a9fb8d92972",
+    "project_id": "ais-rts",
+    "name": "binding",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_026ab2fab046",
+    "project_id": "ais-rts",
+    "name": "resolved",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_26d0f3d8eb6e",
+    "project_id": "ais-rts",
+    "name": "file_by_id",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4a8858013fa7",
+    "project_id": "ais-rts",
+    "name": "data_entity_by_id",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_e711631380ef",
+    "project_id": "ais-rts",
+    "name": "entity",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_38cbdaa7d256",
+    "project_id": "ais-rts",
+    "name": "config_key_by_id",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_31dba6126ece",
+    "project_id": "ais-rts",
+    "name": "endpoint_by_id",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_e1e1a0024192",
+    "project_id": "ais-rts",
+    "name": "import_target_count",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_1ae39aa0fd19",
+    "project_id": "ais-rts",
+    "name": "entity_usage_count",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_76c7872c9845",
+    "project_id": "ais-rts",
+    "name": "config_usage_count",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_3f4bb586f04a",
+    "project_id": "ais-rts",
+    "name": "fs",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_cb1b8b6f9336",
+    "project_id": "ais-rts",
+    "name": "file_feature_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_9168f47c6864",
+    "project_id": "ais-rts",
+    "name": "feature_by_id",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_98ac9ced9b6d",
+    "project_id": "ais-rts",
+    "name": "EXPECTED_FILES",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_275a700078f0",
+    "project_id": "ais-rts",
+    "name": "record",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_b7699a1cad98",
+    "project_id": "ais-rts",
+    "name": "rec",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4683e789c34c",
+    "project_id": "ais-rts",
+    "name": "targets",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_8c59afd24db0",
+    "project_id": "ais-rts",
+    "name": "lang_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_46d31bfac7db",
+    "project_id": "ais-rts",
+    "name": "sym",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_e74b86fd13cf",
+    "project_id": "ais-rts",
+    "name": "file_map",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_9dedc4d1fb26",
+    "project_id": "ais-rts",
+    "name": "config_keys",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_40380bc1d358",
+    "project_id": "ais-rts",
+    "name": "self",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
   }
 ]

@@ -3,77 +3,90 @@
     "folder_id": "cdb4ee2aea69cc6a",
     "path": ".",
     "name": "ais-rts",
-    "project_id": "proj_ais_rts",
-    "parent_path": "root"
+    "parent_id": "root"
   },
   {
     "folder_id": "46b42b4229cd7a39",
     "path": "docs",
     "name": "docs",
-    "project_id": "proj_ais_rts",
-    "parent_path": "cdb4ee2aea69cc6a"
+    "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "a9fa9fda98d7712c",
+    "path": "hooks",
+    "name": "hooks",
+    "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "8c5967fd8486f344",
+    "path": "scripts",
+    "name": "scripts",
+    "parent_id": "cdb4ee2aea69cc6a"
   },
   {
     "folder_id": "25a6634263c1b1f6",
     "path": "src",
     "name": "src",
-    "project_id": "proj_ais_rts",
-    "parent_path": "cdb4ee2aea69cc6a"
+    "parent_id": "cdb4ee2aea69cc6a"
   },
   {
     "folder_id": "598b0aa4858c0b54",
     "path": "src\\classifiers",
     "name": "classifiers",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "3e749f4d83f27ff2",
     "path": "src\\cli",
     "name": "cli",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "42dcecefad14ea2b",
     "path": "src\\contracts",
     "name": "contracts",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "258c6b6fd60ff233",
     "path": "src\\extractors",
     "name": "extractors",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
+  },
+  {
+    "folder_id": "b4c0f85abac784c1",
+    "path": "src\\extractors\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "258c6b6fd60ff233"
   },
   {
     "folder_id": "af186e58c9af8dee",
     "path": "src\\graph",
     "name": "graph",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "50fab3482d81b864",
     "path": "src\\scope",
     "name": "scope",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "ccbff9acbcd55f14",
     "path": "src\\validation",
     "name": "validation",
-    "project_id": "proj_ais_rts",
-    "parent_path": "25a6634263c1b1f6"
+    "parent_id": "25a6634263c1b1f6"
   },
   {
     "folder_id": "59830ebc3a418411",
     "path": "tests",
     "name": "tests",
-    "project_id": "proj_ais_rts",
-    "parent_path": "cdb4ee2aea69cc6a"
+    "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "131f5d5911bcd2f3",
+    "path": "tests\\utils",
+    "name": "utils",
+    "parent_id": "59830ebc3a418411"
   }
 ]
