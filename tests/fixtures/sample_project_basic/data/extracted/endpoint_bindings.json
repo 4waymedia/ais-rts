@@ -1,0 +1,47 @@
+[
+  {
+    "endpoint_binding_id": "epbind_8786971eabc9",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_cdf0d3e2e7b2",
+    "target_kind": "file",
+    "target_id": "727290d1242cb545",
+    "target_path": "app\\main.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_50c2242a5739",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_e59a7478b90a",
+    "target_kind": "file",
+    "target_id": "6461cddc98bf638c",
+    "target_path": "app\\routes\\auth.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_876af2620568",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_9aae8b51c7e3",
+    "target_kind": "file",
+    "target_id": "6461cddc98bf638c",
+    "target_path": "app\\routes\\auth.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_ec1fe6f032e2",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_a829698b83ec",
+    "target_kind": "file",
+    "target_id": "0313f5bb49397f09",
+    "target_path": "app\\routes\\users.py",
+    "binding_type": "entrypoint_to"
+  },
+  {
+    "endpoint_binding_id": "epbind_156ed988757d",
+    "project_id": "ais-rts",
+    "endpoint_id": "ep_9c902958a57a",
+    "target_kind": "file",
+    "target_id": "0313f5bb49397f09",
+    "target_path": "app\\routes\\users.py",
+    "binding_type": "entrypoint_to"
+  }
+]

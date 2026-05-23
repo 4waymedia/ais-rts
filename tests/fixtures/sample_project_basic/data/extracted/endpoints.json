@@ -1,0 +1,37 @@
+[
+  {
+    "endpoint_id": "ep_cdf0d3e2e7b2",
+    "project_id": "ais-rts",
+    "name": "app_get_health",
+    "endpoint_type": "api_route",
+    "identifier": "/health"
+  },
+  {
+    "endpoint_id": "ep_e59a7478b90a",
+    "project_id": "ais-rts",
+    "name": "router_post_login",
+    "endpoint_type": "api_route",
+    "identifier": "/login"
+  },
+  {
+    "endpoint_id": "ep_9aae8b51c7e3",
+    "project_id": "ais-rts",
+    "name": "router_post_validate",
+    "endpoint_type": "api_route",
+    "identifier": "/validate"
+  },
+  {
+    "endpoint_id": "ep_a829698b83ec",
+    "project_id": "ais-rts",
+    "name": "router_get_{user_id}",
+    "endpoint_type": "api_route",
+    "identifier": "/{user_id}"
+  },
+  {
+    "endpoint_id": "ep_9c902958a57a",
+    "project_id": "ais-rts",
+    "name": "router_patch_{user_id}",
+    "endpoint_type": "api_route",
+    "identifier": "/{user_id}"
+  }
+]

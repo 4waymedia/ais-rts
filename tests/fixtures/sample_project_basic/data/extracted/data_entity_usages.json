@@ -1,0 +1,272 @@
+[
+  {
+    "entity_usage_id": "entuse_805398d886b5",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_c6e454d960df",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 1
+  },
+  {
+    "entity_usage_id": "entuse_5a7ef5f1a924",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4de95cbac47d",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 4
+  },
+  {
+    "entity_usage_id": "entuse_57882b52b73a",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3611ac014cd3",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 8
+  },
+  {
+    "entity_usage_id": "entuse_ca9b8984019e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3611ac014cd3",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 9
+  },
+  {
+    "entity_usage_id": "entuse_bdda7ef3bc50",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3611ac014cd3",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 10
+  },
+  {
+    "entity_usage_id": "entuse_b2be0bce81e4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_3611ac014cd3",
+    "source_kind": "file",
+    "source_id": "be5b1caf241bcd1e",
+    "source_path": "app\\config.py",
+    "usage_type": "read",
+    "line_number": 11
+  },
+  {
+    "entity_usage_id": "entuse_c0795ab4cba9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_41a1373cef2a",
+    "source_kind": "file",
+    "source_id": "727290d1242cb545",
+    "source_path": "app\\main.py",
+    "usage_type": "read",
+    "line_number": 3
+  },
+  {
+    "entity_usage_id": "entuse_8bd7454dc266",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "727290d1242cb545",
+    "source_path": "app\\main.py",
+    "usage_type": "read",
+    "line_number": 5
+  },
+  {
+    "entity_usage_id": "entuse_fb36e013d3d9",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "727290d1242cb545",
+    "source_path": "app\\main.py",
+    "usage_type": "read",
+    "line_number": 13
+  },
+  {
+    "entity_usage_id": "entuse_080cbaf3e917",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_196fee655be8",
+    "source_kind": "file",
+    "source_id": "3cc4430a51c880d6",
+    "source_path": "app\\models\\user.py",
+    "usage_type": "read",
+    "line_number": 3
+  },
+  {
+    "entity_usage_id": "entuse_065633649e27",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_41a1373cef2a",
+    "source_kind": "file",
+    "source_id": "6461cddc98bf638c",
+    "source_path": "app\\routes\\auth.py",
+    "usage_type": "read",
+    "line_number": 3
+  },
+  {
+    "entity_usage_id": "entuse_3a30a3f535fb",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "6461cddc98bf638c",
+    "source_path": "app\\routes\\auth.py",
+    "usage_type": "read",
+    "line_number": 5
+  },
+  {
+    "entity_usage_id": "entuse_dbef21096e03",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_41a1373cef2a",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 3
+  },
+  {
+    "entity_usage_id": "entuse_7101c13bbce4",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 5
+  },
+  {
+    "entity_usage_id": "entuse_853e615f3764",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 6
+  },
+  {
+    "entity_usage_id": "entuse_c883cc8c4c1c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 7
+  },
+  {
+    "entity_usage_id": "entuse_1a97fb194c96",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 14
+  },
+  {
+    "entity_usage_id": "entuse_8dce16c5fba2",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_77eb1db6cb81",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 18
+  },
+  {
+    "entity_usage_id": "entuse_58222eeee7b7",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_77eb1db6cb81",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 28
+  },
+  {
+    "entity_usage_id": "entuse_c25f3a188317",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_4cf5bc59bee9",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_738bf0ee200c",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_de73eac0c305",
+    "source_kind": "file",
+    "source_id": "0313f5bb49397f09",
+    "source_path": "app\\routes\\users.py",
+    "usage_type": "read",
+    "line_number": 56
+  },
+  {
+    "entity_usage_id": "entuse_426d4a92df3e",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "e0bd25ce35c31b60",
+    "source_path": "app\\services\\auth_service.py",
+    "usage_type": "read",
+    "line_number": 6
+  },
+  {
+    "entity_usage_id": "entuse_6b68067e8315",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_02d7d3475883",
+    "source_kind": "file",
+    "source_id": "6b00064a82034f19",
+    "source_path": "app\\services\\user_service.py",
+    "usage_type": "read",
+    "line_number": 3
+  },
+  {
+    "entity_usage_id": "entuse_bd88e36e97bd",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_7d1043473d55",
+    "source_kind": "file",
+    "source_id": "6b00064a82034f19",
+    "source_path": "app\\services\\user_service.py",
+    "usage_type": "read",
+    "line_number": 5
+  },
+  {
+    "entity_usage_id": "entuse_3a1653fb5be1",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_5b7dcd14a4fa",
+    "source_kind": "file",
+    "source_id": "6b00064a82034f19",
+    "source_path": "app\\services\\user_service.py",
+    "usage_type": "read",
+    "line_number": 24
+  },
+  {
+    "entity_usage_id": "entuse_c0f21bf580d6",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_de73eac0c305",
+    "source_kind": "file",
+    "source_id": "6b00064a82034f19",
+    "source_path": "app\\services\\user_service.py",
+    "usage_type": "read",
+    "line_number": 34
+  },
+  {
+    "entity_usage_id": "entuse_bc35e418ed4d",
+    "project_id": "ais-rts",
+    "data_entity_id": "de_5b7dcd14a4fa",
+    "source_kind": "file",
+    "source_id": "6b00064a82034f19",
+    "source_path": "app\\services\\user_service.py",
+    "usage_type": "read",
+    "line_number": 35
+  }
+]
