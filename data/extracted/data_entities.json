@@ -17164,6 +17164,13 @@
     "description": "Detected via regex as model"
   },
   {
+    "data_entity_id": "de_aa1553beed5d",
+    "project_id": "ais-rts",
+    "name": "ir",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
     "data_entity_id": "de_90f775f10468",
     "project_id": "ais-rts",
     "name": "extractors",
@@ -17596,6 +17603,13 @@
     "name": "editing",
     "entity_type": "table",
     "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_05535ecff78e",
+    "project_id": "ais-rts",
+    "name": "summary",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
   },
   {
     "data_entity_id": "de_b534c5bb1c8e",

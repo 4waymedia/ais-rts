@@ -76,18 +76,18 @@
     "path": "PROGRESS.md",
     "name": "PROGRESS.md",
     "extension": ".md",
-    "size_bytes": 10853,
-    "line_count": 190,
-    "hash": "d7bfffeab94ee6fead0f754ddd8aa319b67f376040a20f9a842473a0a2a8a1b7"
+    "size_bytes": 12545,
+    "line_count": 214,
+    "hash": "8a36f7a69f68883a9fd840865248061049515b9c00d2650a09bdfade3c75de8c"
   },
   {
     "file_id": "b335630551682c19",
     "path": "README.md",
     "name": "README.md",
     "extension": ".md",
-    "size_bytes": 6632,
-    "line_count": 169,
-    "hash": "d713d523c3de2b36fc1668330ea4b51115e3868eeea03ca4aeee9c1717708860"
+    "size_bytes": 8186,
+    "line_count": 211,
+    "hash": "c34391fed27809e563fcd178eee1875e578a2773ca5b902339852d7a00751c1c"
   },
   {
     "file_id": "4d7c51b1efe9043e",
@@ -43879,18 +43879,18 @@
     "path": "hooks\\pre-commit.py",
     "name": "pre-commit.py",
     "extension": ".py",
-    "size_bytes": 3683,
-    "line_count": 119,
-    "hash": "627911e1830f3faede9c7b1595f8dfb6b15a7f0aa44c33b5f09ea0416a4c8b15"
+    "size_bytes": 6087,
+    "line_count": 180,
+    "hash": "abf6e7d0babea80c13159d6376ff34396d84fa4ce63cc803ade3e5c2236e5bfb"
   },
   {
     "file_id": "cc18300735163609",
     "path": "scripts\\run_all_extractors.py",
     "name": "run_all_extractors.py",
     "extension": ".py",
-    "size_bytes": 7745,
-    "line_count": 207,
-    "hash": "3e435190927d4a0425385f3b160578f4d89ad31d210a007940ad18606e6e124f"
+    "size_bytes": 6318,
+    "line_count": 162,
+    "hash": "158b13f17cb70b6cca3889d58e6b819242cf1965ffc7fe844307cd52c1ac0896"
   },
   {
     "file_id": "8eed3351c6ed537d",
@@ -43960,9 +43960,9 @@
     "path": "src\\cli\\main.py",
     "name": "main.py",
     "extension": ".py",
-    "size_bytes": 12323,
-    "line_count": 309,
-    "hash": "8094582a2798c100a0af5bcb3c5714e5054ca95b772958ee9d85c252670cd4b3"
+    "size_bytes": 13987,
+    "line_count": 348,
+    "hash": "c02f572ec9b942de89610c546de5a13e1ae16347991164b1822493343359e355"
   },
   {
     "file_id": "a9bff05f3b3562ca",
@@ -44061,7 +44061,7 @@
     "extension": ".pyc",
     "size_bytes": 19087,
     "line_count": 275,
-    "hash": "1d8f56a2196a8ce16cea6aa88d1c34666126bc917196c57f7081b58d02958fff"
+    "hash": "d7cd05a116dc70538ac79d9472d44eb12d999b697a69baccfe4b61abb4dc5116"
   },
   {
     "file_id": "316266afdf69385d",
@@ -44070,7 +44070,7 @@
     "extension": ".pyc",
     "size_bytes": 10945,
     "line_count": 131,
-    "hash": "1aa8588a13eaa83f72bbdbf52f96450cc3fad3f7731ff9d62ce6e2963e6c005d"
+    "hash": "76e117baa84f39041bb4182c356a479aa3c3e4333b2689491f2b1f7cf35af31e"
   },
   {
     "file_id": "d47737dd8fa20110",
@@ -44079,7 +44079,7 @@
     "extension": ".pyc",
     "size_bytes": 16017,
     "line_count": 211,
-    "hash": "e4000465a0b4a92b924057b2926c9ab6b71a8e353891fbd0c42df49e42e09c6a"
+    "hash": "d385ea32b4fbf4c928ad7b575f108a9e75a3fdcbcf44d97c3ab10401f0a47582"
   },
   {
     "file_id": "6b63311366658a30",
@@ -44097,7 +44097,7 @@
     "extension": ".pyc",
     "size_bytes": 22024,
     "line_count": 268,
-    "hash": "64e677e3946780143b91e66253931a023af9eed0d6fe41d7928d8eae5b200a4b"
+    "hash": "b0e3b311065c3ced6d3541c44f9940ae123edc4f8935075d06c7a263b56e2eaf"
   },
   {
     "file_id": "a464439f51865da6",
@@ -44115,7 +44115,7 @@
     "extension": ".pyc",
     "size_bytes": 21697,
     "line_count": 260,
-    "hash": "480fde215124b7777927167a36a9f0f54422242d9a190cd0456ceae4fc459df9"
+    "hash": "3cd8a4b8a35112a5f2b26139ea5d5b51589e94fb6bd80add163680f360806995"
   },
   {
     "file_id": "ff67ea0546486746",
@@ -44190,6 +44190,24 @@
     "hash": "1191922274ad9dd9071e6db16081ba8939920adb43cc0317b189439a5be6a1e7"
   },
   {
+    "file_id": "2166d2742f81af2d",
+    "path": "src\\measurement\\session_tracker.py",
+    "name": "session_tracker.py",
+    "extension": ".py",
+    "size_bytes": 13358,
+    "line_count": 325,
+    "hash": "df02b269fcbee46c2350302732a6ecec2470369eafc9a7d165c7959a1f511b09"
+  },
+  {
+    "file_id": "b5a113eb927a0c72",
+    "path": "src\\measurement\\__init__.py",
+    "name": "__init__.py",
+    "extension": ".py",
+    "size_bytes": 188,
+    "line_count": 8,
+    "hash": "ea2801bdaa180b98a595cdb611ee4d6e649aba2eca249569029ba58d49016e6b"
+  },
+  {
     "file_id": "16e20295cbcf5ad6",
     "path": "src\\scope\\scope_engine.py",
     "name": "scope_engine.py",
@@ -44233,6 +44251,24 @@
     "size_bytes": 4410,
     "line_count": 110,
     "hash": "f7fa7bced7275331129bffa4cd4e3772232033e2217e98fa91f44cddfbc6fe53"
+  },
+  {
+    "file_id": "a2fcab4e8950db77",
+    "path": "tests\\test_end_to_end.py",
+    "name": "test_end_to_end.py",
+    "extension": ".py",
+    "size_bytes": 5232,
+    "line_count": 135,
+    "hash": "8f99cd170f3923356ed585308a9d49acd5bdc1d7cc8bc40050b58227341253c2"
+  },
+  {
+    "file_id": "507416a606b490e3",
+    "path": "tests\\fixtures\\expected\\sample_project_basic_expected.json",
+    "name": "sample_project_basic_expected.json",
+    "extension": ".json",
+    "size_bytes": 459,
+    "line_count": 14,
+    "hash": "24332608773fcb2b23dcfc82da2b3a52ae6e49dfb5eba20bdc96af1cfe43292c"
   },
   {
     "file_id": "9cb9a499a18dc671",

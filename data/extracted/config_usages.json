@@ -13876,15 +13876,15 @@
     "risk_flags": []
   },
   {
-    "usage_id": "cfg_fa88961f09ea97d1",
+    "usage_id": "cfg_75e944889dc89008",
     "file_id": "c6cad3929c71e60b",
     "file_path": "hooks\\pre-commit.py",
     "config_key": "AIS_RTS_STRICT",
     "access_type": "env_environ_get",
     "source_object": "os.environ",
     "source_method": "get",
-    "start_line": 36,
-    "end_line": 36,
+    "start_line": 32,
+    "end_line": 32,
     "is_mutation": false,
     "confidence": "high",
     "risk_flags": []
