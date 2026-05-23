@@ -1,0 +1,43 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AIS-RTS generated data
+data/graph/
+data/scope/
+data/extracted/
+data/semantic/
+data/derived/
+data/validation/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+*.egg-info/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
