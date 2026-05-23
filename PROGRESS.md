@@ -114,7 +114,18 @@
 - [x] Added path/name/extension/line_count/hash to File node schema
 
 ### Phase 15 — MCP Interface
-- [ ] Expose AIS-RTS through an MCP-compatible tool interface
+- [x] Install MCP SDK (mcp 1.27.1)
+- [x] Build ais_rts_server.py — 9 MCP tools
+- [x] Tool 1: boot_context — Load project manifest, protocol rules, tool index
+- [x] Tool 2: resolve_scope — Convert natural language into structured scope map
+- [x] Tool 3: require_files — Return files agent must read before editing
+- [x] Tool 4: validate_plan — Pre-edit checkpoint against resolved scope
+- [x] Tool 5: validate_edit_scope — Pre-apply edit boundary check
+- [x] Tool 6: lookup_symbol — Find functions, classes, configs, entities
+- [x] Tool 7: explain_file — Compact semantic file summary
+- [x] Tool 8: impact_analysis — Downstream impact identification
+- [x] Tool 9: protocol_status — Verify workflow protocol compliance
+- [x] Register in Cline MCP config (~/.continue/config.yaml)
 
 ### Phase 16 — Git/Hook Integration
 - [ ] Add tooling that makes AIS-RTS part of the development workflow
