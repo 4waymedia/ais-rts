@@ -106,7 +106,12 @@
 - [x] Output: src/scope/scope_engine.py
 
 ### Phase 14 — Progressive Initialization
-- [ ] Support incremental onboarding
+- [x] Build progressive_init.py — three scan modes: file, folder, request-driven
+- [x] Relationship depth expansion (BFS through LIKELY_IMPACTS edges)
+- [x] Filesystem depth support for folder scans
+- [x] Guided expansion suggestions with priority ranking (high/medium/low)
+- [x] File lookup by path property via Kùzu graph
+- [x] Added path/name/extension/line_count/hash to File node schema
 
 ### Phase 15 — MCP Interface
 - [ ] Expose AIS-RTS through an MCP-compatible tool interface

@@ -74,7 +74,7 @@ from graph_schema import (
 NODE_TABLES = [
     ("Project", "id STRING PRIMARY KEY"),
     ("Folder", "id STRING PRIMARY KEY"),
-    ("File", "id STRING PRIMARY KEY"),
+    ("File", "id STRING PRIMARY KEY, path STRING, name STRING, extension STRING, line_count INT64, hash STRING"),
     ("Symbol", "id STRING PRIMARY KEY"),
     ("Import", "id STRING PRIMARY KEY"),
     ("ConfigKey", "id STRING PRIMARY KEY"),
@@ -268,26 +268,45 @@ class KuzuProjection:
         return f"'{str(value)}'"
 
     def insert_nodes(self, table: str, records: List, id_field: str = "id") -> int:
-        """Insert node records into a table using CREATE."""
+        """Insert node records into a table using CREATE.
+
+        Uses graph_schema.project_node_for_kuzu() to project canonical fields
+        into Kùzu columns, if a schema exists for the table.
+        """
         if not records:
             return 0
 
         count = 0
+        schema = get_node_schema(table)
 
         for record in records:
             # Handle string records (e.g., config_keys.json is a list of strings)
             if isinstance(record, str):
-                id_value = record
+                projected = {"id": record}
             elif isinstance(record, dict):
-                id_value = record.get(id_field) or record.get("id")
+                # Try schema-based projection first
+                if schema:
+                    projected = project_node_for_kuzu(table, record)
+                    if not projected:
+                        continue
+                else:
+                    id_value = record.get(id_field) or record.get("id")
+                    if not id_value:
+                        continue
+                    projected = {"id": id_value}
             else:
                 continue
 
-            if not id_value:
+            if "id" not in projected or not projected.get("id"):
                 continue
 
-            # Only insert the id field (schema is minimal)
-            query = f"CREATE (n:{table} {{id: {self.escape_value(id_value)}}})"
+            # Build the property string from projected fields
+            fields = []
+            for key, value in projected.items():
+                fields.append(f"{key}: {self.escape_value(value)}")
+
+            props = "{" + ", ".join(fields) + "}"
+            query = f"CREATE (n:{table} {props})"
             try:
                 self.conn.execute(query)
                 count += 1
