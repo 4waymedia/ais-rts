@@ -209,7 +209,92 @@
 - [x] Phone-based auth: AuthProvider + login page (2-step phone → code verification)
 - [x] AuthGuard: Route protection — redirects unauthenticated users to /login
 
-### Phase 21 — Deployment & Production Readiness
+### Phase 21 — Developer Onboarding, Packaging & Local Dashboard Readiness
+
+#### 21A — Python Package Consolidation
+- [x] Audit current repo structure (src/, scripts/, hooks/, tests/)
+- [x] Create `pyproject.toml` (PEP 621 metadata + setuptools build backend)
+- [x] Create `setup.cfg` (declarative setuptools config: extras, entry_points, classifiers)
+- [x] Add package entrypoint: `ais-rts` → `src.cli.main:main`
+- [x] Support `pip install -e .` (editable install verified working)
+- [x] Support GitHub install (`pip install git+https://github.com/4waymedia/ais-rts.git`)
+- [x] Remove hardcoded paths from setup.py dispatch logic
+
+#### 21B — CLI Developer Experience
+- [x] `ais-rts analyze` (was `scan` — runs full extraction pipeline)
+- [x] `ais-rts scope` (natural language → scope packet)
+- [x] `ais-rts init` (progressive initialization — file/folder/request modes)
+- [x] `ais-rts project` (build/rebuild Kùzu graph)
+- [x] `ais-rts status` (project health dashboard)
+- [x] `ais-rts clean` (tiered cleanup per docs/15_cleanup_and_maintenance.md)
+- [x] `ais-rts install-hook` / `ais-rts uninstall-hook`
+- [ ] `ais-rts doctor` (validate environment)
+- [ ] `ais-rts dashboard` (start local dashboard)
+- [ ] `ais-rts search` (semantic search interface)
+
+#### 21C — Project Initialization
+- [ ] Create local `.ais-rts/` project folder
+- [ ] Generate project config
+- [ ] Store scan outputs under `.ais-rts/scans/`
+- [ ] Store graph projection under `.ais-rts/graph/`
+- [ ] Store semantic index under `.ais-rts/semantic/`
+- [ ] Store logs under `.ais-rts/logs/`
+- [ ] Add recommended `.gitignore` entries
+
+#### 21D — Multi-Project Registry
+- [ ] Create global project registry at `~/.ais-rts/projects.json`
+- [ ] Register project on init
+- [ ] Track last scan time
+- [ ] Track scan status
+- [ ] Allow dashboard project switching
+- [ ] Allow CLI project listing
+
+#### 21E — Local Dashboard
+- [ ] Start dashboard from CLI
+- [ ] Show active project summary
+- [ ] Show scan status
+- [ ] Show extracted files/symbols/imports/config/entities
+- [ ] Show graph relationship counts
+- [ ] Show semantic summaries
+- [ ] Add project switcher
+- [ ] Add search/debug panel
+
+#### 21F — Semantic Search Test Interface
+- [ ] Add dashboard search box
+- [ ] Search active project
+- [ ] Return files, symbols, routes, configs, and relationships
+- [ ] Show confidence/relevance
+- [ ] Show why each result matched
+- [ ] Add “required files to read” output
+- [ ] Connect this behavior to future MCP `resolve_scope`
+
+#### 21G — Dependency Extras
+- [ ] Define base package dependencies
+- [ ] Define `[dashboard]` extras
+- [ ] Define `[graph]` extras
+- [ ] Define `[semantic]` extras
+- [ ] Define `[dev]` extras
+- [ ] Define `[all]` extras
+- [ ] Keep default install lightweight
+
+#### 21H — Developer Documentation
+- [ ] Write quickstart
+- [ ] Write install guide
+- [ ] Write CLI guide
+- [ ] Write dashboard guide
+- [ ] Write semantic search guide
+- [ ] Write troubleshooting guide
+- [ ] Update README around download-to-usability flow
+
+### Phase 22 — Post-Deployment Enhancements & Scaling
+- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
+- [ ] Incremental extraction system + git webhook support
+- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
+- [ ] Multi-repository support
+- [ ] Backup & recovery strategy for graph database
+- [ ] Full documentation + OpenAPI/Swagger docs
+
+### Phase 23 — Deployment & Production Readiness
 - [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
 - [ ] Multi-environment configuration (local/staging/production)
 - [ ] CI/CD pipeline (GitHub Actions)
@@ -219,14 +304,6 @@
 - [ ] Production deployment guide (local vs cloud)
 - [ ] Security hardening + monitoring
 - [ ] Load testing + final performance tuning
-
-### Phase 22 — Post-Deployment Enhancements & Scaling
-- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
-- [ ] Incremental extraction system + git webhook support
-- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
-- [ ] Multi-repository support
-- [ ] Backup & recovery strategy for graph database
-- [ ] Full documentation + OpenAPI/Swagger docs
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
@@ -238,6 +315,17 @@
 ├── README.md
 ├── CLAUDE.md
 ├── docs/
+├── frontend/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── login/
+│   │   │   ├── scope/
+│   │   │   └── users/
+│   │   ├── components/
+│   │   └── lib/
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── tailwind.config.ts
 ├── src/
 │   ├── extractors/
 │   ├── classifiers/

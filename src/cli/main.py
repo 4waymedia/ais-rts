@@ -277,6 +277,16 @@ def cmd_install_hook(args):
     print(f"   Strict mode: export AIS_RTS_STRICT=1 to block commits on validation failure")
 
 
+def cmd_clean(args):
+    """Run tiered cleanup of development artifacts."""
+    from src.cli.clean import clean_tier, cmd_status as clean_status
+
+    if getattr(args, "status", False):
+        clean_status()
+    else:
+        clean_tier(args.tier, not args.yes)
+
+
 def cmd_uninstall_hook(args):
     """Remove the AIS-RTS pre-commit hook from .git/hooks/pre-commit."""
     hook_target = PROJECT_ROOT / ".git" / "hooks" / "pre-commit"
@@ -335,6 +345,13 @@ def main():
     # uninstall-hook
     p_uninstall_hook = subparsers.add_parser("uninstall-hook", help="Remove AIS-RTS pre-commit hook")
     p_uninstall_hook.set_defaults(func=cmd_uninstall_hook)
+
+    # clean
+    p_clean = subparsers.add_parser("clean", help="Clean development artifacts (Tier 1/2/3)")
+    p_clean.add_argument("--tier", type=int, choices=[1, 2, 3], default=1, help="Cleanup tier (1-3)")
+    p_clean.add_argument("--dry-run", action="store_true", default=True, help="Preview only (default)")
+    p_clean.add_argument("--yes", action="store_true", help="Execute cleanup")
+    p_clean.set_defaults(func=cmd_clean)
 
     args = parser.parse_args()
     if args.command is None:
