@@ -37,6 +37,12 @@ dist/
 *.egg-info/
 build/
 
+# Frontend (Node.js)
+node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
 # Environment files
 .env
 .env.*
