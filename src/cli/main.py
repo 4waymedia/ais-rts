@@ -256,6 +256,37 @@ def cmd_status(args):
     print("=" * 40)
 
 
+def cmd_install_hook(args):
+    """Install the AIS-RTS pre-commit hook into .git/hooks/pre-commit."""
+    hook_source = PROJECT_ROOT / "hooks" / "pre-commit.py"
+    hook_target = PROJECT_ROOT / ".git" / "hooks" / "pre-commit"
+
+    if not hook_source.exists():
+        print(f"Error: Hook script not found at {hook_source}", file=sys.stderr)
+        sys.exit(1)
+    if not (PROJECT_ROOT / ".git").exists():
+        print("Error: Not a git repository (.git not found)", file=sys.stderr)
+        sys.exit(1)
+
+    # Read and write, ensuring it's executable
+    content = hook_source.read_text(encoding="utf-8")
+    hook_target.parent.mkdir(parents=True, exist_ok=True)
+    hook_target.write_text(content, encoding="utf-8")
+    hook_target.chmod(0o755)
+    print(f"✅ AIS-RTS pre-commit hook installed: {hook_target}")
+    print(f"   Strict mode: export AIS_RTS_STRICT=1 to block commits on validation failure")
+
+
+def cmd_uninstall_hook(args):
+    """Remove the AIS-RTS pre-commit hook from .git/hooks/pre-commit."""
+    hook_target = PROJECT_ROOT / ".git" / "hooks" / "pre-commit"
+    if hook_target.exists():
+        hook_target.unlink()
+        print(f"✅ AIS-RTS pre-commit hook removed: {hook_target}")
+    else:
+        print("No AIS-RTS pre-commit hook found.")
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="AIS-RTS — AI Scope Relationship Tracking System",
@@ -296,6 +327,14 @@ def main():
     # status
     p_status = subparsers.add_parser("status", help="Show project status")
     p_status.set_defaults(func=cmd_status)
+
+    # install-hook
+    p_install_hook = subparsers.add_parser("install-hook", help="Install AIS-RTS pre-commit hook")
+    p_install_hook.set_defaults(func=cmd_install_hook)
+
+    # uninstall-hook
+    p_uninstall_hook = subparsers.add_parser("uninstall-hook", help="Remove AIS-RTS pre-commit hook")
+    p_uninstall_hook.set_defaults(func=cmd_uninstall_hook)
 
     args = parser.parse_args()
     if args.command is None:
