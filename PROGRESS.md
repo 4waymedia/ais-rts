@@ -172,7 +172,10 @@
 - [x] Output: hooks/pre-commit.py
 
 ### Phase 17 — Measurement Harness
-- [ ] Track whether AIS-RTS improves AI coding
+- [x] Build SessionTracker: records scope lookups, files opened, hallucinations, correction turns, validation results
+- [x] Build MeasurementStore: persistent JSON store with AIS-RTS vs baseline aggregate summaries
+- [x] Build 6 benchmark tasks against fixture project (add route, modify response, find config, add field, trace auth, refactor)
+- [x] CLI: track (start session), benchmark (list tasks), summary (show aggregates)
 
 
 ├── README.md
