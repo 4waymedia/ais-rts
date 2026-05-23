@@ -6,6 +6,4200 @@
     "parent_id": "root"
   },
   {
+    "folder_id": "11615810ffb0831f",
+    "path": ".venv",
+    "name": ".venv",
+    "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "029a4fdce80af581",
+    "path": ".venv\\Include",
+    "name": "Include",
+    "parent_id": "11615810ffb0831f"
+  },
+  {
+    "folder_id": "c2fc45fa0c54e6bb",
+    "path": ".venv\\Include\\site",
+    "name": "site",
+    "parent_id": "029a4fdce80af581"
+  },
+  {
+    "folder_id": "c40298d5c32226c0",
+    "path": ".venv\\Include\\site\\python3.11",
+    "name": "python3.11",
+    "parent_id": "c2fc45fa0c54e6bb"
+  },
+  {
+    "folder_id": "57d683286742192c",
+    "path": ".venv\\Include\\site\\python3.11\\greenlet",
+    "name": "greenlet",
+    "parent_id": "c40298d5c32226c0"
+  },
+  {
+    "folder_id": "1d0247fbfd936a04",
+    "path": ".venv\\Lib",
+    "name": "Lib",
+    "parent_id": "11615810ffb0831f"
+  },
+  {
+    "folder_id": "e03958e98aef3b5e",
+    "path": ".venv\\Lib\\site-packages",
+    "name": "site-packages",
+    "parent_id": "1d0247fbfd936a04"
+  },
+  {
+    "folder_id": "6f62f9ce4e7dc76d",
+    "path": ".venv\\Lib\\site-packages\\adodbapi",
+    "name": "adodbapi",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "684f53bc65271591",
+    "path": ".venv\\Lib\\site-packages\\adodbapi\\examples",
+    "name": "examples",
+    "parent_id": "6f62f9ce4e7dc76d"
+  },
+  {
+    "folder_id": "48eb17f86778cd65",
+    "path": ".venv\\Lib\\site-packages\\adodbapi\\examples\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "684f53bc65271591"
+  },
+  {
+    "folder_id": "8f95fdddd57819c4",
+    "path": ".venv\\Lib\\site-packages\\adodbapi\\test",
+    "name": "test",
+    "parent_id": "6f62f9ce4e7dc76d"
+  },
+  {
+    "folder_id": "1a44c40150ad7fcd",
+    "path": ".venv\\Lib\\site-packages\\adodbapi\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8f95fdddd57819c4"
+  },
+  {
+    "folder_id": "ebbe7531388f62a5",
+    "path": ".venv\\Lib\\site-packages\\adodbapi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6f62f9ce4e7dc76d"
+  },
+  {
+    "folder_id": "ed1b19edaf6f8cce",
+    "path": ".venv\\Lib\\site-packages\\annotated_doc",
+    "name": "annotated_doc",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "a8799aea504e9762",
+    "path": ".venv\\Lib\\site-packages\\annotated_doc\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ed1b19edaf6f8cce"
+  },
+  {
+    "folder_id": "0af346f6518ff39d",
+    "path": ".venv\\Lib\\site-packages\\annotated_doc-0.0.4.dist-info",
+    "name": "annotated_doc-0.0.4.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "057ae078b56a17be",
+    "path": ".venv\\Lib\\site-packages\\annotated_doc-0.0.4.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "0af346f6518ff39d"
+  },
+  {
+    "folder_id": "5703b1435568991f",
+    "path": ".venv\\Lib\\site-packages\\annotated_types",
+    "name": "annotated_types",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "7f81bf8d072a596e",
+    "path": ".venv\\Lib\\site-packages\\annotated_types\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5703b1435568991f"
+  },
+  {
+    "folder_id": "d8769ab62f873c7f",
+    "path": ".venv\\Lib\\site-packages\\annotated_types-0.7.0.dist-info",
+    "name": "annotated_types-0.7.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "6e73d9f5a4b06870",
+    "path": ".venv\\Lib\\site-packages\\annotated_types-0.7.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "d8769ab62f873c7f"
+  },
+  {
+    "folder_id": "b1a7a5571809df8e",
+    "path": ".venv\\Lib\\site-packages\\anyio",
+    "name": "anyio",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "4e45f3a8e18192fc",
+    "path": ".venv\\Lib\\site-packages\\anyio\\abc",
+    "name": "abc",
+    "parent_id": "b1a7a5571809df8e"
+  },
+  {
+    "folder_id": "373a093bf079fbeb",
+    "path": ".venv\\Lib\\site-packages\\anyio\\abc\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4e45f3a8e18192fc"
+  },
+  {
+    "folder_id": "da830b2bfaa965d8",
+    "path": ".venv\\Lib\\site-packages\\anyio\\streams",
+    "name": "streams",
+    "parent_id": "b1a7a5571809df8e"
+  },
+  {
+    "folder_id": "c8d484a4f04dbdbf",
+    "path": ".venv\\Lib\\site-packages\\anyio\\streams\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "da830b2bfaa965d8"
+  },
+  {
+    "folder_id": "a8daa34c5ea02efa",
+    "path": ".venv\\Lib\\site-packages\\anyio\\_backends",
+    "name": "_backends",
+    "parent_id": "b1a7a5571809df8e"
+  },
+  {
+    "folder_id": "56e39af7496e0665",
+    "path": ".venv\\Lib\\site-packages\\anyio\\_backends\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a8daa34c5ea02efa"
+  },
+  {
+    "folder_id": "17c73c5ff42ebbb4",
+    "path": ".venv\\Lib\\site-packages\\anyio\\_core",
+    "name": "_core",
+    "parent_id": "b1a7a5571809df8e"
+  },
+  {
+    "folder_id": "75f14a16905edb87",
+    "path": ".venv\\Lib\\site-packages\\anyio\\_core\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "17c73c5ff42ebbb4"
+  },
+  {
+    "folder_id": "1c44e6e0200e8e02",
+    "path": ".venv\\Lib\\site-packages\\anyio\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b1a7a5571809df8e"
+  },
+  {
+    "folder_id": "295ab6e268959463",
+    "path": ".venv\\Lib\\site-packages\\anyio-4.13.0.dist-info",
+    "name": "anyio-4.13.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "9724b7cebcc6bca0",
+    "path": ".venv\\Lib\\site-packages\\anyio-4.13.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "295ab6e268959463"
+  },
+  {
+    "folder_id": "8310ca1cd8198c9a",
+    "path": ".venv\\Lib\\site-packages\\attr",
+    "name": "attr",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "077b8ab48c5a69c3",
+    "path": ".venv\\Lib\\site-packages\\attr\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8310ca1cd8198c9a"
+  },
+  {
+    "folder_id": "4dd3b375b494d83d",
+    "path": ".venv\\Lib\\site-packages\\attrs",
+    "name": "attrs",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "2c02581cf23b6f82",
+    "path": ".venv\\Lib\\site-packages\\attrs\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4dd3b375b494d83d"
+  },
+  {
+    "folder_id": "473e9d646cb047c8",
+    "path": ".venv\\Lib\\site-packages\\attrs-26.1.0.dist-info",
+    "name": "attrs-26.1.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "92fb7e55ed5d8cfc",
+    "path": ".venv\\Lib\\site-packages\\attrs-26.1.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "473e9d646cb047c8"
+  },
+  {
+    "folder_id": "73260c294ca1b876",
+    "path": ".venv\\Lib\\site-packages\\certifi",
+    "name": "certifi",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "86d19242973443ac",
+    "path": ".venv\\Lib\\site-packages\\certifi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "73260c294ca1b876"
+  },
+  {
+    "folder_id": "2e0409cc8b30abc8",
+    "path": ".venv\\Lib\\site-packages\\certifi-2026.5.20.dist-info",
+    "name": "certifi-2026.5.20.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "d295730c94c12561",
+    "path": ".venv\\Lib\\site-packages\\certifi-2026.5.20.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "2e0409cc8b30abc8"
+  },
+  {
+    "folder_id": "d8e0bf4e0b3a25c0",
+    "path": ".venv\\Lib\\site-packages\\cffi",
+    "name": "cffi",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "a407a55de4219f24",
+    "path": ".venv\\Lib\\site-packages\\cffi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d8e0bf4e0b3a25c0"
+  },
+  {
+    "folder_id": "88cfead1c85e760d",
+    "path": ".venv\\Lib\\site-packages\\cffi-2.0.0.dist-info",
+    "name": "cffi-2.0.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "fd6fad71074cd541",
+    "path": ".venv\\Lib\\site-packages\\cffi-2.0.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "88cfead1c85e760d"
+  },
+  {
+    "folder_id": "28bdb37f4e698896",
+    "path": ".venv\\Lib\\site-packages\\click",
+    "name": "click",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "53562ad3f6b99524",
+    "path": ".venv\\Lib\\site-packages\\click\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "28bdb37f4e698896"
+  },
+  {
+    "folder_id": "9608c2e7ef75a779",
+    "path": ".venv\\Lib\\site-packages\\click-8.4.1.dist-info",
+    "name": "click-8.4.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "970f012322193acb",
+    "path": ".venv\\Lib\\site-packages\\click-8.4.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "9608c2e7ef75a779"
+  },
+  {
+    "folder_id": "363c7dfba70f50c9",
+    "path": ".venv\\Lib\\site-packages\\colorama",
+    "name": "colorama",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "23829cf3fc37e1c7",
+    "path": ".venv\\Lib\\site-packages\\colorama\\tests",
+    "name": "tests",
+    "parent_id": "363c7dfba70f50c9"
+  },
+  {
+    "folder_id": "396f0c275ee52e74",
+    "path": ".venv\\Lib\\site-packages\\colorama\\tests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "23829cf3fc37e1c7"
+  },
+  {
+    "folder_id": "110591adc16cf58c",
+    "path": ".venv\\Lib\\site-packages\\colorama\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "363c7dfba70f50c9"
+  },
+  {
+    "folder_id": "5f5fe72d9aa52987",
+    "path": ".venv\\Lib\\site-packages\\colorama-0.4.6.dist-info",
+    "name": "colorama-0.4.6.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "410712d86f8404b0",
+    "path": ".venv\\Lib\\site-packages\\colorama-0.4.6.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "5f5fe72d9aa52987"
+  },
+  {
+    "folder_id": "5252fba189923ab0",
+    "path": ".venv\\Lib\\site-packages\\cryptography",
+    "name": "cryptography",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "ca28ecf92dbc3391",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat",
+    "name": "hazmat",
+    "parent_id": "5252fba189923ab0"
+  },
+  {
+    "folder_id": "a4136c120b3422e4",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\asn1",
+    "name": "asn1",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "07c91c2729de9e5a",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\asn1\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a4136c120b3422e4"
+  },
+  {
+    "folder_id": "4456f812b75f1d30",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\backends",
+    "name": "backends",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "7e47a75a2c05fa07",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\backends\\openssl",
+    "name": "openssl",
+    "parent_id": "4456f812b75f1d30"
+  },
+  {
+    "folder_id": "88e693edc9fe4247",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\backends\\openssl\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7e47a75a2c05fa07"
+  },
+  {
+    "folder_id": "05542b0e5f32475e",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\backends\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4456f812b75f1d30"
+  },
+  {
+    "folder_id": "c915e21da10485d0",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings",
+    "name": "bindings",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "e4cff6f7ea21846a",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings\\openssl",
+    "name": "openssl",
+    "parent_id": "c915e21da10485d0"
+  },
+  {
+    "folder_id": "8fd2218a8426a3ff",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings\\openssl\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e4cff6f7ea21846a"
+  },
+  {
+    "folder_id": "501b10aad8ca97ad",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings\\_rust",
+    "name": "_rust",
+    "parent_id": "c915e21da10485d0"
+  },
+  {
+    "folder_id": "b274e86124339095",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings\\_rust\\openssl",
+    "name": "openssl",
+    "parent_id": "501b10aad8ca97ad"
+  },
+  {
+    "folder_id": "5b9fa32397a4de4a",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\bindings\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c915e21da10485d0"
+  },
+  {
+    "folder_id": "a6a4b5bb1de00783",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\decrepit",
+    "name": "decrepit",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "329f8983877f667e",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\decrepit\\ciphers",
+    "name": "ciphers",
+    "parent_id": "a6a4b5bb1de00783"
+  },
+  {
+    "folder_id": "21b1e64aadc35517",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\decrepit\\ciphers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "329f8983877f667e"
+  },
+  {
+    "folder_id": "76a0aad27265cc39",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\decrepit\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a6a4b5bb1de00783"
+  },
+  {
+    "folder_id": "3117e3c52b7e10da",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives",
+    "name": "primitives",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "759738112ec45b49",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\asymmetric",
+    "name": "asymmetric",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "658929037a1fb468",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\asymmetric\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "759738112ec45b49"
+  },
+  {
+    "folder_id": "679a5c4b978ba711",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\ciphers",
+    "name": "ciphers",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "5b051e69eb64ff6d",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\ciphers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "679a5c4b978ba711"
+  },
+  {
+    "folder_id": "ba32cec5be603d9e",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\kdf",
+    "name": "kdf",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "afff8d6235050c30",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\kdf\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ba32cec5be603d9e"
+  },
+  {
+    "folder_id": "7e473c095ca769d4",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\serialization",
+    "name": "serialization",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "0e6bcd8e367aaa35",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\serialization\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7e473c095ca769d4"
+  },
+  {
+    "folder_id": "8434c3d29ab0bade",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\twofactor",
+    "name": "twofactor",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "2687c94f4aaa17f9",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\twofactor\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8434c3d29ab0bade"
+  },
+  {
+    "folder_id": "43307bd6e84c08b9",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\primitives\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3117e3c52b7e10da"
+  },
+  {
+    "folder_id": "56bb0234282600fe",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\hazmat\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ca28ecf92dbc3391"
+  },
+  {
+    "folder_id": "cc1b2fe0eea70f7a",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\x509",
+    "name": "x509",
+    "parent_id": "5252fba189923ab0"
+  },
+  {
+    "folder_id": "37743339dffdfc7a",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\x509\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "cc1b2fe0eea70f7a"
+  },
+  {
+    "folder_id": "94cdfd1e14003720",
+    "path": ".venv\\Lib\\site-packages\\cryptography\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5252fba189923ab0"
+  },
+  {
+    "folder_id": "760ad53a2aceab31",
+    "path": ".venv\\Lib\\site-packages\\cryptography-48.0.0.dist-info",
+    "name": "cryptography-48.0.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "4e7226332f849222",
+    "path": ".venv\\Lib\\site-packages\\cryptography-48.0.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "760ad53a2aceab31"
+  },
+  {
+    "folder_id": "494fa6bf30e8f607",
+    "path": ".venv\\Lib\\site-packages\\cryptography-48.0.0.dist-info\\sboms",
+    "name": "sboms",
+    "parent_id": "760ad53a2aceab31"
+  },
+  {
+    "folder_id": "21d3adb4e96caca9",
+    "path": ".venv\\Lib\\site-packages\\dotenv",
+    "name": "dotenv",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "4e6af0171f4d1f46",
+    "path": ".venv\\Lib\\site-packages\\dotenv\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "21d3adb4e96caca9"
+  },
+  {
+    "folder_id": "369b28853b467113",
+    "path": ".venv\\Lib\\site-packages\\fastapi",
+    "name": "fastapi",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "7a68fe49c14fd309",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\.agents",
+    "name": ".agents",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "3746e4cc78ac96fb",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\.agents\\skills",
+    "name": "skills",
+    "parent_id": "7a68fe49c14fd309"
+  },
+  {
+    "folder_id": "5ef6c2fc21b5ba5a",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\.agents\\skills\\fastapi",
+    "name": "fastapi",
+    "parent_id": "3746e4cc78ac96fb"
+  },
+  {
+    "folder_id": "6384d74ffdffe891",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\.agents\\skills\\fastapi\\references",
+    "name": "references",
+    "parent_id": "5ef6c2fc21b5ba5a"
+  },
+  {
+    "folder_id": "5545afbc98fccdb2",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\dependencies",
+    "name": "dependencies",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "f79898cbd0400375",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\dependencies\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5545afbc98fccdb2"
+  },
+  {
+    "folder_id": "a13b1c86aeae0f6c",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\middleware",
+    "name": "middleware",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "aebf4e76d0d5f11c",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\middleware\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a13b1c86aeae0f6c"
+  },
+  {
+    "folder_id": "0c06a12bfe745eb7",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\openapi",
+    "name": "openapi",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "18405450184a8233",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\openapi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0c06a12bfe745eb7"
+  },
+  {
+    "folder_id": "4cfb530d5bc9f86f",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\security",
+    "name": "security",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "7daaf2e5c0d2608d",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\security\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4cfb530d5bc9f86f"
+  },
+  {
+    "folder_id": "2b534aa28801214a",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\_compat",
+    "name": "_compat",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "4edd8a656f6fd29a",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\_compat\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2b534aa28801214a"
+  },
+  {
+    "folder_id": "1d4382fbc7f44c2e",
+    "path": ".venv\\Lib\\site-packages\\fastapi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "369b28853b467113"
+  },
+  {
+    "folder_id": "f1e1e5f40dc8be65",
+    "path": ".venv\\Lib\\site-packages\\fastapi-0.136.1.dist-info",
+    "name": "fastapi-0.136.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "f280353093123c68",
+    "path": ".venv\\Lib\\site-packages\\fastapi-0.136.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "f1e1e5f40dc8be65"
+  },
+  {
+    "folder_id": "71fb35437f258fda",
+    "path": ".venv\\Lib\\site-packages\\greenlet",
+    "name": "greenlet",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "0105eac64f55874d",
+    "path": ".venv\\Lib\\site-packages\\greenlet\\platform",
+    "name": "platform",
+    "parent_id": "71fb35437f258fda"
+  },
+  {
+    "folder_id": "061f1dadeaccc24a",
+    "path": ".venv\\Lib\\site-packages\\greenlet\\platform\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0105eac64f55874d"
+  },
+  {
+    "folder_id": "70c39d60c4f5ca53",
+    "path": ".venv\\Lib\\site-packages\\greenlet\\tests",
+    "name": "tests",
+    "parent_id": "71fb35437f258fda"
+  },
+  {
+    "folder_id": "4e34896026e41530",
+    "path": ".venv\\Lib\\site-packages\\greenlet\\tests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "70c39d60c4f5ca53"
+  },
+  {
+    "folder_id": "167be21154e0ae1b",
+    "path": ".venv\\Lib\\site-packages\\greenlet\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "71fb35437f258fda"
+  },
+  {
+    "folder_id": "aad208b2baf4bf8f",
+    "path": ".venv\\Lib\\site-packages\\greenlet-3.5.1.dist-info",
+    "name": "greenlet-3.5.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "b5a1cbb65a11829d",
+    "path": ".venv\\Lib\\site-packages\\greenlet-3.5.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "aad208b2baf4bf8f"
+  },
+  {
+    "folder_id": "fddb46093df21664",
+    "path": ".venv\\Lib\\site-packages\\h11",
+    "name": "h11",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "05fd38eac09447e1",
+    "path": ".venv\\Lib\\site-packages\\h11\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "fddb46093df21664"
+  },
+  {
+    "folder_id": "0b6ddef5f91ea674",
+    "path": ".venv\\Lib\\site-packages\\h11-0.16.0.dist-info",
+    "name": "h11-0.16.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "5a948ff669f2102b",
+    "path": ".venv\\Lib\\site-packages\\h11-0.16.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "0b6ddef5f91ea674"
+  },
+  {
+    "folder_id": "aaae202fa234bf45",
+    "path": ".venv\\Lib\\site-packages\\httpcore",
+    "name": "httpcore",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "6a459e40133d2a11",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_async",
+    "name": "_async",
+    "parent_id": "aaae202fa234bf45"
+  },
+  {
+    "folder_id": "ef37219fd77e9b85",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_async\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6a459e40133d2a11"
+  },
+  {
+    "folder_id": "8d2f5eb2513a0817",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_backends",
+    "name": "_backends",
+    "parent_id": "aaae202fa234bf45"
+  },
+  {
+    "folder_id": "08519c522d108392",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_backends\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8d2f5eb2513a0817"
+  },
+  {
+    "folder_id": "21c1d36ecd024f40",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_sync",
+    "name": "_sync",
+    "parent_id": "aaae202fa234bf45"
+  },
+  {
+    "folder_id": "ceb15e5a5477e333",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\_sync\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "21c1d36ecd024f40"
+  },
+  {
+    "folder_id": "09676293059ad456",
+    "path": ".venv\\Lib\\site-packages\\httpcore\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "aaae202fa234bf45"
+  },
+  {
+    "folder_id": "a1874c6bf89af4ab",
+    "path": ".venv\\Lib\\site-packages\\httpcore-1.0.9.dist-info",
+    "name": "httpcore-1.0.9.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "6198a4fdce038ee3",
+    "path": ".venv\\Lib\\site-packages\\httpcore-1.0.9.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "a1874c6bf89af4ab"
+  },
+  {
+    "folder_id": "28364a667ca3e465",
+    "path": ".venv\\Lib\\site-packages\\httpx",
+    "name": "httpx",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "e3055187d051b81e",
+    "path": ".venv\\Lib\\site-packages\\httpx\\_transports",
+    "name": "_transports",
+    "parent_id": "28364a667ca3e465"
+  },
+  {
+    "folder_id": "f51a043e971f320e",
+    "path": ".venv\\Lib\\site-packages\\httpx\\_transports\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e3055187d051b81e"
+  },
+  {
+    "folder_id": "26944fe48ca0330f",
+    "path": ".venv\\Lib\\site-packages\\httpx\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "28364a667ca3e465"
+  },
+  {
+    "folder_id": "834f6048c40340d9",
+    "path": ".venv\\Lib\\site-packages\\httpx-0.28.1.dist-info",
+    "name": "httpx-0.28.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "a67cf193055e4ee0",
+    "path": ".venv\\Lib\\site-packages\\httpx-0.28.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "834f6048c40340d9"
+  },
+  {
+    "folder_id": "b9e7c743790ae166",
+    "path": ".venv\\Lib\\site-packages\\httpx_sse",
+    "name": "httpx_sse",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "5a6201d0dfde89f9",
+    "path": ".venv\\Lib\\site-packages\\httpx_sse\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b9e7c743790ae166"
+  },
+  {
+    "folder_id": "ba77b4e3210c6469",
+    "path": ".venv\\Lib\\site-packages\\httpx_sse-0.4.3.dist-info",
+    "name": "httpx_sse-0.4.3.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "87770e00e2329eac",
+    "path": ".venv\\Lib\\site-packages\\httpx_sse-0.4.3.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "ba77b4e3210c6469"
+  },
+  {
+    "folder_id": "37ae6631daf465f2",
+    "path": ".venv\\Lib\\site-packages\\idna",
+    "name": "idna",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "7ed811f74924490f",
+    "path": ".venv\\Lib\\site-packages\\idna\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "37ae6631daf465f2"
+  },
+  {
+    "folder_id": "4ddffd2b8ac4aeda",
+    "path": ".venv\\Lib\\site-packages\\idna-3.16.dist-info",
+    "name": "idna-3.16.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "e842130e689b726b",
+    "path": ".venv\\Lib\\site-packages\\idna-3.16.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "4ddffd2b8ac4aeda"
+  },
+  {
+    "folder_id": "0497330faa7bd292",
+    "path": ".venv\\Lib\\site-packages\\isapi",
+    "name": "isapi",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "84310c86bb762a71",
+    "path": ".venv\\Lib\\site-packages\\isapi\\doc",
+    "name": "doc",
+    "parent_id": "0497330faa7bd292"
+  },
+  {
+    "folder_id": "94d359bd86e0c094",
+    "path": ".venv\\Lib\\site-packages\\isapi\\samples",
+    "name": "samples",
+    "parent_id": "0497330faa7bd292"
+  },
+  {
+    "folder_id": "9f1c4f14d8ea8694",
+    "path": ".venv\\Lib\\site-packages\\isapi\\samples\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "94d359bd86e0c094"
+  },
+  {
+    "folder_id": "f9ff29432a63cb70",
+    "path": ".venv\\Lib\\site-packages\\isapi\\test",
+    "name": "test",
+    "parent_id": "0497330faa7bd292"
+  },
+  {
+    "folder_id": "da156fd3bc0f52a2",
+    "path": ".venv\\Lib\\site-packages\\isapi\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f9ff29432a63cb70"
+  },
+  {
+    "folder_id": "ec9a1b5a29c0e4ec",
+    "path": ".venv\\Lib\\site-packages\\isapi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0497330faa7bd292"
+  },
+  {
+    "folder_id": "82ec2de21d3b42a3",
+    "path": ".venv\\Lib\\site-packages\\jsonschema",
+    "name": "jsonschema",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "9be6a78ce6d20afa",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\benchmarks",
+    "name": "benchmarks",
+    "parent_id": "82ec2de21d3b42a3"
+  },
+  {
+    "folder_id": "786217464770b565",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\benchmarks\\issue232",
+    "name": "issue232",
+    "parent_id": "9be6a78ce6d20afa"
+  },
+  {
+    "folder_id": "1ba4e74309500b64",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\benchmarks\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9be6a78ce6d20afa"
+  },
+  {
+    "folder_id": "0997219870cf4bac",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\tests",
+    "name": "tests",
+    "parent_id": "82ec2de21d3b42a3"
+  },
+  {
+    "folder_id": "7157392465bcc8c5",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\tests\\typing",
+    "name": "typing",
+    "parent_id": "0997219870cf4bac"
+  },
+  {
+    "folder_id": "adff8ca27fbc4786",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\tests\\typing\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7157392465bcc8c5"
+  },
+  {
+    "folder_id": "4e176b87d10641d2",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\tests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0997219870cf4bac"
+  },
+  {
+    "folder_id": "bac7b3f5ab803c06",
+    "path": ".venv\\Lib\\site-packages\\jsonschema\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "82ec2de21d3b42a3"
+  },
+  {
+    "folder_id": "8c273dad0c175d59",
+    "path": ".venv\\Lib\\site-packages\\jsonschema-4.26.0.dist-info",
+    "name": "jsonschema-4.26.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "4b47d2836a157de3",
+    "path": ".venv\\Lib\\site-packages\\jsonschema-4.26.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "8c273dad0c175d59"
+  },
+  {
+    "folder_id": "e41eff6b230316d4",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications",
+    "name": "jsonschema_specifications",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "fda6f466e2edaf38",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas",
+    "name": "schemas",
+    "parent_id": "e41eff6b230316d4"
+  },
+  {
+    "folder_id": "4a59ca6d2cfda1eb",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft201909",
+    "name": "draft201909",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "13d9b6ec3144418d",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft201909\\vocabularies",
+    "name": "vocabularies",
+    "parent_id": "4a59ca6d2cfda1eb"
+  },
+  {
+    "folder_id": "f0802b9978e57073",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft202012",
+    "name": "draft202012",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "78c7064081a5e710",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft202012\\vocabularies",
+    "name": "vocabularies",
+    "parent_id": "f0802b9978e57073"
+  },
+  {
+    "folder_id": "f959718b217c7665",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft3",
+    "name": "draft3",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "be403a4201fab069",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft4",
+    "name": "draft4",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "e27bdd5fc11e2ee3",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft6",
+    "name": "draft6",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "797e1cbd825a1640",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\schemas\\draft7",
+    "name": "draft7",
+    "parent_id": "fda6f466e2edaf38"
+  },
+  {
+    "folder_id": "fda607189c55ea96",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\tests",
+    "name": "tests",
+    "parent_id": "e41eff6b230316d4"
+  },
+  {
+    "folder_id": "51da16c5bf4cde21",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\tests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "fda607189c55ea96"
+  },
+  {
+    "folder_id": "702d5a64f95a49c8",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e41eff6b230316d4"
+  },
+  {
+    "folder_id": "574342a58deea0ff",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications-2025.9.1.dist-info",
+    "name": "jsonschema_specifications-2025.9.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "8d7b2b99a71be3f7",
+    "path": ".venv\\Lib\\site-packages\\jsonschema_specifications-2025.9.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "574342a58deea0ff"
+  },
+  {
+    "folder_id": "8084120cd88c1695",
+    "path": ".venv\\Lib\\site-packages\\jwt",
+    "name": "jwt",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "e853e5b4150d19df",
+    "path": ".venv\\Lib\\site-packages\\jwt\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8084120cd88c1695"
+  },
+  {
+    "folder_id": "f78d819007836f1a",
+    "path": ".venv\\Lib\\site-packages\\kuzu",
+    "name": "kuzu",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "fb87fd1d54b671c2",
+    "path": ".venv\\Lib\\site-packages\\kuzu\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f78d819007836f1a"
+  },
+  {
+    "folder_id": "e65e12e43a5144ff",
+    "path": ".venv\\Lib\\site-packages\\kuzu-0.11.3.dist-info",
+    "name": "kuzu-0.11.3.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "e8a28f51d6499ddc",
+    "path": ".venv\\Lib\\site-packages\\kuzu-0.11.3.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "e65e12e43a5144ff"
+  },
+  {
+    "folder_id": "4be8469d0cba367b",
+    "path": ".venv\\Lib\\site-packages\\mcp",
+    "name": "mcp",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "f32cce82959800ae",
+    "path": ".venv\\Lib\\site-packages\\mcp\\cli",
+    "name": "cli",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "43ae09f4fa173ef3",
+    "path": ".venv\\Lib\\site-packages\\mcp\\cli\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f32cce82959800ae"
+  },
+  {
+    "folder_id": "f44d2a1c465b6cb3",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client",
+    "name": "client",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "3975706ac452cc59",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\auth",
+    "name": "auth",
+    "parent_id": "f44d2a1c465b6cb3"
+  },
+  {
+    "folder_id": "355c2ea5cd769690",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\auth\\extensions",
+    "name": "extensions",
+    "parent_id": "3975706ac452cc59"
+  },
+  {
+    "folder_id": "3ae2d057e5f96b8b",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\auth\\extensions\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "355c2ea5cd769690"
+  },
+  {
+    "folder_id": "babaac577863b674",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\auth\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3975706ac452cc59"
+  },
+  {
+    "folder_id": "c0aae38fed8db5f0",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\experimental",
+    "name": "experimental",
+    "parent_id": "f44d2a1c465b6cb3"
+  },
+  {
+    "folder_id": "0a239ed96c20201d",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\experimental\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c0aae38fed8db5f0"
+  },
+  {
+    "folder_id": "5c530b5e4c2ae166",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\stdio",
+    "name": "stdio",
+    "parent_id": "f44d2a1c465b6cb3"
+  },
+  {
+    "folder_id": "6623bcba132bb11d",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\stdio\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5c530b5e4c2ae166"
+  },
+  {
+    "folder_id": "caf6612fa8f7f0be",
+    "path": ".venv\\Lib\\site-packages\\mcp\\client\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f44d2a1c465b6cb3"
+  },
+  {
+    "folder_id": "0f6b29efdc8945a4",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os",
+    "name": "os",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "3ac23832cad6896d",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os\\posix",
+    "name": "posix",
+    "parent_id": "0f6b29efdc8945a4"
+  },
+  {
+    "folder_id": "37ef08953135ef94",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os\\posix\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3ac23832cad6896d"
+  },
+  {
+    "folder_id": "391160d5cff80201",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os\\win32",
+    "name": "win32",
+    "parent_id": "0f6b29efdc8945a4"
+  },
+  {
+    "folder_id": "c78e4de5e082e999",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os\\win32\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "391160d5cff80201"
+  },
+  {
+    "folder_id": "f44350a0459fb3ad",
+    "path": ".venv\\Lib\\site-packages\\mcp\\os\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0f6b29efdc8945a4"
+  },
+  {
+    "folder_id": "944fd4403e00535e",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server",
+    "name": "server",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "8c25d51728c4b284",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth",
+    "name": "auth",
+    "parent_id": "944fd4403e00535e"
+  },
+  {
+    "folder_id": "d94c6571984236d4",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth\\handlers",
+    "name": "handlers",
+    "parent_id": "8c25d51728c4b284"
+  },
+  {
+    "folder_id": "f286770607d04739",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth\\handlers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d94c6571984236d4"
+  },
+  {
+    "folder_id": "636ba69787aeefca",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth\\middleware",
+    "name": "middleware",
+    "parent_id": "8c25d51728c4b284"
+  },
+  {
+    "folder_id": "fda76cc7d2e6fbf4",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth\\middleware\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "636ba69787aeefca"
+  },
+  {
+    "folder_id": "4520bc248f01680e",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\auth\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8c25d51728c4b284"
+  },
+  {
+    "folder_id": "c6cf47278c19c8c2",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\experimental",
+    "name": "experimental",
+    "parent_id": "944fd4403e00535e"
+  },
+  {
+    "folder_id": "6656fa828465b908",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\experimental\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c6cf47278c19c8c2"
+  },
+  {
+    "folder_id": "c7fa750b68deae26",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp",
+    "name": "fastmcp",
+    "parent_id": "944fd4403e00535e"
+  },
+  {
+    "folder_id": "322c51bc4aa5b44c",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\prompts",
+    "name": "prompts",
+    "parent_id": "c7fa750b68deae26"
+  },
+  {
+    "folder_id": "d0f17fd837527dd2",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\prompts\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "322c51bc4aa5b44c"
+  },
+  {
+    "folder_id": "7db057f488c0c4cb",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\resources",
+    "name": "resources",
+    "parent_id": "c7fa750b68deae26"
+  },
+  {
+    "folder_id": "2000b3fad83266b3",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\resources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7db057f488c0c4cb"
+  },
+  {
+    "folder_id": "a445de91c0b4b480",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\tools",
+    "name": "tools",
+    "parent_id": "c7fa750b68deae26"
+  },
+  {
+    "folder_id": "eb10dbd21f82bf87",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\tools\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a445de91c0b4b480"
+  },
+  {
+    "folder_id": "bca283a3cdecd618",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\utilities",
+    "name": "utilities",
+    "parent_id": "c7fa750b68deae26"
+  },
+  {
+    "folder_id": "105e6d607b1aa3ec",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\utilities\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "bca283a3cdecd618"
+  },
+  {
+    "folder_id": "53666e67e79a9760",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\fastmcp\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c7fa750b68deae26"
+  },
+  {
+    "folder_id": "bd34763661bb51ed",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\lowlevel",
+    "name": "lowlevel",
+    "parent_id": "944fd4403e00535e"
+  },
+  {
+    "folder_id": "387f415f1312b7ac",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\lowlevel\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "bd34763661bb51ed"
+  },
+  {
+    "folder_id": "162bef066b690fcb",
+    "path": ".venv\\Lib\\site-packages\\mcp\\server\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "944fd4403e00535e"
+  },
+  {
+    "folder_id": "f9c0e32129fd0031",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared",
+    "name": "shared",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "d1d5d0314041e809",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared\\experimental",
+    "name": "experimental",
+    "parent_id": "f9c0e32129fd0031"
+  },
+  {
+    "folder_id": "3c82ea3059e07654",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared\\experimental\\tasks",
+    "name": "tasks",
+    "parent_id": "d1d5d0314041e809"
+  },
+  {
+    "folder_id": "d4e46a6950b8a96c",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared\\experimental\\tasks\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3c82ea3059e07654"
+  },
+  {
+    "folder_id": "5db63a629ab17d61",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared\\experimental\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d1d5d0314041e809"
+  },
+  {
+    "folder_id": "bf2a049e26179bcc",
+    "path": ".venv\\Lib\\site-packages\\mcp\\shared\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f9c0e32129fd0031"
+  },
+  {
+    "folder_id": "b72ba02907955b75",
+    "path": ".venv\\Lib\\site-packages\\mcp\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4be8469d0cba367b"
+  },
+  {
+    "folder_id": "da19de7aa04e26d6",
+    "path": ".venv\\Lib\\site-packages\\mcp-1.27.1.dist-info",
+    "name": "mcp-1.27.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "a5b29c51cb4341ea",
+    "path": ".venv\\Lib\\site-packages\\mcp-1.27.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "da19de7aa04e26d6"
+  },
+  {
+    "folder_id": "28b6263d0f1ff72f",
+    "path": ".venv\\Lib\\site-packages\\multipart",
+    "name": "multipart",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "8fbddf341a55769e",
+    "path": ".venv\\Lib\\site-packages\\multipart\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "28b6263d0f1ff72f"
+  },
+  {
+    "folder_id": "1ec590e3e55e1b04",
+    "path": ".venv\\Lib\\site-packages\\pip",
+    "name": "pip",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "1c55ae2adc215a34",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal",
+    "name": "_internal",
+    "parent_id": "1ec590e3e55e1b04"
+  },
+  {
+    "folder_id": "3f78bf229b88b276",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\cli",
+    "name": "cli",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "76267e89b18be5e4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\cli\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3f78bf229b88b276"
+  },
+  {
+    "folder_id": "2deab474137091b6",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\commands",
+    "name": "commands",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "ac41eb9fcae0b401",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\commands\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2deab474137091b6"
+  },
+  {
+    "folder_id": "70a45b42612c55c4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\distributions",
+    "name": "distributions",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "f51d2456858ef032",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\distributions\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "70a45b42612c55c4"
+  },
+  {
+    "folder_id": "ff2e2857ba62423c",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\index",
+    "name": "index",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "f6bc901505dbd1a7",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\index\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ff2e2857ba62423c"
+  },
+  {
+    "folder_id": "a76db974d2780984",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\locations",
+    "name": "locations",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "71ea99ab870c9aea",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\locations\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a76db974d2780984"
+  },
+  {
+    "folder_id": "45e0f78be4b8fc64",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\metadata",
+    "name": "metadata",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "1f9aea3a4d66afad",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib",
+    "name": "importlib",
+    "parent_id": "45e0f78be4b8fc64"
+  },
+  {
+    "folder_id": "721603934909ec12",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1f9aea3a4d66afad"
+  },
+  {
+    "folder_id": "68532c5c50bc8d65",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\metadata\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "45e0f78be4b8fc64"
+  },
+  {
+    "folder_id": "4f2c1fd16f1e40bb",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\models",
+    "name": "models",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "f41e9432c028289a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\models\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4f2c1fd16f1e40bb"
+  },
+  {
+    "folder_id": "6fdefe4aefac2db3",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\network",
+    "name": "network",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "4a6b91c253a64ffc",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\network\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6fdefe4aefac2db3"
+  },
+  {
+    "folder_id": "888b1a12434c3aa0",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations",
+    "name": "operations",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "1e71cabae002dc35",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations\\build",
+    "name": "build",
+    "parent_id": "888b1a12434c3aa0"
+  },
+  {
+    "folder_id": "d33941fe40ed3bd9",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations\\build\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1e71cabae002dc35"
+  },
+  {
+    "folder_id": "7aab006c272bfa5b",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations\\install",
+    "name": "install",
+    "parent_id": "888b1a12434c3aa0"
+  },
+  {
+    "folder_id": "f1885a25413629bb",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations\\install\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7aab006c272bfa5b"
+  },
+  {
+    "folder_id": "954c85148671087e",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\operations\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "888b1a12434c3aa0"
+  },
+  {
+    "folder_id": "99e8480ea0b7664b",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\req",
+    "name": "req",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "6705ca6d01efed7d",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\req\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "99e8480ea0b7664b"
+  },
+  {
+    "folder_id": "d4d16d2ce6b2b761",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution",
+    "name": "resolution",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "64f17d61c700dc78",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution\\legacy",
+    "name": "legacy",
+    "parent_id": "d4d16d2ce6b2b761"
+  },
+  {
+    "folder_id": "2a30c738e4047a15",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution\\legacy\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "64f17d61c700dc78"
+  },
+  {
+    "folder_id": "59b4b6e33f04ff5a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution\\resolvelib",
+    "name": "resolvelib",
+    "parent_id": "d4d16d2ce6b2b761"
+  },
+  {
+    "folder_id": "90a14831f592753a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution\\resolvelib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "59b4b6e33f04ff5a"
+  },
+  {
+    "folder_id": "5d551e314b50a096",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\resolution\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d4d16d2ce6b2b761"
+  },
+  {
+    "folder_id": "b4849ea6f3dbd8bc",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\utils",
+    "name": "utils",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "4a884147adce77b4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\utils\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b4849ea6f3dbd8bc"
+  },
+  {
+    "folder_id": "298d4d90f52ad029",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\vcs",
+    "name": "vcs",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "21d84b333bb96842",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\vcs\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "298d4d90f52ad029"
+  },
+  {
+    "folder_id": "e7f46d407d09ed05",
+    "path": ".venv\\Lib\\site-packages\\pip\\_internal\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1c55ae2adc215a34"
+  },
+  {
+    "folder_id": "9e98f8a2c9264f9f",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor",
+    "name": "_vendor",
+    "parent_id": "1ec590e3e55e1b04"
+  },
+  {
+    "folder_id": "b25c228ec80b8b80",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\cachecontrol",
+    "name": "cachecontrol",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "9b5a63c9b476226d",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\cachecontrol\\caches",
+    "name": "caches",
+    "parent_id": "b25c228ec80b8b80"
+  },
+  {
+    "folder_id": "be013bfad25e8b23",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\cachecontrol\\caches\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9b5a63c9b476226d"
+  },
+  {
+    "folder_id": "4fd44b50c8ed6e7a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\cachecontrol\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b25c228ec80b8b80"
+  },
+  {
+    "folder_id": "be5a2960d5269a45",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\certifi",
+    "name": "certifi",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "dc79c97b5a9a5b06",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\certifi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "be5a2960d5269a45"
+  },
+  {
+    "folder_id": "627d16532d09f2d9",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\distlib",
+    "name": "distlib",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "748cbf30eefc687a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\distlib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "627d16532d09f2d9"
+  },
+  {
+    "folder_id": "e25e04bcfee894f6",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\distro",
+    "name": "distro",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "6e6c6a442994d1d2",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\distro\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e25e04bcfee894f6"
+  },
+  {
+    "folder_id": "09a715d78c5835f1",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\idna",
+    "name": "idna",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "9c1a370994eb1e39",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\idna\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "09a715d78c5835f1"
+  },
+  {
+    "folder_id": "d05ec9a7bdef9ac9",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\msgpack",
+    "name": "msgpack",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "fb156d23c6256083",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\msgpack\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d05ec9a7bdef9ac9"
+  },
+  {
+    "folder_id": "7088c0ad49f6aa7f",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\packaging",
+    "name": "packaging",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "d58b6f72d75d3445",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\licenses",
+    "name": "licenses",
+    "parent_id": "7088c0ad49f6aa7f"
+  },
+  {
+    "folder_id": "56908fce035fae58",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\licenses\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d58b6f72d75d3445"
+  },
+  {
+    "folder_id": "3117467ae8b9c278",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7088c0ad49f6aa7f"
+  },
+  {
+    "folder_id": "9d300f773a8043b6",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pkg_resources",
+    "name": "pkg_resources",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "3c755b26af7b4af4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pkg_resources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9d300f773a8043b6"
+  },
+  {
+    "folder_id": "74b514256a7e8661",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\platformdirs",
+    "name": "platformdirs",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "d500f30724306c96",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\platformdirs\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "74b514256a7e8661"
+  },
+  {
+    "folder_id": "62884cf40c056f2d",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments",
+    "name": "pygments",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "eac4fb60a8d0fc8c",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\filters",
+    "name": "filters",
+    "parent_id": "62884cf40c056f2d"
+  },
+  {
+    "folder_id": "59e73289354cacf5",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\filters\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "eac4fb60a8d0fc8c"
+  },
+  {
+    "folder_id": "af8178a5ae5304db",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\formatters",
+    "name": "formatters",
+    "parent_id": "62884cf40c056f2d"
+  },
+  {
+    "folder_id": "0f7e0d2a86b800a4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\formatters\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "af8178a5ae5304db"
+  },
+  {
+    "folder_id": "240d6e3885b9b12e",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\lexers",
+    "name": "lexers",
+    "parent_id": "62884cf40c056f2d"
+  },
+  {
+    "folder_id": "bd36462ceffcc321",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\lexers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "240d6e3885b9b12e"
+  },
+  {
+    "folder_id": "8a2362481188325f",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\styles",
+    "name": "styles",
+    "parent_id": "62884cf40c056f2d"
+  },
+  {
+    "folder_id": "d262de829924d9fd",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\styles\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8a2362481188325f"
+  },
+  {
+    "folder_id": "25da3f91b938da33",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pygments\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "62884cf40c056f2d"
+  },
+  {
+    "folder_id": "360e74d3bffd503c",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pyproject_hooks",
+    "name": "pyproject_hooks",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "02cd288953a4aa45",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pyproject_hooks\\_in_process",
+    "name": "_in_process",
+    "parent_id": "360e74d3bffd503c"
+  },
+  {
+    "folder_id": "03a980fabf842653",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pyproject_hooks\\_in_process\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "02cd288953a4aa45"
+  },
+  {
+    "folder_id": "cef78eaaa4e5273c",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\pyproject_hooks\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "360e74d3bffd503c"
+  },
+  {
+    "folder_id": "0962a75e031e4a84",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\requests",
+    "name": "requests",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "aa42ebab7355cbd8",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\requests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0962a75e031e4a84"
+  },
+  {
+    "folder_id": "a86c3fb1aee26df8",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\resolvelib",
+    "name": "resolvelib",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "63eb1501e7a70498",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\resolvelib\\resolvers",
+    "name": "resolvers",
+    "parent_id": "a86c3fb1aee26df8"
+  },
+  {
+    "folder_id": "22dae62a9fa22be4",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\resolvelib\\resolvers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "63eb1501e7a70498"
+  },
+  {
+    "folder_id": "cde30399eb7ae968",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\resolvelib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a86c3fb1aee26df8"
+  },
+  {
+    "folder_id": "8f526d73c4c292ef",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\rich",
+    "name": "rich",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "fe6a88e7ffbffb42",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\rich\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8f526d73c4c292ef"
+  },
+  {
+    "folder_id": "61cb6206f1741686",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\tomli",
+    "name": "tomli",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "f3b3691853ed4081",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "61cb6206f1741686"
+  },
+  {
+    "folder_id": "9b6f477e136b2a5d",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\tomli_w",
+    "name": "tomli_w",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "5906ef64cfb96376",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\tomli_w\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9b6f477e136b2a5d"
+  },
+  {
+    "folder_id": "a90524b26951260a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\truststore",
+    "name": "truststore",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "b8339d5cc0d58b65",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a90524b26951260a"
+  },
+  {
+    "folder_id": "c4434f37546f7a9d",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3",
+    "name": "urllib3",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "301776e16fd2f66a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\contrib",
+    "name": "contrib",
+    "parent_id": "c4434f37546f7a9d"
+  },
+  {
+    "folder_id": "3c867dbd7b350440",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\contrib\\emscripten",
+    "name": "emscripten",
+    "parent_id": "301776e16fd2f66a"
+  },
+  {
+    "folder_id": "5e305adc4acdaeb8",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\contrib\\emscripten\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3c867dbd7b350440"
+  },
+  {
+    "folder_id": "0fb956fbcafa9ccf",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\contrib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "301776e16fd2f66a"
+  },
+  {
+    "folder_id": "123b0999b1266a70",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\http2",
+    "name": "http2",
+    "parent_id": "c4434f37546f7a9d"
+  },
+  {
+    "folder_id": "4c1e77880a59b43a",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\http2\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "123b0999b1266a70"
+  },
+  {
+    "folder_id": "8049aeb362287f98",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\util",
+    "name": "util",
+    "parent_id": "c4434f37546f7a9d"
+  },
+  {
+    "folder_id": "052aa1c10be5a5dc",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\util\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8049aeb362287f98"
+  },
+  {
+    "folder_id": "27dac34319a556d2",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c4434f37546f7a9d"
+  },
+  {
+    "folder_id": "cd7ec237b04ed344",
+    "path": ".venv\\Lib\\site-packages\\pip\\_vendor\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9e98f8a2c9264f9f"
+  },
+  {
+    "folder_id": "431911cdfe287c8f",
+    "path": ".venv\\Lib\\site-packages\\pip\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1ec590e3e55e1b04"
+  },
+  {
+    "folder_id": "3e8c9576770465f8",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info",
+    "name": "pip-26.1.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "8df2c93f7806ab82",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "3e8c9576770465f8"
+  },
+  {
+    "folder_id": "a06a85cb23d483d1",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src",
+    "name": "src",
+    "parent_id": "8df2c93f7806ab82"
+  },
+  {
+    "folder_id": "e8d37d453ca0bb1e",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip",
+    "name": "pip",
+    "parent_id": "a06a85cb23d483d1"
+  },
+  {
+    "folder_id": "dd2222f07012f8b9",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor",
+    "name": "_vendor",
+    "parent_id": "e8d37d453ca0bb1e"
+  },
+  {
+    "folder_id": "f79d8ad8deab70e5",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\cachecontrol",
+    "name": "cachecontrol",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "329bcb438ec05fc7",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\certifi",
+    "name": "certifi",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "8841940f6eea129a",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\distlib",
+    "name": "distlib",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "ce03578c79befd0d",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\distro",
+    "name": "distro",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "8399510956b71f88",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\idna",
+    "name": "idna",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "7750c29c01fd1867",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\msgpack",
+    "name": "msgpack",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "761fc392571b9f23",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\packaging",
+    "name": "packaging",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "d5072e613d432a80",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\pkg_resources",
+    "name": "pkg_resources",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "6e3ee0f6d76a5500",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\platformdirs",
+    "name": "platformdirs",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "d3122af50eda2f57",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\pygments",
+    "name": "pygments",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "bd0d820e5a505226",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\pyproject_hooks",
+    "name": "pyproject_hooks",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "5486d2b683f5f9b6",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\requests",
+    "name": "requests",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "fe30116d4034f365",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\resolvelib",
+    "name": "resolvelib",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "a1ddae9df86dc0f1",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\rich",
+    "name": "rich",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "c5ffb75be01dbb7c",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\tomli",
+    "name": "tomli",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "02eacacb62652633",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\tomli_w",
+    "name": "tomli_w",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "a0c74357694567d1",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\truststore",
+    "name": "truststore",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "06b237d68561c682",
+    "path": ".venv\\Lib\\site-packages\\pip-26.1.1.dist-info\\licenses\\src\\pip\\_vendor\\urllib3",
+    "name": "urllib3",
+    "parent_id": "dd2222f07012f8b9"
+  },
+  {
+    "folder_id": "e17867862e1f7b1e",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources",
+    "name": "pkg_resources",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "2674a93ba1749bdf",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\extern",
+    "name": "extern",
+    "parent_id": "e17867862e1f7b1e"
+  },
+  {
+    "folder_id": "94749c2895ed0443",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\extern\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2674a93ba1749bdf"
+  },
+  {
+    "folder_id": "560b576423847ae1",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor",
+    "name": "_vendor",
+    "parent_id": "e17867862e1f7b1e"
+  },
+  {
+    "folder_id": "112eb6930a1d8985",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\importlib_resources",
+    "name": "importlib_resources",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "8989fd2a8a0b862b",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\importlib_resources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "112eb6930a1d8985"
+  },
+  {
+    "folder_id": "13cc5d638da7fe36",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\jaraco",
+    "name": "jaraco",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "38547acd6a49bea8",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\jaraco\\text",
+    "name": "text",
+    "parent_id": "13cc5d638da7fe36"
+  },
+  {
+    "folder_id": "4a045f054fc75a22",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\jaraco\\text\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "38547acd6a49bea8"
+  },
+  {
+    "folder_id": "85da905885be94b2",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\jaraco\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "13cc5d638da7fe36"
+  },
+  {
+    "folder_id": "55f77901d3ab06f0",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\more_itertools",
+    "name": "more_itertools",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "4f0bd0973248f439",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\more_itertools\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "55f77901d3ab06f0"
+  },
+  {
+    "folder_id": "2130fe2e6100acd1",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\packaging",
+    "name": "packaging",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "023c78a699c72eae",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\packaging\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2130fe2e6100acd1"
+  },
+  {
+    "folder_id": "57712f30107a4cde",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\pyparsing",
+    "name": "pyparsing",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "27a0c702cdc64749",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\pyparsing\\diagram",
+    "name": "diagram",
+    "parent_id": "57712f30107a4cde"
+  },
+  {
+    "folder_id": "b5690c15747075f0",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\pyparsing\\diagram\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "27a0c702cdc64749"
+  },
+  {
+    "folder_id": "542416250fb1ed4a",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\pyparsing\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "57712f30107a4cde"
+  },
+  {
+    "folder_id": "cacc761e5e44789b",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\_vendor\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "560b576423847ae1"
+  },
+  {
+    "folder_id": "a4d79f6968e28b5e",
+    "path": ".venv\\Lib\\site-packages\\pkg_resources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e17867862e1f7b1e"
+  },
+  {
+    "folder_id": "4ef4265bf4ff891c",
+    "path": ".venv\\Lib\\site-packages\\pycparser",
+    "name": "pycparser",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "e6726c1f6503e0da",
+    "path": ".venv\\Lib\\site-packages\\pycparser\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4ef4265bf4ff891c"
+  },
+  {
+    "folder_id": "781c8ad819a37025",
+    "path": ".venv\\Lib\\site-packages\\pycparser-3.0.dist-info",
+    "name": "pycparser-3.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "06b770e5d202edd2",
+    "path": ".venv\\Lib\\site-packages\\pycparser-3.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "781c8ad819a37025"
+  },
+  {
+    "folder_id": "125692147e168ef6",
+    "path": ".venv\\Lib\\site-packages\\pydantic",
+    "name": "pydantic",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "61fe0e21de0ba7b9",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\deprecated",
+    "name": "deprecated",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "c9560fa3ba22e979",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\deprecated\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "61fe0e21de0ba7b9"
+  },
+  {
+    "folder_id": "4e99362f689a2a42",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\experimental",
+    "name": "experimental",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "0269ba74e298a72a",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\experimental\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4e99362f689a2a42"
+  },
+  {
+    "folder_id": "bf72cbd5023ed1ab",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\plugin",
+    "name": "plugin",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "a9a7ee348636c2b4",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\plugin\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "bf72cbd5023ed1ab"
+  },
+  {
+    "folder_id": "ca4497e26f56238e",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\v1",
+    "name": "v1",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "b7b9fceabbf1a847",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\v1\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ca4497e26f56238e"
+  },
+  {
+    "folder_id": "e3f95e5f5f957705",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\_internal",
+    "name": "_internal",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "0919aea3959d7f98",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\_internal\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e3f95e5f5f957705"
+  },
+  {
+    "folder_id": "84316d27afe2a07c",
+    "path": ".venv\\Lib\\site-packages\\pydantic\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "125692147e168ef6"
+  },
+  {
+    "folder_id": "db165c3b4e1a39f5",
+    "path": ".venv\\Lib\\site-packages\\pydantic-2.13.4.dist-info",
+    "name": "pydantic-2.13.4.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "419415556ff6e103",
+    "path": ".venv\\Lib\\site-packages\\pydantic-2.13.4.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "db165c3b4e1a39f5"
+  },
+  {
+    "folder_id": "c04f2257b6c483a3",
+    "path": ".venv\\Lib\\site-packages\\pydantic_core",
+    "name": "pydantic_core",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "baffde413b52eadf",
+    "path": ".venv\\Lib\\site-packages\\pydantic_core\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c04f2257b6c483a3"
+  },
+  {
+    "folder_id": "d15eff6919cf8d83",
+    "path": ".venv\\Lib\\site-packages\\pydantic_core-2.46.4.dist-info",
+    "name": "pydantic_core-2.46.4.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "796ac0ab47f82d0e",
+    "path": ".venv\\Lib\\site-packages\\pydantic_core-2.46.4.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "d15eff6919cf8d83"
+  },
+  {
+    "folder_id": "5e971872078d4323",
+    "path": ".venv\\Lib\\site-packages\\pydantic_core-2.46.4.dist-info\\sboms",
+    "name": "sboms",
+    "parent_id": "d15eff6919cf8d83"
+  },
+  {
+    "folder_id": "084080689eb3a28a",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings",
+    "name": "pydantic_settings",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "9a283f9cf44cdc13",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings\\sources",
+    "name": "sources",
+    "parent_id": "084080689eb3a28a"
+  },
+  {
+    "folder_id": "b9153bd00ac33a70",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings\\sources\\providers",
+    "name": "providers",
+    "parent_id": "9a283f9cf44cdc13"
+  },
+  {
+    "folder_id": "1515e9c0ff80c4bc",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings\\sources\\providers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b9153bd00ac33a70"
+  },
+  {
+    "folder_id": "7c526e146d431fd6",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings\\sources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9a283f9cf44cdc13"
+  },
+  {
+    "folder_id": "9da96476b3b8bcdb",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "084080689eb3a28a"
+  },
+  {
+    "folder_id": "584ede2ad673706d",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings-2.14.1.dist-info",
+    "name": "pydantic_settings-2.14.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "15ff4b89be7202f2",
+    "path": ".venv\\Lib\\site-packages\\pydantic_settings-2.14.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "584ede2ad673706d"
+  },
+  {
+    "folder_id": "d748c413fbb4b349",
+    "path": ".venv\\Lib\\site-packages\\pyjwt-2.13.0.dist-info",
+    "name": "pyjwt-2.13.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "24584fe59beff546",
+    "path": ".venv\\Lib\\site-packages\\pyjwt-2.13.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "d748c413fbb4b349"
+  },
+  {
+    "folder_id": "cc7b049ea689b6f7",
+    "path": ".venv\\Lib\\site-packages\\pythonwin",
+    "name": "pythonwin",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "ac4f24f40bec7749",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin",
+    "name": "pywin",
+    "parent_id": "cc7b049ea689b6f7"
+  },
+  {
+    "folder_id": "754eefeb540643e4",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\debugger",
+    "name": "debugger",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "16a53abf96322bf3",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\debugger\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "754eefeb540643e4"
+  },
+  {
+    "folder_id": "717fa4d4f735e4ba",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos",
+    "name": "Demos",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "0f4ecdfdb8863058",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos\\app",
+    "name": "app",
+    "parent_id": "717fa4d4f735e4ba"
+  },
+  {
+    "folder_id": "3ecbda49e78a7f36",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos\\app\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0f4ecdfdb8863058"
+  },
+  {
+    "folder_id": "2fdf0d01c4b4fa6b",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos\\ocx",
+    "name": "ocx",
+    "parent_id": "717fa4d4f735e4ba"
+  },
+  {
+    "folder_id": "29b76fed9c053b9c",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos\\ocx\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2fdf0d01c4b4fa6b"
+  },
+  {
+    "folder_id": "2c2c86b24c87dfd1",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\Demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "717fa4d4f735e4ba"
+  },
+  {
+    "folder_id": "41dee47f6ddf66e3",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\dialogs",
+    "name": "dialogs",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "7bc925c69a2060aa",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\dialogs\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "41dee47f6ddf66e3"
+  },
+  {
+    "folder_id": "d5027185189af8c6",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\docking",
+    "name": "docking",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "896bef024c6d75ca",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\docking\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d5027185189af8c6"
+  },
+  {
+    "folder_id": "f4515c31745aabf9",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework",
+    "name": "framework",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "8689447eff83c301",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework\\editor",
+    "name": "editor",
+    "parent_id": "f4515c31745aabf9"
+  },
+  {
+    "folder_id": "80f0beff5ea3c0c2",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework\\editor\\color",
+    "name": "color",
+    "parent_id": "8689447eff83c301"
+  },
+  {
+    "folder_id": "03f10647fdc7902c",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework\\editor\\color\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "80f0beff5ea3c0c2"
+  },
+  {
+    "folder_id": "e7754fea83f81791",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework\\editor\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8689447eff83c301"
+  },
+  {
+    "folder_id": "06ae15acbadfab41",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\framework\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f4515c31745aabf9"
+  },
+  {
+    "folder_id": "159d029542276ac5",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\idle",
+    "name": "idle",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "b9b63eb4dae07cfa",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\idle\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "159d029542276ac5"
+  },
+  {
+    "folder_id": "0690b74499bd14bb",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\mfc",
+    "name": "mfc",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "d1b46db0a28fdddd",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\mfc\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0690b74499bd14bb"
+  },
+  {
+    "folder_id": "30aa8866389d901e",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\scintilla",
+    "name": "scintilla",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "7be20f9a46b89348",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\scintilla\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "30aa8866389d901e"
+  },
+  {
+    "folder_id": "6768767c3c5e788b",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\tools",
+    "name": "tools",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "fcef02a6a16898b5",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\tools\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6768767c3c5e788b"
+  },
+  {
+    "folder_id": "002d6b29ebd617df",
+    "path": ".venv\\Lib\\site-packages\\pythonwin\\pywin\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ac4f24f40bec7749"
+  },
+  {
+    "folder_id": "d654ac06151be842",
+    "path": ".venv\\Lib\\site-packages\\python_dotenv-1.2.2.dist-info",
+    "name": "python_dotenv-1.2.2.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "c1eaf61ccd5b1fb8",
+    "path": ".venv\\Lib\\site-packages\\python_dotenv-1.2.2.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "d654ac06151be842"
+  },
+  {
+    "folder_id": "e49149a42136af3d",
+    "path": ".venv\\Lib\\site-packages\\python_multipart",
+    "name": "python_multipart",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "fc8054dd1bff6626",
+    "path": ".venv\\Lib\\site-packages\\python_multipart\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e49149a42136af3d"
+  },
+  {
+    "folder_id": "853e3c5bcda7901c",
+    "path": ".venv\\Lib\\site-packages\\python_multipart-0.0.29.dist-info",
+    "name": "python_multipart-0.0.29.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "190b01ad18ba1646",
+    "path": ".venv\\Lib\\site-packages\\python_multipart-0.0.29.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "853e3c5bcda7901c"
+  },
+  {
+    "folder_id": "d1c88717d221fb89",
+    "path": ".venv\\Lib\\site-packages\\pywin32-311.dist-info",
+    "name": "pywin32-311.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "55b09f58b8fd2430",
+    "path": ".venv\\Lib\\site-packages\\pywin32_system32",
+    "name": "pywin32_system32",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "4a7ca2618150a4dc",
+    "path": ".venv\\Lib\\site-packages\\referencing",
+    "name": "referencing",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "6b31f09c89946258",
+    "path": ".venv\\Lib\\site-packages\\referencing\\tests",
+    "name": "tests",
+    "parent_id": "4a7ca2618150a4dc"
+  },
+  {
+    "folder_id": "81635701667ade75",
+    "path": ".venv\\Lib\\site-packages\\referencing\\tests\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6b31f09c89946258"
+  },
+  {
+    "folder_id": "d19e0602d6a78b74",
+    "path": ".venv\\Lib\\site-packages\\referencing\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4a7ca2618150a4dc"
+  },
+  {
+    "folder_id": "b926e4bd4b76b575",
+    "path": ".venv\\Lib\\site-packages\\referencing-0.37.0.dist-info",
+    "name": "referencing-0.37.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "edcc44c5e873bfe4",
+    "path": ".venv\\Lib\\site-packages\\referencing-0.37.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "b926e4bd4b76b575"
+  },
+  {
+    "folder_id": "753631207b248c0a",
+    "path": ".venv\\Lib\\site-packages\\rpds",
+    "name": "rpds",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "f6751378ee2a5b7c",
+    "path": ".venv\\Lib\\site-packages\\rpds\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "753631207b248c0a"
+  },
+  {
+    "folder_id": "6fb5989d7142fc9a",
+    "path": ".venv\\Lib\\site-packages\\rpds_py-0.30.0.dist-info",
+    "name": "rpds_py-0.30.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "ef5ba70baa5ccd65",
+    "path": ".venv\\Lib\\site-packages\\rpds_py-0.30.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "6fb5989d7142fc9a"
+  },
+  {
+    "folder_id": "8e88a6e06f8596e2",
+    "path": ".venv\\Lib\\site-packages\\setuptools",
+    "name": "setuptools",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "efd38202f3a0c3bf",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\command",
+    "name": "command",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "044070e4c2a73b2c",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\command\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "efd38202f3a0c3bf"
+  },
+  {
+    "folder_id": "cfee55fa6531c5b7",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\config",
+    "name": "config",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "882d1ab205b10d70",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\config\\_validate_pyproject",
+    "name": "_validate_pyproject",
+    "parent_id": "cfee55fa6531c5b7"
+  },
+  {
+    "folder_id": "d1a7af7ceb461fbb",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\config\\_validate_pyproject\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "882d1ab205b10d70"
+  },
+  {
+    "folder_id": "5df9935fab332590",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\config\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "cfee55fa6531c5b7"
+  },
+  {
+    "folder_id": "227e1d9dff2744a6",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\extern",
+    "name": "extern",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "d23fb2d23b32a20d",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\extern\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "227e1d9dff2744a6"
+  },
+  {
+    "folder_id": "57248d7b8577b64e",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_distutils",
+    "name": "_distutils",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "f751b588263e5a88",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_distutils\\command",
+    "name": "command",
+    "parent_id": "57248d7b8577b64e"
+  },
+  {
+    "folder_id": "b23d1a519ee19a5d",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_distutils\\command\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f751b588263e5a88"
+  },
+  {
+    "folder_id": "9219dfce2c0c2dd2",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_distutils\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "57248d7b8577b64e"
+  },
+  {
+    "folder_id": "4dbe1a1705788b19",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor",
+    "name": "_vendor",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "aa12c4fad213d026",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata",
+    "name": "importlib_metadata",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "6f45b228fe617d9f",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "aa12c4fad213d026"
+  },
+  {
+    "folder_id": "ddd44c88fc783aa5",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_resources",
+    "name": "importlib_resources",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "17461333051357cc",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_resources\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ddd44c88fc783aa5"
+  },
+  {
+    "folder_id": "1c3900ac518281cf",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco",
+    "name": "jaraco",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "28a39b51a03abe19",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text",
+    "name": "text",
+    "parent_id": "1c3900ac518281cf"
+  },
+  {
+    "folder_id": "58dd0e6bc2e450bd",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "28a39b51a03abe19"
+  },
+  {
+    "folder_id": "e3c8ff3aed0e64c2",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1c3900ac518281cf"
+  },
+  {
+    "folder_id": "439dc0790e49bbbe",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\more_itertools",
+    "name": "more_itertools",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "6463b339d3d171f6",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\more_itertools\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "439dc0790e49bbbe"
+  },
+  {
+    "folder_id": "a1010968570ef17c",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\packaging",
+    "name": "packaging",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "20ebbbc95122c068",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\packaging\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a1010968570ef17c"
+  },
+  {
+    "folder_id": "656a4edfba387068",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\pyparsing",
+    "name": "pyparsing",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "35f582fc3ae9719a",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\pyparsing\\diagram",
+    "name": "diagram",
+    "parent_id": "656a4edfba387068"
+  },
+  {
+    "folder_id": "a5086b4148eaaeba",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\pyparsing\\diagram\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "35f582fc3ae9719a"
+  },
+  {
+    "folder_id": "c0ffa832de832d3e",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\pyparsing\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "656a4edfba387068"
+  },
+  {
+    "folder_id": "cf21cf9162841a5c",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\tomli",
+    "name": "tomli",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "59fe2202e8c47d93",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\tomli\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "cf21cf9162841a5c"
+  },
+  {
+    "folder_id": "43a4a7dbc2346578",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\_vendor\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4dbe1a1705788b19"
+  },
+  {
+    "folder_id": "f07c59f1861ae757",
+    "path": ".venv\\Lib\\site-packages\\setuptools\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8e88a6e06f8596e2"
+  },
+  {
+    "folder_id": "f17b85d0ec33055b",
+    "path": ".venv\\Lib\\site-packages\\setuptools-65.5.0.dist-info",
+    "name": "setuptools-65.5.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "865544c8709c641a",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy",
+    "name": "sqlalchemy",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "9936fde880d1325f",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\connectors",
+    "name": "connectors",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "5d0470e63f3f478b",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\connectors\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9936fde880d1325f"
+  },
+  {
+    "folder_id": "5210288e7476eea6",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\cyextension",
+    "name": "cyextension",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "5f0614253b330c3a",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\cyextension\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5210288e7476eea6"
+  },
+  {
+    "folder_id": "09358256db1f9083",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects",
+    "name": "dialects",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "f092d04bf46a179d",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\mssql",
+    "name": "mssql",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "f0a15710dcd39fd8",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\mssql\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f092d04bf46a179d"
+  },
+  {
+    "folder_id": "aaa277d3bc6b08df",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\mysql",
+    "name": "mysql",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "81ca76f287996a59",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\mysql\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "aaa277d3bc6b08df"
+  },
+  {
+    "folder_id": "4909bb5d289afadc",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\oracle",
+    "name": "oracle",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "b079505abce6f1f2",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\oracle\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4909bb5d289afadc"
+  },
+  {
+    "folder_id": "9173eaf3d3717c5f",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\postgresql",
+    "name": "postgresql",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "2e1b5e4a578cd6d3",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\postgresql\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9173eaf3d3717c5f"
+  },
+  {
+    "folder_id": "6f563679a80b83a2",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite",
+    "name": "sqlite",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "6c45cc8a85be3656",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6f563679a80b83a2"
+  },
+  {
+    "folder_id": "b39a8d19b28cc114",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\dialects\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "09358256db1f9083"
+  },
+  {
+    "folder_id": "acef3f58d09a7397",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\engine",
+    "name": "engine",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "180771cc804d5635",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\engine\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "acef3f58d09a7397"
+  },
+  {
+    "folder_id": "4b220788d9bb9cd7",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\event",
+    "name": "event",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "5c21b47b46fc388a",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\event\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4b220788d9bb9cd7"
+  },
+  {
+    "folder_id": "52227dbf0a8b1b33",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext",
+    "name": "ext",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "fe8ff5c642157f96",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\asyncio",
+    "name": "asyncio",
+    "parent_id": "52227dbf0a8b1b33"
+  },
+  {
+    "folder_id": "79de1eb4d61db206",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\asyncio\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "fe8ff5c642157f96"
+  },
+  {
+    "folder_id": "dc9b16e584660ce9",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\declarative",
+    "name": "declarative",
+    "parent_id": "52227dbf0a8b1b33"
+  },
+  {
+    "folder_id": "cc4c1d39649f9351",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\declarative\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "dc9b16e584660ce9"
+  },
+  {
+    "folder_id": "2b40b3a817921a0e",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\mypy",
+    "name": "mypy",
+    "parent_id": "52227dbf0a8b1b33"
+  },
+  {
+    "folder_id": "ac2b119b8b3b1970",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\mypy\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2b40b3a817921a0e"
+  },
+  {
+    "folder_id": "001505492c0aa1ff",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\ext\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "52227dbf0a8b1b33"
+  },
+  {
+    "folder_id": "992587e733e7d246",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\future",
+    "name": "future",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "b23f24ebc9a1c32d",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\future\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "992587e733e7d246"
+  },
+  {
+    "folder_id": "36b5a4164b0ddab6",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\orm",
+    "name": "orm",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "e8b7649685b22738",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\orm\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "36b5a4164b0ddab6"
+  },
+  {
+    "folder_id": "4b340908ba44501d",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\pool",
+    "name": "pool",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "4b56c6c1de829b5e",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\pool\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4b340908ba44501d"
+  },
+  {
+    "folder_id": "932f9b728f339165",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\sql",
+    "name": "sql",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "18659710cf2da8de",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\sql\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "932f9b728f339165"
+  },
+  {
+    "folder_id": "b27c88aa5fc6f9d0",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing",
+    "name": "testing",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "f5a86acbaa1972d0",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\fixtures",
+    "name": "fixtures",
+    "parent_id": "b27c88aa5fc6f9d0"
+  },
+  {
+    "folder_id": "ea131f3359e42d37",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\fixtures\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f5a86acbaa1972d0"
+  },
+  {
+    "folder_id": "6cb78ea16e439df3",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\plugin",
+    "name": "plugin",
+    "parent_id": "b27c88aa5fc6f9d0"
+  },
+  {
+    "folder_id": "a0e8b95f946bb139",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\plugin\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "6cb78ea16e439df3"
+  },
+  {
+    "folder_id": "eda9b25a6b2d2a57",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\suite",
+    "name": "suite",
+    "parent_id": "b27c88aa5fc6f9d0"
+  },
+  {
+    "folder_id": "76ea813800e23bbf",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\suite\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "eda9b25a6b2d2a57"
+  },
+  {
+    "folder_id": "882c491086985f84",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\testing\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b27c88aa5fc6f9d0"
+  },
+  {
+    "folder_id": "34b1e434f2194a5c",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\util",
+    "name": "util",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "495c02faa930dc1e",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\util\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "34b1e434f2194a5c"
+  },
+  {
+    "folder_id": "87f6b6e0131c0093",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "865544c8709c641a"
+  },
+  {
+    "folder_id": "51334512aae99e4c",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy-2.0.49.dist-info",
+    "name": "sqlalchemy-2.0.49.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "141edbcab024b19b",
+    "path": ".venv\\Lib\\site-packages\\sqlalchemy-2.0.49.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "51334512aae99e4c"
+  },
+  {
+    "folder_id": "21c564cbafa4d691",
+    "path": ".venv\\Lib\\site-packages\\sse_starlette",
+    "name": "sse_starlette",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "1c173b95b9faa85e",
+    "path": ".venv\\Lib\\site-packages\\sse_starlette\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "21c564cbafa4d691"
+  },
+  {
+    "folder_id": "f360e828de3e0b7c",
+    "path": ".venv\\Lib\\site-packages\\sse_starlette-3.4.4.dist-info",
+    "name": "sse_starlette-3.4.4.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "fd2384087f6ac871",
+    "path": ".venv\\Lib\\site-packages\\sse_starlette-3.4.4.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "f360e828de3e0b7c"
+  },
+  {
+    "folder_id": "70b2078c562f95fe",
+    "path": ".venv\\Lib\\site-packages\\starlette",
+    "name": "starlette",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "cf75d4abb8b31b38",
+    "path": ".venv\\Lib\\site-packages\\starlette\\middleware",
+    "name": "middleware",
+    "parent_id": "70b2078c562f95fe"
+  },
+  {
+    "folder_id": "1c77b234737de101",
+    "path": ".venv\\Lib\\site-packages\\starlette\\middleware\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "cf75d4abb8b31b38"
+  },
+  {
+    "folder_id": "8a465aa21d2bbf70",
+    "path": ".venv\\Lib\\site-packages\\starlette\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "70b2078c562f95fe"
+  },
+  {
+    "folder_id": "985e29399bffefba",
+    "path": ".venv\\Lib\\site-packages\\starlette-1.0.1.dist-info",
+    "name": "starlette-1.0.1.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "bca10670ed20b17a",
+    "path": ".venv\\Lib\\site-packages\\starlette-1.0.1.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "985e29399bffefba"
+  },
+  {
+    "folder_id": "0a40e85a615a7e7f",
+    "path": ".venv\\Lib\\site-packages\\typing_extensions-4.15.0.dist-info",
+    "name": "typing_extensions-4.15.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "05ff1a73981a550b",
+    "path": ".venv\\Lib\\site-packages\\typing_extensions-4.15.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "0a40e85a615a7e7f"
+  },
+  {
+    "folder_id": "93a4aa493207127b",
+    "path": ".venv\\Lib\\site-packages\\typing_inspection",
+    "name": "typing_inspection",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "18c7dbb26fc577ed",
+    "path": ".venv\\Lib\\site-packages\\typing_inspection\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "93a4aa493207127b"
+  },
+  {
+    "folder_id": "a9b3ec2fc23de9b5",
+    "path": ".venv\\Lib\\site-packages\\typing_inspection-0.4.2.dist-info",
+    "name": "typing_inspection-0.4.2.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "cb5094b6e547d03b",
+    "path": ".venv\\Lib\\site-packages\\typing_inspection-0.4.2.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "a9b3ec2fc23de9b5"
+  },
+  {
+    "folder_id": "db26d617ab989976",
+    "path": ".venv\\Lib\\site-packages\\uvicorn",
+    "name": "uvicorn",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "1e2cccf883ae20bf",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\lifespan",
+    "name": "lifespan",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "8daccb9533818211",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\lifespan\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1e2cccf883ae20bf"
+  },
+  {
+    "folder_id": "f4e17fc6387d3451",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\loops",
+    "name": "loops",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "686fa0284cd8cd31",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\loops\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f4e17fc6387d3451"
+  },
+  {
+    "folder_id": "02f1ebfceb854f3d",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\middleware",
+    "name": "middleware",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "ca9c0d2ca079115d",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\middleware\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "02f1ebfceb854f3d"
+  },
+  {
+    "folder_id": "4ca3181c8c76aa9c",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols",
+    "name": "protocols",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "762215a948de2bd4",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols\\http",
+    "name": "http",
+    "parent_id": "4ca3181c8c76aa9c"
+  },
+  {
+    "folder_id": "ed92a66e51c4a0be",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols\\http\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "762215a948de2bd4"
+  },
+  {
+    "folder_id": "d7d2f8db23d34844",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols\\websockets",
+    "name": "websockets",
+    "parent_id": "4ca3181c8c76aa9c"
+  },
+  {
+    "folder_id": "907667a5e31f93dd",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols\\websockets\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d7d2f8db23d34844"
+  },
+  {
+    "folder_id": "058abf94e97c6b7e",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\protocols\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4ca3181c8c76aa9c"
+  },
+  {
+    "folder_id": "0dcdaf5a80b7725a",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\supervisors",
+    "name": "supervisors",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "2f1ff31d6a801771",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\supervisors\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0dcdaf5a80b7725a"
+  },
+  {
+    "folder_id": "5c9035e1e0c54185",
+    "path": ".venv\\Lib\\site-packages\\uvicorn\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "db26d617ab989976"
+  },
+  {
+    "folder_id": "c274e2db3084f87b",
+    "path": ".venv\\Lib\\site-packages\\uvicorn-0.47.0.dist-info",
+    "name": "uvicorn-0.47.0.dist-info",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "d4810ba2bd2f7e5e",
+    "path": ".venv\\Lib\\site-packages\\uvicorn-0.47.0.dist-info\\licenses",
+    "name": "licenses",
+    "parent_id": "c274e2db3084f87b"
+  },
+  {
+    "folder_id": "40df6071c32eb212",
+    "path": ".venv\\Lib\\site-packages\\win32",
+    "name": "win32",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "0ce3be7132251a75",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos",
+    "name": "Demos",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "270d79c566d1f7eb",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\c_extension",
+    "name": "c_extension",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "ca8946ecab505147",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\c_extension\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "270d79c566d1f7eb"
+  },
+  {
+    "folder_id": "3dee35601b8689c1",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\dde",
+    "name": "dde",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "d09fcd0c20a83718",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\dde\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3dee35601b8689c1"
+  },
+  {
+    "folder_id": "471ec45432335508",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\images",
+    "name": "images",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "9d11a44fe7c7f9cd",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\pipes",
+    "name": "pipes",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "7466476187d6662d",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\pipes\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9d11a44fe7c7f9cd"
+  },
+  {
+    "folder_id": "e3554015fe8837db",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\security",
+    "name": "security",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "4250bedd8158795d",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi",
+    "name": "sspi",
+    "parent_id": "e3554015fe8837db"
+  },
+  {
+    "folder_id": "2b5bbfa21de6fa20",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\security\\sspi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4250bedd8158795d"
+  },
+  {
+    "folder_id": "1e1401a48630aab4",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\security\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e3554015fe8837db"
+  },
+  {
+    "folder_id": "fdc0ec047a56c22f",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\service",
+    "name": "service",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "01103e0ee80d45bb",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\service\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "fdc0ec047a56c22f"
+  },
+  {
+    "folder_id": "840474a9df08b7c2",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\win32wnet",
+    "name": "win32wnet",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "80a491cd8f288f10",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\win32wnet\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "840474a9df08b7c2"
+  },
+  {
+    "folder_id": "dff5d45c246e79ad",
+    "path": ".venv\\Lib\\site-packages\\win32\\Demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "0ce3be7132251a75"
+  },
+  {
+    "folder_id": "f2a7fd0a9fce9294",
+    "path": ".venv\\Lib\\site-packages\\win32\\include",
+    "name": "include",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "2449ec14aa7fa0c8",
+    "path": ".venv\\Lib\\site-packages\\win32\\lib",
+    "name": "lib",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "0d81af1d1ce4f50a",
+    "path": ".venv\\Lib\\site-packages\\win32\\lib\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "2449ec14aa7fa0c8"
+  },
+  {
+    "folder_id": "d00a6877dc5e3d83",
+    "path": ".venv\\Lib\\site-packages\\win32\\libs",
+    "name": "libs",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "b004462599707f09",
+    "path": ".venv\\Lib\\site-packages\\win32\\scripts",
+    "name": "scripts",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "618e1c10517d28dc",
+    "path": ".venv\\Lib\\site-packages\\win32\\scripts\\VersionStamp",
+    "name": "VersionStamp",
+    "parent_id": "b004462599707f09"
+  },
+  {
+    "folder_id": "fdfcf809f0df6e91",
+    "path": ".venv\\Lib\\site-packages\\win32\\scripts\\VersionStamp\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "618e1c10517d28dc"
+  },
+  {
+    "folder_id": "234ae987746c7db5",
+    "path": ".venv\\Lib\\site-packages\\win32\\scripts\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "b004462599707f09"
+  },
+  {
+    "folder_id": "560a1c87bb5b88d5",
+    "path": ".venv\\Lib\\site-packages\\win32\\test",
+    "name": "test",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "7f7d85b9023bd0ec",
+    "path": ".venv\\Lib\\site-packages\\win32\\test\\win32rcparser",
+    "name": "win32rcparser",
+    "parent_id": "560a1c87bb5b88d5"
+  },
+  {
+    "folder_id": "b9e682db3c15bbf5",
+    "path": ".venv\\Lib\\site-packages\\win32\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "560a1c87bb5b88d5"
+  },
+  {
+    "folder_id": "ad3935629c83aeae",
+    "path": ".venv\\Lib\\site-packages\\win32\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "40df6071c32eb212"
+  },
+  {
+    "folder_id": "96b60d654a60dc78",
+    "path": ".venv\\Lib\\site-packages\\win32com",
+    "name": "win32com",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "8b6a47b242ba7d0c",
+    "path": ".venv\\Lib\\site-packages\\win32com\\client",
+    "name": "client",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "010f51a5f060e860",
+    "path": ".venv\\Lib\\site-packages\\win32com\\client\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "8b6a47b242ba7d0c"
+  },
+  {
+    "folder_id": "e30ed0fb9cfedaba",
+    "path": ".venv\\Lib\\site-packages\\win32com\\demos",
+    "name": "demos",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "0f5eafa11a490ed1",
+    "path": ".venv\\Lib\\site-packages\\win32com\\demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e30ed0fb9cfedaba"
+  },
+  {
+    "folder_id": "dfabf45702198891",
+    "path": ".venv\\Lib\\site-packages\\win32com\\HTML",
+    "name": "HTML",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "88a45c8348921a4c",
+    "path": ".venv\\Lib\\site-packages\\win32com\\HTML\\image",
+    "name": "image",
+    "parent_id": "dfabf45702198891"
+  },
+  {
+    "folder_id": "da9bbce2c0c56750",
+    "path": ".venv\\Lib\\site-packages\\win32com\\include",
+    "name": "include",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "18fc0e9775e420fe",
+    "path": ".venv\\Lib\\site-packages\\win32com\\libs",
+    "name": "libs",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "38ace5cf11890486",
+    "path": ".venv\\Lib\\site-packages\\win32com\\makegw",
+    "name": "makegw",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "3c01bf8525663857",
+    "path": ".venv\\Lib\\site-packages\\win32com\\makegw\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "38ace5cf11890486"
+  },
+  {
+    "folder_id": "63dfa0718553d6af",
+    "path": ".venv\\Lib\\site-packages\\win32com\\server",
+    "name": "server",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "225e281cd8adc4d2",
+    "path": ".venv\\Lib\\site-packages\\win32com\\server\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "63dfa0718553d6af"
+  },
+  {
+    "folder_id": "000c2bbfa0b87ef4",
+    "path": ".venv\\Lib\\site-packages\\win32com\\servers",
+    "name": "servers",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "7d23d00398e510a8",
+    "path": ".venv\\Lib\\site-packages\\win32com\\servers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "000c2bbfa0b87ef4"
+  },
+  {
+    "folder_id": "7e427270847f0d27",
+    "path": ".venv\\Lib\\site-packages\\win32com\\test",
+    "name": "test",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "584d92427aa08d08",
+    "path": ".venv\\Lib\\site-packages\\win32com\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7e427270847f0d27"
+  },
+  {
+    "folder_id": "b0e3351c876d8941",
+    "path": ".venv\\Lib\\site-packages\\win32com\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "96b60d654a60dc78"
+  },
+  {
+    "folder_id": "331986d4886a11ec",
+    "path": ".venv\\Lib\\site-packages\\win32comext",
+    "name": "win32comext",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "46fb4438acfe3e7b",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\adsi",
+    "name": "adsi",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "924c3094e937e1be",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\adsi\\demos",
+    "name": "demos",
+    "parent_id": "46fb4438acfe3e7b"
+  },
+  {
+    "folder_id": "3d527cf3ddfbb99b",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\adsi\\demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "924c3094e937e1be"
+  },
+  {
+    "folder_id": "cfd4167ec2a19fd2",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\adsi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "46fb4438acfe3e7b"
+  },
+  {
+    "folder_id": "39cd44d2343e87b2",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\authorization",
+    "name": "authorization",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "25597464996d6685",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\authorization\\demos",
+    "name": "demos",
+    "parent_id": "39cd44d2343e87b2"
+  },
+  {
+    "folder_id": "087cd71a3dda2bbb",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\authorization\\demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "25597464996d6685"
+  },
+  {
+    "folder_id": "b4d5c46cfbd0ba2b",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\authorization\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "39cd44d2343e87b2"
+  },
+  {
+    "folder_id": "5ae1245134e6eac1",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axcontrol",
+    "name": "axcontrol",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "5a31ccdd71b80a18",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axcontrol\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5ae1245134e6eac1"
+  },
+  {
+    "folder_id": "ad691bf91cdf071f",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axdebug",
+    "name": "axdebug",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "9a83d6cf36a1bfb0",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axdebug\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "ad691bf91cdf071f"
+  },
+  {
+    "folder_id": "843b7fef9b1b37f4",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript",
+    "name": "axscript",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "d42fbaa9bdc2c1c7",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\client",
+    "name": "client",
+    "parent_id": "843b7fef9b1b37f4"
+  },
+  {
+    "folder_id": "31fd12d483621929",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\client\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d42fbaa9bdc2c1c7"
+  },
+  {
+    "folder_id": "b05e249cb99922db",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos",
+    "name": "Demos",
+    "parent_id": "843b7fef9b1b37f4"
+  },
+  {
+    "folder_id": "6689a743e5f66acd",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos\\client",
+    "name": "client",
+    "parent_id": "b05e249cb99922db"
+  },
+  {
+    "folder_id": "aef160873bd238e7",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos\\client\\asp",
+    "name": "asp",
+    "parent_id": "6689a743e5f66acd"
+  },
+  {
+    "folder_id": "5c40f3ac7d0030c4",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos\\client\\asp\\interrupt",
+    "name": "interrupt",
+    "parent_id": "aef160873bd238e7"
+  },
+  {
+    "folder_id": "e1f83d27051fcffc",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos\\client\\ie",
+    "name": "ie",
+    "parent_id": "6689a743e5f66acd"
+  },
+  {
+    "folder_id": "32cabf288a5ca40e",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\Demos\\client\\wsh",
+    "name": "wsh",
+    "parent_id": "6689a743e5f66acd"
+  },
+  {
+    "folder_id": "c2147d1dfdcddfd6",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\server",
+    "name": "server",
+    "parent_id": "843b7fef9b1b37f4"
+  },
+  {
+    "folder_id": "b284c1dcc85b0581",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\server\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c2147d1dfdcddfd6"
+  },
+  {
+    "folder_id": "7e8b15149b7fc3bf",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\test",
+    "name": "test",
+    "parent_id": "843b7fef9b1b37f4"
+  },
+  {
+    "folder_id": "5e8a8233c2c5b086",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "7e8b15149b7fc3bf"
+  },
+  {
+    "folder_id": "6eb4263d7c995239",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\axscript\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "843b7fef9b1b37f4"
+  },
+  {
+    "folder_id": "c11d6a43c6e2b4ba",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\bits",
+    "name": "bits",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "9936b79834271fdc",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\bits\\test",
+    "name": "test",
+    "parent_id": "c11d6a43c6e2b4ba"
+  },
+  {
+    "folder_id": "5f4a6cb2557385f7",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\bits\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "9936b79834271fdc"
+  },
+  {
+    "folder_id": "725b4f4d842c0c0f",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\bits\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "c11d6a43c6e2b4ba"
+  },
+  {
+    "folder_id": "d9b9922bc1d2304d",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\directsound",
+    "name": "directsound",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "e73b6404b9141d7b",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\directsound\\test",
+    "name": "test",
+    "parent_id": "d9b9922bc1d2304d"
+  },
+  {
+    "folder_id": "d7c230fa505d9f70",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\directsound\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e73b6404b9141d7b"
+  },
+  {
+    "folder_id": "e303bdbb69145e9c",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\directsound\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d9b9922bc1d2304d"
+  },
+  {
+    "folder_id": "33663196bf72fc29",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\ifilter",
+    "name": "ifilter",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "981006f2c9db16bb",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\ifilter\\demo",
+    "name": "demo",
+    "parent_id": "33663196bf72fc29"
+  },
+  {
+    "folder_id": "b6a15f840a0240ad",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\ifilter\\demo\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "981006f2c9db16bb"
+  },
+  {
+    "folder_id": "f333007f402cf404",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\ifilter\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "33663196bf72fc29"
+  },
+  {
+    "folder_id": "deafe77df3252b1d",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\internet",
+    "name": "internet",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "3a445811131fb4f2",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\internet\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "deafe77df3252b1d"
+  },
+  {
+    "folder_id": "cfe93aa74e7f40be",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\mapi",
+    "name": "mapi",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "09241e17037e86d0",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\mapi\\demos",
+    "name": "demos",
+    "parent_id": "cfe93aa74e7f40be"
+  },
+  {
+    "folder_id": "d12133131dd367b6",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\mapi\\demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "09241e17037e86d0"
+  },
+  {
+    "folder_id": "86b50ddb1fd875f8",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\mapi\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "cfe93aa74e7f40be"
+  },
+  {
+    "folder_id": "a9faf774d11635be",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\propsys",
+    "name": "propsys",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "f5bd29f8e8b2b3d1",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\propsys\\test",
+    "name": "test",
+    "parent_id": "a9faf774d11635be"
+  },
+  {
+    "folder_id": "fe565284d7966a7e",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\propsys\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f5bd29f8e8b2b3d1"
+  },
+  {
+    "folder_id": "9d5f6dd2b924e4a3",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\propsys\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "a9faf774d11635be"
+  },
+  {
+    "folder_id": "3934a9cdc37d6136",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell",
+    "name": "shell",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "773fcad736e3b88e",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\demos",
+    "name": "demos",
+    "parent_id": "3934a9cdc37d6136"
+  },
+  {
+    "folder_id": "1a3e43326000cdf0",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\demos\\servers",
+    "name": "servers",
+    "parent_id": "773fcad736e3b88e"
+  },
+  {
+    "folder_id": "d447848c41228fcb",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\demos\\servers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "1a3e43326000cdf0"
+  },
+  {
+    "folder_id": "96b25dc4481b8f4b",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\demos\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "773fcad736e3b88e"
+  },
+  {
+    "folder_id": "d5e9ea8fb47fbf3a",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\test",
+    "name": "test",
+    "parent_id": "3934a9cdc37d6136"
+  },
+  {
+    "folder_id": "eac7d397a59da9d0",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "d5e9ea8fb47fbf3a"
+  },
+  {
+    "folder_id": "a84539f049f50fa7",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\shell\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "3934a9cdc37d6136"
+  },
+  {
+    "folder_id": "bfa0c42176b8d684",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\taskscheduler",
+    "name": "taskscheduler",
+    "parent_id": "331986d4886a11ec"
+  },
+  {
+    "folder_id": "f8a30381d82025f8",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\taskscheduler\\test",
+    "name": "test",
+    "parent_id": "bfa0c42176b8d684"
+  },
+  {
+    "folder_id": "a690821d538a0e98",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\taskscheduler\\test\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "f8a30381d82025f8"
+  },
+  {
+    "folder_id": "b43d31225877341c",
+    "path": ".venv\\Lib\\site-packages\\win32comext\\taskscheduler\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "bfa0c42176b8d684"
+  },
+  {
+    "folder_id": "4077b390907c9aef",
+    "path": ".venv\\Lib\\site-packages\\_distutils_hack",
+    "name": "_distutils_hack",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "dd2ca8cbac79c12d",
+    "path": ".venv\\Lib\\site-packages\\_distutils_hack\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "4077b390907c9aef"
+  },
+  {
+    "folder_id": "37f1046cd2bab90c",
+    "path": ".venv\\Lib\\site-packages\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "e03958e98aef3b5e"
+  },
+  {
+    "folder_id": "5e05e2dbab02a7db",
+    "path": ".venv\\Scripts",
+    "name": "Scripts",
+    "parent_id": "11615810ffb0831f"
+  },
+  {
+    "folder_id": "b1a2d1d5258f8fe8",
+    "path": ".venv\\Scripts\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "5e05e2dbab02a7db"
+  },
+  {
     "folder_id": "46b42b4229cd7a39",
     "path": "docs",
     "name": "docs",
@@ -34,6 +4228,12 @@
     "path": "src\\classifiers",
     "name": "classifiers",
     "parent_id": "25a6634263c1b1f6"
+  },
+  {
+    "folder_id": "abd0caca35976a35",
+    "path": "src\\classifiers\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "598b0aa4858c0b54"
   },
   {
     "folder_id": "3e749f4d83f27ff2",
@@ -66,10 +4266,34 @@
     "parent_id": "25a6634263c1b1f6"
   },
   {
+    "folder_id": "a146410ebc172cda",
+    "path": "src\\graph\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "af186e58c9af8dee"
+  },
+  {
+    "folder_id": "e2c3a79cc890165f",
+    "path": "src\\initialization",
+    "name": "initialization",
+    "parent_id": "25a6634263c1b1f6"
+  },
+  {
+    "folder_id": "e7b11e8fd9f3183c",
+    "path": "src\\mcp",
+    "name": "mcp",
+    "parent_id": "25a6634263c1b1f6"
+  },
+  {
     "folder_id": "50fab3482d81b864",
     "path": "src\\scope",
     "name": "scope",
     "parent_id": "25a6634263c1b1f6"
+  },
+  {
+    "folder_id": "7d74b11739f5445f",
+    "path": "src\\scope\\__pycache__",
+    "name": "__pycache__",
+    "parent_id": "50fab3482d81b864"
   },
   {
     "folder_id": "ccbff9acbcd55f14",
@@ -82,6 +4306,42 @@
     "path": "tests",
     "name": "tests",
     "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "834969117895a095",
+    "path": "tests\\fixtures",
+    "name": "fixtures",
+    "parent_id": "59830ebc3a418411"
+  },
+  {
+    "folder_id": "a74600a93b1f8d97",
+    "path": "tests\\fixtures\\sample_project_basic",
+    "name": "sample_project_basic",
+    "parent_id": "834969117895a095"
+  },
+  {
+    "folder_id": "fdead7e73327873b",
+    "path": "tests\\fixtures\\sample_project_basic\\app",
+    "name": "app",
+    "parent_id": "a74600a93b1f8d97"
+  },
+  {
+    "folder_id": "ad51f268178e8797",
+    "path": "tests\\fixtures\\sample_project_basic\\app\\models",
+    "name": "models",
+    "parent_id": "fdead7e73327873b"
+  },
+  {
+    "folder_id": "717c437924e28471",
+    "path": "tests\\fixtures\\sample_project_basic\\app\\routes",
+    "name": "routes",
+    "parent_id": "fdead7e73327873b"
+  },
+  {
+    "folder_id": "95920339106f8099",
+    "path": "tests\\fixtures\\sample_project_basic\\app\\services",
+    "name": "services",
+    "parent_id": "fdead7e73327873b"
   },
   {
     "folder_id": "131f5d5911bcd2f3",

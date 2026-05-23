@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # File: main.py
 # Location: src/cli/
-# Description: Unified CLI for AIS-RTS — analyze, scope, init, status
+# Description: Unified CLI for AIS-RTS — analyze, scope, init, project, status
 #
 # Author: Paul G.
 # Viber: Claude Code
@@ -9,6 +9,7 @@
 # Tuner: Local LLM
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -16,22 +17,83 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 
 
+def _run_subprocess(cmd: list, description: str) -> int:
+    """Run a subprocess and handle errors consistently."""
+    result = subprocess.run(cmd, capture_output=False)
+    if result.returncode != 0:
+        print(f"Error: {description} failed with exit code {result.returncode}", file=sys.stderr)
+        sys.exit(result.returncode)
+    return result.returncode
+
+
+def _check_script(script_path: Path, name: str) -> None:
+    """Verify a script exists and is readable."""
+    if not script_path.exists():
+        print(f"Error: {name} not found at {script_path}", file=sys.stderr)
+        print(f"  Run: python scripts/run_all_extractors.py first", file=sys.stderr)
+        sys.exit(1)
+
+
 def cmd_analyze(args):
     """Run the full extraction pipeline."""
     script = PROJECT_ROOT / "scripts" / "run_all_extractors.py"
-    if not script.exists():
-        print(f"Error: {script} not found")
-        sys.exit(1)
-    subprocess.run([sys.executable, str(script), "--data-root", args.data_root])
+    _check_script(script, "run_all_extractors.py")
+    _run_subprocess([sys.executable, str(script), "--data-root", args.data_root],
+                    "extraction pipeline")
 
 
 def cmd_scope(args):
     """Run scope resolution for a natural language query."""
     scope_script = PROJECT_ROOT / "src" / "scope" / "scope_engine.py"
-    if not scope_script.exists():
-        print(f"Error: {scope_script} not found")
+    _check_script(scope_script, "scope_engine.py")
+
+    # Check graph exists
+    db_path = Path(args.db_path)
+    if not db_path.exists():
+        print(f"Error: Kùzu graph not found at {db_path}", file=sys.stderr)
+        print(f"  Run: python src/graph/kuzu_projection.py --data-root data", file=sys.stderr)
         sys.exit(1)
 
+    # Use the scope engine directly for verbose mode
+    if args.verbose:
+        sys.path.insert(0, str(PROJECT_ROOT / "src" / "scope"))
+        sys.path.insert(0, str(PROJECT_ROOT / "src" / "graph"))
+        from scope_engine import ScopeResolver, ScopePacketBuilder, classify_intent, extract_entities
+
+        intent = classify_intent(args.request)
+        print("\n🔍 Intent Analysis:")
+        print(f"  Type: {intent['type']}")
+        print(f"  Confidence: {intent['confidence']}")
+        print(f"  Matched Features: {intent['matched_features'] or 'none'}")
+        print(f"  Keywords: {intent['keywords'][:5]}")
+        print(f"  Strategy: {intent['suggested_query_strategy']}")
+
+        entities = intent.get("entities", {})
+        if entities.get("file_paths"):
+            print(f"  File paths: {entities['file_paths']}")
+        if entities.get("class_names"):
+            print(f"  Class names: {entities['class_names']}")
+        if entities.get("config_keys"):
+            print(f"  Config keys: {entities['config_keys']}")
+
+        resolver = ScopeResolver(str(db_path))
+        builder = ScopePacketBuilder(resolver)
+        packet = builder.build_scope_packet(
+            request_text=args.request,
+            request_id="req_cli_001",
+            project_id="ais-rts",
+        )
+        resolver.close()
+
+        if args.format == "text":
+            _print_scope_text(packet)
+        elif args.format == "markdown":
+            _print_scope_markdown(packet)
+        else:
+            _print_scope_json(packet)
+        return
+
+    # Standard mode: delegate to scope_engine
     cmd = [
         sys.executable, str(scope_script),
         "--db-path", args.db_path,
@@ -39,14 +101,85 @@ def cmd_scope(args):
     ]
     if args.output:
         cmd.extend(["--output", args.output])
-    subprocess.run(cmd)
+    _run_subprocess(cmd, "scope resolution")
+
+
+def _print_scope_text(packet: dict):
+    """Print scope packet in human-readable text format."""
+    intent = packet.get("resolved_intent", {})
+    print(f"\n📋 Scope: \"{packet.get('request_text', '')[:80]}\"")
+    print(f"   Intent: {intent.get('type', 'unknown')} (confidence: {intent.get('confidence', 0)})")
+    print(f"   Features: {', '.join(packet.get('matched_features', [])) or 'none'}")
+
+    stats = packet.get("statistics", {})
+    print(f"\n📊 Summary: {stats.get('total_files', 0)} files, "
+          f"{stats.get('total_symbols', 0)} symbols, "
+          f"{stats.get('total_endpoints', 0)} endpoints, "
+          f"{stats.get('total_configs', 0)} configs, "
+          f"{stats.get('total_entities', 0)} entities")
+
+    print(f"\n📁 Core Files:")
+    for f in packet.get("core_files", [])[:10]:
+        features = ", ".join(f.get("feature_ids", []))
+        resp = ", ".join(f.get("responsibility_ids", []))
+        print(f"  • {f.get('file_id')} ({features} | {resp})")
+
+    if packet.get("likely_impacts"):
+        print(f"\n⚠️ Likely Impacts: {len(packet['likely_impacts'])} files")
+        for f in packet["likely_impacts"][:5]:
+            print(f"  • {f}")
+
+    configs = packet.get("config_keys", [])
+    if configs:
+        print(f"\n⚙️ Config Keys: {', '.join(configs[:10])}")
+
+    entities = packet.get("data_entities", [])
+    if entities:
+        print(f"\n🗄️ Data Entities: {len(entities)} entities")
+
+
+def _print_scope_markdown(packet: dict):
+    """Print scope packet in Markdown format."""
+    intent = packet.get("resolved_intent", {})
+    stats = packet.get("statistics", {})
+
+    print(f"# Scope: {packet.get('request_text', '')}")
+    print()
+    print(f"**Intent:** {intent.get('type', 'unknown')} (confidence: {intent.get('confidence', 0)})")
+    print(f"**Features:** {', '.join(packet.get('matched_features', [])) or 'none'}")
+    print()
+    print(f"## Summary")
+    print(f"- {stats.get('total_files', 0)} files")
+    print(f"- {stats.get('total_symbols', 0)} symbols")
+    print(f"- {stats.get('total_endpoints', 0)} endpoints")
+    print(f"- {stats.get('total_configs', 0)} config keys")
+    print(f"- {stats.get('total_entities', 0)} data entities")
+    print()
+    print("## Core Files")
+    for f in packet.get("core_files", [])[:10]:
+        print(f"- `{f.get('file_id')}`")
+    print()
+    if packet.get("likely_impacts"):
+        print("## Likely Impacts")
+        for f in packet["likely_impacts"][:5]:
+            print(f"- `{f}`")
+
+
+def _print_scope_json(packet: dict):
+    """Print scope packet as JSON."""
+    print(json.dumps(packet, indent=2))
 
 
 def cmd_init(args):
     """Run progressive initialization."""
     init_script = PROJECT_ROOT / "src" / "initialization" / "progressive_init.py"
-    if not init_script.exists():
-        print(f"Error: {init_script} not found")
+    _check_script(init_script, "progressive_init.py")
+
+    # Check graph exists
+    db_path = Path(args.db_path)
+    if not db_path.exists():
+        print(f"Error: Kùzu graph not found at {db_path}", file=sys.stderr)
+        print(f"  Run: python src/graph/kuzu_projection.py --data-root data first", file=sys.stderr)
         sys.exit(1)
 
     cmd = [
@@ -61,16 +194,15 @@ def cmd_init(args):
         cmd.extend(["--request", args.request])
     if args.output:
         cmd.extend(["--output", args.output])
-    subprocess.run(cmd)
+    _run_subprocess(cmd, "progressive initialization")
 
 
 def cmd_project(args):
     """Build or rebuild the Kùzu graph projection."""
     proj_script = PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"
-    if not proj_script.exists():
-        print(f"Error: {proj_script} not found")
-        sys.exit(1)
-    subprocess.run([sys.executable, str(proj_script), "--data-root", args.data_root])
+    _check_script(proj_script, "kuzu_projection.py")
+    _run_subprocess([sys.executable, str(proj_script), "--data-root", args.data_root],
+                    "graph projection")
 
 
 def cmd_status(args):
@@ -83,7 +215,6 @@ def cmd_status(args):
     print("=" * 40)
     print(f"Project: {PROJECT_ROOT.name}")
 
-    # Check extraction data
     artifacts = {
         "📄 Project Manifest": extracted / "project_manifest.json",
         "📂 Folders": extracted / "folders.json",
@@ -105,16 +236,23 @@ def cmd_status(args):
 
     print(f"\n🗂️ Graph Database: {'✅ available' if graph.exists() else '❌ missing'}")
     if graph.exists():
-        import kuzu
-        db = kuzu.Database(str(graph))
-        conn = kuzu.Connection(db)
-        for table in ["File", "Symbol", "Import", "DataEntity", "Endpoint"]:
-            result = conn.execute(f"MATCH (n:{table}) RETURN count(n) as c")
-            while result.has_next():
-                row = result.get_next()
-                print(f"  📊 {table}: {row[0]} nodes")
+        try:
+            import kuzu
+            db = kuzu.Database(str(graph))
+            conn = kuzu.Connection(db)
+            for table in ["File", "Symbol", "Import", "DataEntity", "Endpoint"]:
+                try:
+                    result = conn.execute(f"MATCH (n:{table}) RETURN count(n) as c")
+                    while result.has_next():
+                        row = result.get_next()
+                        print(f"  📊 {table}: {row[0]} nodes")
+                except Exception:
+                    print(f"  📊 {table}: query failed")
+        except ImportError:
+            print("  ⚠️ kuzu not installed — cannot read node counts")
 
-    print(f"\n🔧 MCP Server: {'✅ registered' if (Path.home() / '.continue' / 'config.yaml').exists() else '❌ not configured'}")
+    mcp_config = Path.home() / ".continue" / "config.yaml"
+    print(f"\n🔧 MCP Server: {'✅ registered' if mcp_config.exists() else '❌ not configured'}")
     print("=" * 40)
 
 
@@ -134,17 +272,20 @@ def main():
     p_scope = subparsers.add_parser("scope", help="Resolve scope for a natural language query")
     p_scope.add_argument("request", help="Natural language request")
     p_scope.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
-    p_scope.add_argument("--output", "-o", default=None)
+    p_scope.add_argument("--output", "-o", default=None, help="Output file path")
+    p_scope.add_argument("--verbose", "-v", action="store_true", help="Show intent analysis and strategy details")
+    p_scope.add_argument("--format", "-f", choices=["json", "text", "markdown"], default="json",
+                         help="Output format (default: json)")
     p_scope.set_defaults(func=cmd_scope)
 
     # init
     p_init = subparsers.add_parser("init", help="Progressive initialization scan")
     p_init.add_argument("--mode", "-m", choices=["file", "folder", "request"], default="file")
-    p_init.add_argument("--target", "-t", default=None)
-    p_init.add_argument("--request", "-r", default=None)
+    p_init.add_argument("--target", "-t", default=None, help="Target file or folder path")
+    p_init.add_argument("--request", "-r", default=None, help="Natural language request (for request mode)")
     p_init.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
-    p_init.add_argument("--depth", "-d", type=int, default=1)
-    p_init.add_argument("--output", "-o", default=None)
+    p_init.add_argument("--depth", "-d", type=int, default=1, help="Relationship depth")
+    p_init.add_argument("--output", "-o", default=None, help="Output file path")
     p_init.set_defaults(func=cmd_init)
 
     # project

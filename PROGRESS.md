@@ -152,8 +152,18 @@
 - [x] Tool 9: protocol_status — Verify workflow protocol compliance
 - [x] Register in Cline MCP config (~/.continue/config.yaml)
 
+### Phase 13+ — Scope Engine Enhancements (Grok Review Round 2)
+- [x] Entity extraction: file paths, class names, config keys from NL requests
+- [x] Strategy routing: file_lookup → symbol_search → feature_match → keyword_fallback
+- [x] Ranked file retrieval with relevance scores (0.50–0.95)
+- [x] CLI --verbose flag with intent breakdown and strategy routing display
+- [x] CLI --format option (json, text, markdown)
+- [x] CLI subprocess error handling and graph existence checks
+- [x] Resolver caching via @lru_cache(maxsize=1)
+- [x] Graceful degradation when Kùzu graph is missing
+- [x] Query sanitization (escape single quotes, backslashes, reject null bytes)
+
 ### Phase 16 — Git/Hook Integration
-- [ ] Add tooling that makes AIS-RTS part of the development workflow
 
 ### Phase 17 — Measurement Harness
 - [ ] Track whether AIS-RTS improves AI coding
