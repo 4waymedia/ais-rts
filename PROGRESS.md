@@ -178,6 +178,21 @@
 - [x] CLI: track (start session), benchmark (list tasks), summary (show aggregates)
 
 
+### Phase 18 — Fix + Test + Measure (Hardening)
+- [ ] Fix run_all_extractors.py line 79 — hardcoded `--data-root "data"` instead of using CLI arg
+- [ ] Build end-to-end test against `tests/fixtures/sample_project_basic/` — run full pipeline and verify counts
+- [ ] Create expected snapshot: `tests/fixtures/expected/sample_project_basic_expected.json`
+- [ ] Add regression test to verify extractor output matches expected snapshot
+- [ ] Add CI-friendly CLI exit codes for automated validation
+
+### Future (Post-V1)
+- [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
+- [ ] Vector embedding search for semantic scope resolution
+- [ ] Incremental extraction (only re-extract changed files)
+- [ ] Web dashboard for graph visualization
+- [ ] Multi-repository workspaces
+
+
 ├── README.md
 ├── CLAUDE.md
 ├── docs/
