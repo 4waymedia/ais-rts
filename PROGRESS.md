@@ -99,7 +99,11 @@
 - [x] 14 relationship tables populated: BELONGS_TO(48), CONTAINS(48), DEFINES(299), IMPORTS(180), USES_CONFIG(10), USES_ENTITY(342), BINDS_TO(18), HAS_RESPONSIBILITY(31), BELONGS_TO_FEATURE(31), HAS_SEMANTICS(31), SYMBOL_HAS_SEMANTICS(12), LIKELY_IMPACTS(31)
 
 ### Phase 13 — Scope Query Builder
-- [ ] Build the scope query engine
+- [x] Build intent classifier (natural language → intent type + features + keywords)
+- [x] Build scope resolver (queries Kùzu graph for files, symbols, endpoints, configs, entities)
+- [x] Build scope packet builder (assembles structured scope packets)
+- [x] Verified against AIS-RTS self-graph (6 core files, 79 symbols, 8 endpoints, 26 entities)
+- [x] Output: src/scope/scope_engine.py
 
 ### Phase 14 — Progressive Initialization
 - [ ] Support incremental onboarding
