@@ -164,6 +164,12 @@
 - [x] Query sanitization (escape single quotes, backslashes, reject null bytes)
 
 ### Phase 16 — Git/Hook Integration
+- [x] Enhanced pre-commit hook: staged file detection + contract validation + Kùzu impact analysis + scope summary
+- [x] Impact analysis on commit: queries LIKELY_IMPACTS edges from changed files
+- [x] Scope prefix suggestion: auto-generates commit message scope (e.g., `[src/scope]`)
+- [x] Strict mode: `AIS_RTS_STRICT=1` blocks commits on validation failure; default is advisory
+- [x] CLI install/uninstall: `python src/cli/main.py install-hook` / `uninstall-hook`
+- [x] Output: hooks/pre-commit.py
 
 ### Phase 17 — Measurement Harness
 - [ ] Track whether AIS-RTS improves AI coding
