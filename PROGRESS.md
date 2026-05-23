@@ -198,14 +198,16 @@
 - [x] Create tests/test_extractors.py — 5 unit tests (manifest extraction, defaults, intent integration)
 
 ### Phase 20 — Frontend Development (UI Layer)
-- [ ] Set up Next.js + TypeScript project in `/frontend`
-- [ ] Implement phone-based auth + Admin user creation flow (verified business numbers)
-- [ ] Build main Dashboard with system health & metrics (latency, ping, graph status)
-- [ ] Scope Explorer page (connect to MCP / resolve_scope)
-- [ ] User Management (Admin only)
-- [ ] Navigation + Layout + Responsive design
-- [ ] API client layer with latency tracking
-- [ ] Testing: Login, Dashboard, Navigation, Backend connection
+- [x] Set up Next.js + TypeScript + Tailwind CSS project in `/frontend`
+- [x] Navigation: Sidebar (Dashboard, Scope Explorer, Users, Settings) + Header
+- [x] Layout: Responsive sidebar + header + main content area
+- [x] Scope Explorer page: natural language query input + MCP proxy + results display
+- [x] User Management page: table with email, role, status
+- [x] API proxy: `/api/ais-rts/:path*` → `localhost:8000` via next.config.js rewrites
+- [x] Utility library: `cn()` for Tailwind class merging
+- [x] Dashboard page: multi-project monitoring (selector tabs, stat cards with proportional bars, overview table)
+- [x] Phone-based auth: AuthProvider + login page (2-step phone → code verification)
+- [x] AuthGuard: Route protection — redirects unauthenticated users to /login
 
 ### Phase 21 — Deployment & Production Readiness
 - [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
