@@ -85,7 +85,18 @@
 - [x] Output scope_candidates.json (intermediate ranking layer for scope queries)
 
 ### Phase 12 — Kùzu Projection
-- [ ] Load canonical records into Kùzu
+- [x] Design Kùzu schema (15 node tables, 14 relationship tables)
+- [x] Build graph_schema.py — canonical-to-Kùzu field mapping registry
+- [x] Build kuzu_projection.py — schema-driven projection engine
+- [x] Fix Kùzu Cypher syntax (single MATCH with comma-separated patterns)
+- [x] Fix relationship properties syntax (no comma before braces)
+- [x] Handle project_manifest.json dict format (project_name → project_id)
+- [x] Handle config_keys.json string list records
+- [x] Derive ExternalDependency nodes from imports (top_level_package, external only)
+- [x] Derive BELONGS_TO/CONTAINS from file path parent directories
+- [x] Link files to responsibilities/features via file_semantics arrays
+- [x] Populate graph: 1 Project, 15 Folders, 48 Files, 299 Symbols, 180 Imports, 10 ConfigKeys, 97 DataEntities, 12 Endpoints, 6 Responsibilities, 6 Features, 31 FileSemantics, 12 SymbolSemantics
+- [x] 14 relationship tables populated: BELONGS_TO(48), CONTAINS(48), DEFINES(299), IMPORTS(180), USES_CONFIG(10), USES_ENTITY(342), BINDS_TO(18), HAS_RESPONSIBILITY(31), BELONGS_TO_FEATURE(31), HAS_SEMANTICS(31), SYMBOL_HAS_SEMANTICS(12), LIKELY_IMPACTS(31)
 
 ### Phase 13 — Scope Query Builder
 - [ ] Build the scope query engine
