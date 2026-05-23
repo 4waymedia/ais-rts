@@ -4284,6 +4284,12 @@
     "parent_id": "25a6634263c1b1f6"
   },
   {
+    "folder_id": "579740a9f5cf5f63",
+    "path": "src\\measurement",
+    "name": "measurement",
+    "parent_id": "25a6634263c1b1f6"
+  },
+  {
     "folder_id": "50fab3482d81b864",
     "path": "src\\scope",
     "name": "scope",
@@ -4312,6 +4318,12 @@
     "path": "tests\\fixtures",
     "name": "fixtures",
     "parent_id": "59830ebc3a418411"
+  },
+  {
+    "folder_id": "63e2dd77ac623c7c",
+    "path": "tests\\fixtures\\expected",
+    "name": "expected",
+    "parent_id": "834969117895a095"
   },
   {
     "folder_id": "a74600a93b1f8d97",

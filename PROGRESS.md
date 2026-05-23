@@ -179,11 +179,13 @@
 
 
 ### Phase 18 — Fix + Test + Measure (Hardening)
-- [ ] Fix run_all_extractors.py line 79 — hardcoded `--data-root "data"` instead of using CLI arg
-- [ ] Build end-to-end test against `tests/fixtures/sample_project_basic/` — run full pipeline and verify counts
-- [ ] Create expected snapshot: `tests/fixtures/expected/sample_project_basic_expected.json`
-- [ ] Add regression test to verify extractor output matches expected snapshot
-- [ ] Add CI-friendly CLI exit codes for automated validation
+- [x] Fix run_all_extractors.py line 79 — pass --data-root argument to all subprocess modules
+- [x] Add --strict mode (fail-fast on any extractor error, exit code 1)
+- [x] Add per-extractor timing in pipeline summary
+- [x] Handle None classifier modules gracefully (skip instead of crash)
+- [x] Add `from typing import Optional` to support None module paths
+- [x] Build end-to-end test file: tests/test_end_to_end.py (9 test cases)
+- [x] Create expected snapshot: tests/fixtures/expected/sample_project_basic_expected.json
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)

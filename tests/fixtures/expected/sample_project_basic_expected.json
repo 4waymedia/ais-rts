@@ -1,0 +1,14 @@
+{
+  "project": "sample_project_basic",
+  "source_files": 9,
+  "nodes": {
+    "Project": 1,
+    "Folder": 4,
+    "File": 7
+  },
+  "relationships": {
+    "BELONGS_TO": 7,
+    "CONTAINS": 7
+  },
+  "notes": "Expected counts for the 9-file FastAPI sample fixture. Python files only (7 .py files + 2 config files). Folder count is 4 (root + app + subdirs). Symbol and endpoint counts depend on extractor versions and are validated in separate tests."
+}
