@@ -101,7 +101,6 @@
 - [x] Fix all data issues: missing fields, empty fields, wrong ID prefixes, broken cross-references
 - [x] Output: data/validation/latest_validation_report.json
 - [x] Build fix_data_issues.py for automated data repair
-- [ ] 63 warnings remain (ID prefix mismatches in legacy extractors) — tracked for Phase 13
 
 ### Phase 11 — Derived Relationships
 - [x] Generate derived graph-neutral relationships

@@ -16,7 +16,9 @@
 # ****************************************************************************************
 
 import json
+import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -34,19 +36,55 @@ from scope.scope_engine import ScopeResolver, ScopePacketBuilder, classify_inten
 DEFAULT_DB_PATH = str(Path(__file__).parent.parent.parent / "data" / "graph" / "ais_rts.kuzudb")
 PROJECT_ROOT = str(Path(__file__).parent.parent.parent)
 
+# ── Query Sanitization ─────────────────────────────────────────────────────
+
+def _sanitize(value: str) -> str:
+    """Sanitize a value for safe use in Kùzu Cypher string literals."""
+    if "\x00" in value:
+        raise ValueError("Graph query value contains null byte")
+    return value.replace("\\", "\\\\").replace("'", "''")
+
+
 # ── MCP Server ──────────────────────────────────────────────────────────────
 
 mcp = FastMCP("AIS-RTS")
 
 
-def _get_resolver() -> ScopeResolver:
-    """Get a fresh ScopeResolver for the current graph."""
-    return ScopeResolver(DEFAULT_DB_PATH)
+@lru_cache(maxsize=1)
+def _get_resolver() -> Optional[ScopeResolver]:
+    """Get a cached ScopeResolver for the current graph.
+
+    Returns None if the graph database does not exist (graceful degradation).
+    """
+    db_path = Path(DEFAULT_DB_PATH)
+    if not db_path.exists():
+        return None
+    return ScopeResolver(str(db_path))
+
+
+def _require_graph() -> ScopeResolver:
+    """Get resolver or raise a descriptive error for graceful degradation."""
+    resolver = _get_resolver()
+    if resolver is None:
+        raise RuntimeError(
+            "Kùzu graph database not found. "
+            "Run: python src/graph/kuzu_projection.py --data-root data"
+        )
+    return resolver
+
+
+def _graph_degraded_response(default: Dict) -> str:
+    """Return a degraded-mode response when the graph is unavailable."""
+    return json.dumps({
+        **default,
+        "status": "degraded",
+        "warning": "Kùzu graph not built. Run: python src/graph/kuzu_projection.py --data-root data",
+    }, indent=2)
 
 
 def _get_builder() -> ScopePacketBuilder:
-    """Get a fresh ScopePacketBuilder."""
-    return ScopePacketBuilder(_get_resolver())
+    """Get a ScopePacketBuilder using the cached resolver."""
+    return ScopePacketBuilder(_require_graph())
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -164,14 +202,13 @@ def ais_rts_resolve_scope(
         include_dependencies: Whether to resolve dependency chains
     """
     try:
-        resolver = _get_resolver()
+        resolver = _require_graph()
         builder = _get_builder()
         packet = builder.build_scope_packet(
             request_text=user_request,
             request_id="req_mcp_001",
             project_id="ais-rts",
         )
-        resolver.close()
 
         # Transform to MCP format
         intent = packet.get("resolved_intent", {})

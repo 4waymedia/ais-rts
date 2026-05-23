@@ -56,6 +56,34 @@ FEATURE_KEYWORDS = {
     "worker": ["worker", "queue", "task", "job", "celery", "background"],
 }
 
+# ── Entity Extraction ──────────────────────────────────────────────────────
+
+_FILE_PATH_RE = re.compile(r'(?:src|tests|app|scripts|hooks|docs)/[\w/]+\.\w+')
+_CLASS_NAME_RE = re.compile(r'\b([A-Z][a-zA-Z0-9_]+)\b')
+_CONFIG_KEY_RE = re.compile(r'[A-Z_]{3,}')
+
+
+def extract_entities(text: str) -> Dict[str, List[str]]:
+    """Extract named entities from request text for targeted graph search."""
+    return {
+        "file_paths": _FILE_PATH_RE.findall(text)[:5],
+        "class_names": _CLASS_NAME_RE.findall(text)[:5],
+        "config_keys": _CONFIG_KEY_RE.findall(text)[:5],
+    }
+
+
+def _determine_strategy(intent_type: str, entities: Dict[str, List[str]]) -> str:
+    """Determine the best query strategy based on intent and available entities."""
+    if entities["file_paths"]:
+        return "file_lookup"
+    if entities["class_names"] or entities["config_keys"]:
+        return "symbol_search"
+    if intent_type == "modify_existing_feature":
+        return "feature_match"
+    if intent_type == "trace_behavior":
+        return "broad_search"
+    return "keyword_fallback"
+
 
 def classify_intent(request_text: str) -> Dict[str, Any]:
     """Classify a natural language request into intent type and features.
@@ -90,11 +118,17 @@ def classify_intent(request_text: str) -> Dict[str, Any]:
     stopwords = {"the", "and", "for", "that", "this", "with", "from", "need", "when", "what", "how", "does", "are", "have", "has", "been", "would", "could", "should", "will", "can", "may", "might"}
     keywords = [w for w in words if w not in stopwords and w not in str(INTENT_PATTERNS)]
 
+    # Extract named entities and determine query strategy
+    entities = extract_entities(text_lower)
+    strategy = _determine_strategy(best_type, entities)
+
     return {
         "type": best_type,
         "confidence": round(confidence, 2),
         "matched_features": matched_features,
         "keywords": keywords[:10],
+        "entities": entities,
+        "suggested_query_strategy": strategy,
     }
 
 
@@ -313,15 +347,54 @@ class ScopePacketBuilder:
         """
         intent = classify_intent(request_text)
         file_ids: Set[str] = set()
+        ranked_files: List[tuple] = []  # (file_id, relevance_score)
 
-        # Search by matched features
-        for feature in intent["matched_features"]:
-            file_ids.update(self.resolver.find_by_feature(feature))
-            file_ids.update(self.resolver.find_by_responsibility(feature))
+        # Route by query strategy
+        strategy = intent.get("suggested_query_strategy", "keyword_fallback")
+        entities = intent.get("entities", {})
 
-        # Search by keywords
-        for keyword in intent["keywords"]:
-            file_ids.update(self.resolver.find_by_keyword(keyword))
+        if strategy == "file_lookup":
+            # Direct file path search
+            for path in entities.get("file_paths", []):
+                norm = path.replace("\\", "/")
+                rows = self.resolver._execute(
+                    f"MATCH (f:File) WHERE f.path CONTAINS '{norm}' RETURN f.id"
+                )
+                for row in rows:
+                    if row[0]:
+                        ranked_files.append((str(row[0]), 0.95))
+
+        if strategy == "symbol_search":
+            # Search by class names or config keys
+            for name in entities.get("class_names", []):
+                for fid in self.resolver.find_by_keyword(name):
+                    ranked_files.append((fid, 0.7))
+            for key in entities.get("config_keys", []):
+                for fid in self.resolver.find_by_keyword(key.lower()):
+                    ranked_files.append((fid, 0.6))
+
+        if strategy == "feature_match" or len(ranked_files) == 0:
+            # Search by matched features
+            for feature in intent["matched_features"]:
+                for fid in self.resolver.find_by_feature(feature):
+                    ranked_files.append((fid, 0.8))
+                for fid in self.resolver.find_by_responsibility(feature):
+                    ranked_files.append((fid, 0.7))
+
+        if len(ranked_files) == 0:
+            # Fallback: search by keywords
+            for keyword in intent["keywords"]:
+                for fid in self.resolver.find_by_keyword(keyword):
+                    ranked_files.append((fid, 0.5))
+
+        # Deduplicate and take top-ranked
+        seen: Set[str] = set()
+        for fid, score in sorted(ranked_files, key=lambda x: x[1], reverse=True):
+            if fid not in seen:
+                seen.add(fid)
+                file_ids.add(fid)
+            if len(file_ids) >= 25:
+                break
 
         # Build file details
         core_files = []
