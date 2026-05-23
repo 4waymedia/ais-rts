@@ -1,0 +1,79 @@
+[
+  {
+    "data_entity_id": "de_c6e454d960df",
+    "project_id": "ais-rts",
+    "name": "environment",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_4de95cbac47d",
+    "project_id": "ais-rts",
+    "name": "dotenv",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_3611ac014cd3",
+    "project_id": "ais-rts",
+    "name": "environ",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_41a1373cef2a",
+    "project_id": "ais-rts",
+    "name": "fastapi",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_7d1043473d55",
+    "project_id": "ais-rts",
+    "name": "app",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_196fee655be8",
+    "project_id": "ais-rts",
+    "name": "pydantic",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_77eb1db6cb81",
+    "project_id": "ais-rts",
+    "name": "router",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_4cf5bc59bee9",
+    "project_id": "ais-rts",
+    "name": "service",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  },
+  {
+    "data_entity_id": "de_de73eac0c305",
+    "project_id": "ais-rts",
+    "name": "an",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_02d7d3475883",
+    "project_id": "ais-rts",
+    "name": "typing",
+    "entity_type": "table",
+    "description": "Detected via regex as table"
+  },
+  {
+    "data_entity_id": "de_5b7dcd14a4fa",
+    "project_id": "ais-rts",
+    "name": "users",
+    "entity_type": "model",
+    "description": "Detected via regex as model"
+  }
+]

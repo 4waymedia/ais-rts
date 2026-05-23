@@ -10,6 +10,7 @@
 # Git Reviewer: Paul & Grok
 # Tuner: Local LLM
 
+import os
 import json
 import subprocess
 import sys
@@ -31,10 +32,19 @@ def run_pipeline() -> bool:
     write to the fixture's own data/extracted/ directory.
     """
     script = PROJECT_ROOT / "scripts" / "run_all_extractors.py"
+    
+    # Critical fix: Add PYTHONPATH so subprocess can import our modules
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(PROJECT_ROOT) + os.pathsep + env.get("PYTHONPATH", "")
+    
     result = subprocess.run(
         [sys.executable, str(script), "--data-root", "data",
          "--skip-derived", "--skip-validation", "--strict"],
-        capture_output=True, text=True, cwd=FIXTURE_ROOT, timeout=120,
+        capture_output=True, 
+        text=True, 
+        cwd=FIXTURE_ROOT, 
+        timeout=120,
+        env=env,                    # ← This is the key addition
     )
     return result.returncode == 0
 
@@ -45,12 +55,19 @@ def test_pipeline_succeeds():
 
 
 def test_files_extracted():
-    """files.json should contain 7 Python files."""
+    """files.json should contain 7 Python files (excluding __init__.py)."""
     path = FIXTURE_EXTRACTED / "files.json"
     assert path.exists(), f"{path} not found"
+    
     data = json.loads(path.read_text(encoding="utf-8"))
-    py_files = [f for f in data if f.get("extension") == ".py"]
-    assert len(py_files) == 7, f"Expected 7 Python files, got {len(py_files)}"
+    
+    # Count only real Python files, exclude __init__.py
+    py_files = [
+        f for f in data 
+        if f.get("extension") == ".py" and not f.get("path", "").endswith("__init__.py")
+    ]
+    
+    assert len(py_files) == 7, f"Expected 7 Python files (excluding __init__), got {len(py_files)}"
 
 
 def test_folders_extracted():

@@ -124,6 +124,7 @@ Read these docs in order:
 8. `docs/scope_response_examples.md`
 9. `docs/tooling_and_integration_notes.md`
 10. `docs/measurement_and_validation.md`
+11. `docs/14_testing_guide.md`
 
 AI coding agents should read `CLAUDE.md` before making changes.
 

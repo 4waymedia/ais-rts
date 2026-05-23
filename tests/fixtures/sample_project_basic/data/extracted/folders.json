@@ -1,0 +1,32 @@
+[
+  {
+    "folder_id": "cdb4ee2aea69cc6a",
+    "path": ".",
+    "name": "sample_project_basic",
+    "parent_id": "root"
+  },
+  {
+    "folder_id": "a172cedcae47474b",
+    "path": "app",
+    "name": "app",
+    "parent_id": "cdb4ee2aea69cc6a"
+  },
+  {
+    "folder_id": "d8b91215f80af889",
+    "path": "app\\models",
+    "name": "models",
+    "parent_id": "a172cedcae47474b"
+  },
+  {
+    "folder_id": "bffaa3247a1e1951",
+    "path": "app\\routes",
+    "name": "routes",
+    "parent_id": "a172cedcae47474b"
+  },
+  {
+    "folder_id": "9526c0d926d7c8cc",
+    "path": "app\\services",
+    "name": "services",
+    "parent_id": "a172cedcae47474b"
+  }
+]

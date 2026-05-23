@@ -1,0 +1,119 @@
+[
+  {
+    "file_id": "a3046da0d15a27e8",
+    "path": ".env.example",
+    "name": ".env.example",
+    "extension": ".example",
+    "size_bytes": 71,
+    "line_count": 3,
+    "hash": "77b891a5989628adee40250e00a41f4cbd5193206e5617496f6c45710203e945"
+  },
+  {
+    "file_id": "4d7c51b1efe9043e",
+    "path": "requirements.txt",
+    "name": "requirements.txt",
+    "extension": ".txt",
+    "size_bytes": 91,
+    "line_count": 5,
+    "hash": "4a832f76c40fa718f9b90f68289a2ba5777864f355fe041ff423e5e1a899cc01"
+  },
+  {
+    "file_id": "be5b1caf241bcd1e",
+    "path": "app\\config.py",
+    "name": "config.py",
+    "extension": ".py",
+    "size_bytes": 360,
+    "line_count": 11,
+    "hash": "f98196b259c1c289558a463baa28d326c603a10002dc8d28604e0bf2514b6e3e"
+  },
+  {
+    "file_id": "727290d1242cb545",
+    "path": "app\\main.py",
+    "name": "main.py",
+    "extension": ".py",
+    "size_bytes": 347,
+    "line_count": 16,
+    "hash": "11d0eeec738ed938f2dcf58234a5bf0e0b5517b145cf8a637836aa3bc1e1438e"
+  },
+  {
+    "file_id": "53a33d32b36c4fae",
+    "path": "app\\__init__.py",
+    "name": "__init__.py",
+    "extension": ".py",
+    "size_bytes": 40,
+    "line_count": 1,
+    "hash": "8a1923cce6c41c0c69d51bc4cfc761ed718f78d5232da412d90f8cc4f352faad"
+  },
+  {
+    "file_id": "3cc4430a51c880d6",
+    "path": "app\\models\\user.py",
+    "name": "user.py",
+    "extension": ".py",
+    "size_bytes": 575,
+    "line_count": 29,
+    "hash": "0d84c953c5765a517f697cb5701118f86b6398ba5a58eac2bde9c81d2f219538"
+  },
+  {
+    "file_id": "f9c7e50b16823d89",
+    "path": "app\\models\\__init__.py",
+    "name": "__init__.py",
+    "extension": ".py",
+    "size_bytes": 40,
+    "line_count": 1,
+    "hash": "85abcce0e78ac9eb4598117be6590b3edac31f57b7f6bc153564e44fc4cf7c4d"
+  },
+  {
+    "file_id": "6461cddc98bf638c",
+    "path": "app\\routes\\auth.py",
+    "name": "auth.py",
+    "extension": ".py",
+    "size_bytes": 703,
+    "line_count": 28,
+    "hash": "53d2e7ffd159357561e62fa84ad7ecbddbc233c3c5a0984ae7af7ecb4447a587"
+  },
+  {
+    "file_id": "0313f5bb49397f09",
+    "path": "app\\routes\\users.py",
+    "name": "users.py",
+    "extension": ".py",
+    "size_bytes": 1754,
+    "line_count": 60,
+    "hash": "536fb6f689bf9682dfe7d01fb4a6207f709a8d47f0c166fd36fd42ad7f271b11"
+  },
+  {
+    "file_id": "46e89519f8347877",
+    "path": "app\\routes\\__init__.py",
+    "name": "__init__.py",
+    "extension": ".py",
+    "size_bytes": 20,
+    "line_count": 1,
+    "hash": "6de69d5cc15dbbf66361977b15498cc4ce2cd3b4f3271febea761646b708e567"
+  },
+  {
+    "file_id": "e0bd25ce35c31b60",
+    "path": "app\\services\\auth_service.py",
+    "name": "auth_service.py",
+    "extension": ".py",
+    "size_bytes": 950,
+    "line_count": 29,
+    "hash": "1018b8eeed03ed5155ca1e40fbeff523f461857c2640296db4c0a1f3218360b9"
+  },
+  {
+    "file_id": "6b00064a82034f19",
+    "path": "app\\services\\user_service.py",
+    "name": "user_service.py",
+    "extension": ".py",
+    "size_bytes": 1458,
+    "line_count": 44,
+    "hash": "6c209bef142a4e91d3771499c7ef0ce72f4e0c7310e9fcb4dfa45437459b0c15"
+  },
+  {
+    "file_id": "784bad41d5bf3b59",
+    "path": "app\\services\\__init__.py",
+    "name": "__init__.py",
+    "extension": ".py",
+    "size_bytes": 25,
+    "line_count": 1,
+    "hash": "59683a4f4e8e4ab69de3084aebe9290a131617feb7f098efbcb1a3fbef48f5d3"
+  }
+]

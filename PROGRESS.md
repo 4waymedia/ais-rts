@@ -187,9 +187,47 @@
 - [x] Build end-to-end test file: tests/test_end_to_end.py (9 test cases)
 - [x] Create expected snapshot: tests/fixtures/expected/sample_project_basic_expected.json
 
+### Phase 19 — Test Infrastructure + CI Readiness
+- [x] Create docs/14_testing_guide.md — comprehensive testing guide with examples
+- [x] Fix tests/test_end_to_end.py — add PYTHONPATH to subprocess environment (Grok fix applied)
+- [x] Create tests/utils/test_helpers.py — shared pipeline runner with PYTHONPATH helper
+- [x] All 9 end-to-end tests pass (pipeline, files, folders, symbols, imports, endpoints, configs, entities, manifest)
+- [x] Added docs/14_testing_guide.md to README Documentation Map
+- [x] Create tests/test_requirements.txt — pytest + kuzu dependencies
+- [x] Create tests/test_scope_engine.py — 15 unit tests (intent classifier, entity extraction, strategy routing)
+- [x] Create tests/test_extractors.py — 5 unit tests (manifest extraction, defaults, intent integration)
+
+### Phase 20 — Frontend Development (UI Layer)
+- [ ] Set up Next.js + TypeScript project in `/frontend`
+- [ ] Implement phone-based auth + Admin user creation flow (verified business numbers)
+- [ ] Build main Dashboard with system health & metrics (latency, ping, graph status)
+- [ ] Scope Explorer page (connect to MCP / resolve_scope)
+- [ ] User Management (Admin only)
+- [ ] Navigation + Layout + Responsive design
+- [ ] API client layer with latency tracking
+- [ ] Testing: Login, Dashboard, Navigation, Backend connection
+
+### Phase 21 — Deployment & Production Readiness
+- [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
+- [ ] Multi-environment configuration (local/staging/production)
+- [ ] CI/CD pipeline (GitHub Actions)
+- [ ] Health check system (`/health` endpoint)
+- [ ] Cron-based maintenance mode with automatic failover
+- [ ] Automatic alerts on failure
+- [ ] Production deployment guide (local vs cloud)
+- [ ] Security hardening + monitoring
+- [ ] Load testing + final performance tuning
+
+### Phase 22 — Post-Deployment Enhancements & Scaling
+- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
+- [ ] Incremental extraction system + git webhook support
+- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
+- [ ] Multi-repository support
+- [ ] Backup & recovery strategy for graph database
+- [ ] Full documentation + OpenAPI/Swagger docs
+
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
-- [ ] Vector embedding search for semantic scope resolution
 - [ ] Incremental extraction (only re-extract changed files)
 - [ ] Web dashboard for graph visualization
 - [ ] Multi-repository workspaces

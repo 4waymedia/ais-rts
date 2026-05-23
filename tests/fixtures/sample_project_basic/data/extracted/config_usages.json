@@ -1,0 +1,58 @@
+[
+  {
+    "usage_id": "cfg_d6351d87a4faa33a",
+    "file_id": "be5b1caf241bcd1e",
+    "file_path": "app\\config.py",
+    "config_key": "DATABASE_URL",
+    "access_type": "env_environ_get",
+    "source_object": "os.environ",
+    "source_method": "get",
+    "start_line": 8,
+    "end_line": 8,
+    "is_mutation": false,
+    "confidence": "high",
+    "risk_flags": []
+  },
+  {
+    "usage_id": "cfg_f79f61887d862ec4",
+    "file_id": "be5b1caf241bcd1e",
+    "file_path": "app\\config.py",
+    "config_key": "API_KEY",
+    "access_type": "env_environ_get",
+    "source_object": "os.environ",
+    "source_method": "get",
+    "start_line": 9,
+    "end_line": 9,
+    "is_mutation": false,
+    "confidence": "high",
+    "risk_flags": []
+  },
+  {
+    "usage_id": "cfg_ccce1bc7de335e55",
+    "file_id": "be5b1caf241bcd1e",
+    "file_path": "app\\config.py",
+    "config_key": "DEBUG",
+    "access_type": "env_environ_get",
+    "source_object": "os.environ",
+    "source_method": "get",
+    "start_line": 10,
+    "end_line": 10,
+    "is_mutation": false,
+    "confidence": "high",
+    "risk_flags": []
+  },
+  {
+    "usage_id": "cfg_815a1c15e6c5dc81",
+    "file_id": "be5b1caf241bcd1e",
+    "file_path": "app\\config.py",
+    "config_key": "MAX_USERS_PER_PAGE",
+    "access_type": "env_environ_get",
+    "source_object": "os.environ",
+    "source_method": "get",
+    "start_line": 11,
+    "end_line": 11,
+    "is_mutation": false,
+    "confidence": "high",
+    "risk_flags": []
+  }
+]

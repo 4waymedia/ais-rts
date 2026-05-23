@@ -1,0 +1,6 @@
+[
+  "API_KEY",
+  "DATABASE_URL",
+  "DEBUG",
+  "MAX_USERS_PER_PAGE"
+]
