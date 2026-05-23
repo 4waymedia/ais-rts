@@ -2,9 +2,10 @@
 # File: import_extractor.py
 # Location: extractors/
 # Description: Extracts Python import statements, classifies dependencies, and builds graph-ready dependency edges.
-# Author: Paul Gemignani
-# Created: 2026-05-21
-# Updated: 2026-05-21
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # 
 # Configuration:
 #   - project_root: Root directory of the scanned project.

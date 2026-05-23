@@ -4,8 +4,10 @@
 # Description: Schema registry for Kùzu graph projection. Defines canonical field
 #              mappings, required fields, and relationship schemas.
 #
-# Author: AI Agent
-# Created: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 from typing import Any, Dict, Optional

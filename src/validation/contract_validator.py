@@ -13,9 +13,10 @@
 #   - Enum validation
 #   - Cross-reference validation
 #
-# Author: AI Agent
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 import argparse

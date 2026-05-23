@@ -5,8 +5,10 @@
 #              dependency-aware code scope packets. Queries the Kùzu graph projection
 #              to resolve files, symbols, endpoints, configs, entities, and impacts.
 #
-# Author: AI Agent
-# Created: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 import json

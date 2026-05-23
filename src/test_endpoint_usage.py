@@ -2,9 +2,10 @@
 # File: test_endpoint_usage.py
 # Location: src/
 # Description: Test script for verifying endpoint extraction patterns (API, CLI, Worker).
-# Author: AI Agent
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Dependencies:
 #   - Python standard library: None

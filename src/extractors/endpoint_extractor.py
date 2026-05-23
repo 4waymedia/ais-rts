@@ -3,9 +3,10 @@
 # Location: extractors/
 # Description: Extracts endpoint definitions (API routes, CLI commands, worker tasks) 
 #              from Python source files using regex. Designed for AIS-RTS scope intelligence.
-# Author: AI Agent
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Configuration:
 #   - project_root: Root directory of the scanned project.

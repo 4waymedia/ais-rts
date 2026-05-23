@@ -1,7 +1,6 @@
 import json
-print("DEBUG: Script starting...")
 import os
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, Any, List
 
@@ -38,7 +37,7 @@ class ProjectManifestExtractor:
             "primary_language": primary_language,
             "included_paths": included_paths,
             "excluded_paths": excluded_paths,
-            "scan_timestamp": datetime.utcnow().isoformat() + "Z",
+            "scan_timestamp": datetime.now(timezone.utc).isoformat(),
             "scan_version": scan_version
         }
 

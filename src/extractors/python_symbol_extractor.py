@@ -2,9 +2,10 @@
 # File: python_symbol_extractor.py
 # Location: extractors/
 # Description: Extracts Python symbols from source files using AST for AIS-RTS scope intelligence.
-# Author: Paul Gemignani
-# Created: 2026-05-22
-# Updated: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # 
 # Configuration:
 #   - project_root: Root directory used to resolve file metadata paths.

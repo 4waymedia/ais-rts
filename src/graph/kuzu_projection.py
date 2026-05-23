@@ -40,9 +40,10 @@
 #   python src/graph/kuzu_projection.py --data-root data
 #   python src/graph/kuzu_projection.py --data-root data --db-path data/graph/ais_rts.kuzudb
 #
-# Author: AI Agent
-# Created: 2026-05-22
-# Updated: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 import argparse

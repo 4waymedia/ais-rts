@@ -3,9 +3,10 @@
 # Location: extractors/
 # Description: Extracts configuration key usage and configuration dependency signals from
 #              Python source files using the AST. Designed for AIS-RTS scope intelligence.
-# Author: Paul Gemignani
-# Created: 2026-05-22
-# Updated: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Configuration:
 #   - project_root: Root directory of the scanned project.

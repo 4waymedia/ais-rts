@@ -1,4 +1,6 @@
 # === CRITICAL BOOT PROTOCOL — HIGHEST PRIORITY ===
+
+<!--- Author: Paul G. | Viber: Claude Code | Reviewer: Paul & Grok | Tuner: Local LLM --->
 BEFORE DOING ANYTHING ELSE in this session or any subagent:
 1. Read and fully internalize this entire CLAUDE.md file.
 2. Read project.lsdf (if it exists).
