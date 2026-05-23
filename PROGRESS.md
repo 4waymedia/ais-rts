@@ -1,5 +1,7 @@
 # AIS-RTS Development Progress
 
+<!--- Author: Paul G. | Viber: Claude Code | Reviewer: Paul & Grok | Tuner: Local LLM --->
+
 ## V1 Build Plan Status
 
 ### Phase 0 — Development Environment and Repository Setup
@@ -15,19 +17,43 @@
 - [x] setup.py creates all project directories automatically
 
 ### Phase 1 — Project Manifest
-- [x] Build project manifest generation
+- [x] Build project manifest extraction (project_name, root_path, primary_language, included/excluded paths, scan timestamp/version)
+- [x] Fixed: removed debug print statement
+- [x] Fixed: datetime.utcnow() → datetime.now(timezone.utc) (Python 3.12+ deprecation)
+- [x] Fixed: removed unused hashlib import
+- [x] Note: project_id synthesized by kuzu_projection.py from project_name (keeps extractor simple)
 
 ### Phase 2 — File and Folder Discovery
-- [x] Build deterministic file discovery
+- [x] Build deterministic file discovery with stable SHA256-based IDs
+- [x] Folder records: folder_id, path, name, parent_id
+- [x] File records: file_id, path, name, extension, size_bytes, line_count, hash
+- [x] Excluded path filtering (skips excluded dirs in-place during os.walk)
+- [x] Output: data/extracted/folders.json (15 folders), data/extracted/files.json (48 files)
 
 ### Phase 3 — Python AST Symbol Extraction
-- [x] Use Python `ast` to extract symbols
+- [x] Build AST visitor (SymbolVisitor) extracting classes, functions, methods, nested functions, module-level constants
+- [x] Deterministic symbol IDs: sym_ prefix + SHA1 hash of file_id:qualified_name:type:line
+- [x] Qualified name resolution through class/function nesting stacks
+- [x] Rich function signatures with annotations, defaults, posonly, kwonly, vararg, kwarg
+- [x] Entrypoint detection: main() functions and decorator-based CLI commands
+- [x] 299 symbols extracted: 26 classes, 62 functions, 202 methods, 7 constants, 2 nested functions
+- [x] Output: data/extracted/symbols.json
 
 ### Phase 4 — Import Extraction
-- [x] Extract module imports and from-imports
+- [x] Extract module-level imports (import, from-import) via AST
+- [x] Classify into stdlib/internal/third_party using sys.stdlib_module_names + fallback set
+- [x] Resolve relative imports (level>0) against source module positions
+- [x] Match internal imports against module-to-file map for target_file_id resolution
+- [x] Risk flags: wildcard_import, unresolved_internal_import
+- [x] Output: data/extracted/imports.json (180 records), dependency_usages.json, external_dependencies.json
 
 ### Phase 5 — Config Extraction
-- [x] Detect config usage
+- [x] Build ConfigVisitor — 8 detection patterns via AST traversal
+- [x] Patterns: os.getenv(key), os.environ.get(key), os.environ[key], settings/config/cfg attribute/subscript access, ConfigLoader() method calls
+- [x] Deterministic usage IDs: cfg_ prefix + SHA1 hash of file_id:path:key:access_type:line
+- [x] Risk flags: optional_env_without_default, required_env_without_default
+- [x] Mutation detection: env_set, env_delete, setdefault, Store/Del context
+- [x] 10 unique config keys found, 10 usages detected
 
 ### Phase 6 — Data Entity Extraction
 - [x] Detect basic data entities

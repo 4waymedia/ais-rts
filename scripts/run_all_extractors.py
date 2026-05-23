@@ -24,7 +24,10 @@
 #   10 — Contract Validation (Phase 10)
 #   11 — Derived Relationships (Phase 11)
 #
-# Author: AI Agent
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # Created: 2026-05-22
 # Updated: 2026-05-22
 # ****************************************************************************************

@@ -3,9 +3,10 @@
 # Location: extractors/
 # Description: Extracts data entity references (SQL tables, ORM models, etc.) from
 #              Python source files using regex. Designed for AIS-RTS scope intelligence.
-# Author: Paul Gemignani
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Configuration:
 #   - project_root: Root directory of the scanned project.

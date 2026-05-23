@@ -16,9 +16,10 @@
 #
 # Canonical Contract: docs/04_canonical_json_contracts.md §22
 #
-# Author: AI Agent
-# Created: 2026-05-22
-# Updated: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 import argparse

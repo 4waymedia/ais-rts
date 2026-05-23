@@ -2,9 +2,10 @@
 # File: test_data_entity_usage.py
 # Location: src/
 # Description: Test script for verifying data entity extraction patterns (SQL and ORM).
-# Author: Paul Gemignani
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Dependencies:
 #   - Python standard library: os

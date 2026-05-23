@@ -17,9 +17,10 @@
 #   - Qdrant, MCP, and git hooks are optional tiers
 #   - Every install tier is independently testable
 #
-# Author: AI Agent
-# Created: 2026-05-22
-# Updated: 2026-05-22
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 # ****************************************************************************************
 
 import argparse

@@ -8,9 +8,10 @@
 #                - data/semantic/features.json            (§19)
 #                - data/semantic/file_semantics.json      (§20)
 #                - data/semantic/symbol_semantics.json    (§21)
-# Author: AI Agent
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Configuration:
 #   - project_root: Root directory of the scanned project.

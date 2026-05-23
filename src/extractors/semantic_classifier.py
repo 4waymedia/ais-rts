@@ -3,9 +3,10 @@
 # Location: src/extractors/
 # Description: Adds semantic labels to files for AIS-RTS scope intelligence.
 #              Produces responsibility, feature area, importance, and core-file signals.
-# Author: AI Agent
-# Created: 2026-05-23
-# Updated: 2026-05-23
+# Author: Paul G.
+# Viber: Claude Code
+# Git Reviewer: Paul & Grok
+# Tuner: Local LLM
 #
 # Configuration:
 #   - project_root: Root directory of the scanned project.

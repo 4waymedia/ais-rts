@@ -1,5 +1,7 @@
 # AIS-RTS
 
+<!--- Author: Paul G. | Viber: Claude Code | Reviewer: Paul & Grok | Tuner: Local LLM --->
+
 **AI Scope Relationship Tracking System**
 
 AIS-RTS is a codebase intelligence layer designed to eliminate project-level AI hallucination in software development. Its purpose is to stop AI agents from guessing function names, inventing classes, assuming parameters exist, or relying on imagined architecture.
@@ -72,12 +74,14 @@ AIS-RTS should not store every tiny detail of a codebase. It should store the re
 
 AIS-RTS is organized around these layers:
 
-1. **Extraction Layer** — collects structural facts from source files.
-2. **Semantic Classification Layer** — labels responsibilities, features, workflow roles, and importance.
-3. **Canonical Metadata Layer** — stores durable JSON records as the source of truth.
-4. **Graph Projection Layer** — projects canonical data into Kùzu for traversal.
-5. **Scope Query / AI Context Layer** — converts a user request into a compact scope packet.
-6. **MCP / Agent Interface Layer** — lets AI tools ask AIS-RTS for exact project scope before editing.
+1. **Extraction Layer** — collects structural facts from source files (Phases 1–7).
+2. **Classification Layer** — rule-based file classification + semantic labeling (Phases 8–9).
+3. **Validation Layer** — contract validation, required fields, cross-references (Phase 10).
+4. **Canonical Metadata Layer** — durable JSON records as source of truth in `data/extracted/`, `data/semantic/`.
+5. **Graph Projection Layer** — Kùzu graph database with 15 node tables, 14 relationship tables (Phase 12).
+6. **Scope Query Layer** — intent→scope resolution via graph traversal (Phase 13).
+7. **Progressive Initialization** — file/folder/request-driven incremental onboarding (Phase 14).
+8. **MCP Interface** — 9 agent tools exposed through Model Context Protocol (Phase 15).
 
 ## Intent-to-Scope Engine
 
@@ -137,6 +141,28 @@ AIS-RTS V1 is focused on:
 - request-driven scope lookup
 
 V1 does not attempt full runtime tracing, full type inference, perfect framework resolution, or automatic code modification.
+
+## Data Volume (V1 self-scan)
+
+| Artifact | Count | File |
+|----------|-------|------|
+| Project | 1 | `project_manifest.json` |
+| Folders | 15 | `folders.json` |
+| Files | 48 | `files.json` |
+| Symbols | 299 | `symbols.json` |
+| Imports | 180 | `imports.json` |
+| Config Keys | 10 | `config_keys.json` |
+| Config Usages | 10 | `config_usages.json` |
+| Data Entities | 97 | `data_entities.json` |
+| Entity Usages | 313 | `data_entity_usages.json` |
+| Endpoints | 12 | `endpoints.json` |
+| Endpoint Bindings | 18 | `endpoint_bindings.json` |
+| File Semantics | 31 | `file_semantics.json` |
+| Symbol Semantics | 12 | `symbol_semantics.json` |
+| Responsibilities | 6 | `responsibilities.json` |
+| Features | 6 | `features.json` |
+| Impact Relationships | 31 | `impact_relationships.json` |
+| Scope Candidates | 31 | `scope_candidates.json` |
 
 ## Short Positioning Statement
 
