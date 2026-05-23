@@ -1,0 +1,26 @@
+{
+  "sess_1779551976": {
+    "session_id": "sess_1779551976",
+    "task_name": "Test measurement harness",
+    "mode": "ais_rts",
+    "start_timestamp": "2026-05-23T15:59:36.654703+00:00",
+    "tokens_used": 0,
+    "files_opened": 3,
+    "unnecessary_files_opened": 1,
+    "hallucinated_symbols": 0,
+    "hallucinated_files": 0,
+    "hallucinated_parameters": 0,
+    "correction_turns": 1,
+    "scope_lookups": 1,
+    "search_operations": 0,
+    "context_warning": false,
+    "completed_in_one_session": true,
+    "validation_passed": true,
+    "time_to_first_edit_seconds": 0,
+    "total_elapsed_seconds": 0,
+    "notes": [
+      "Scope packet correctly identified relevant files"
+    ],
+    "end_timestamp": "2026-05-23T15:59:36.658215+00:00"
+  }
+}
