@@ -164,6 +164,48 @@ V1 does not attempt full runtime tracing, full type inference, perfect framework
 | Impact Relationships | 31 | `impact_relationships.json` |
 | Scope Candidates | 31 | `scope_candidates.json` |
 
+## V1 Build Status (All 17 Phases Complete)
+
+| Phase | Description | Status |
+|-------|-------------|--------|
+| 0 | Repository Setup | ✅ |
+| 1–7 | Extraction (manifest, files, symbols, imports, configs, entities, endpoints) | ✅ |
+| 8–9 | Classification (rule-based file types + semantic labeling) | ✅ |
+| 10 | Contract Validation | ✅ |
+| 11 | Derived Relationships | ✅ |
+| 12 | Kùzu Graph Projection (15 node tables, 14 relationship tables) | ✅ |
+| 13 | Scope Query Engine (intent → verified code scope) | ✅ |
+| 14 | Progressive Initialization (file/folder/request-driven) | ✅ |
+| 15 | MCP Interface (9 agent tools via FastMCP) | ✅ |
+| 16 | Git/Hook Integration (pre-commit validation + impact analysis) | ✅ |
+| 17 | Measurement Harness (session tracking + benchmarks) | ✅ |
+| 18 | Fix + Test + Measure (hardening) | 🔜 next |
+
+### Quick Start
+```bash
+# Run full extraction pipeline
+python src/cli/main.py analyze
+
+# Build Kùzu graph
+python src/cli/main.py project
+
+# Resolve scope from natural language
+python src/cli/main.py scope "refactor the auth layer" --verbose --format text
+
+# Show project status
+python src/cli/main.py status
+
+# Install pre-commit hook
+python src/cli/main.py install-hook
+```
+
+### Future Roadmap
+- Tree-sitter multi-language extraction (JS, TS, Go, Rust)
+- Vector embedding search for semantic scope resolution
+- Incremental extraction (only re-extract changed files)
+- Web dashboard for Kùzu graph visualization
+- Multi-repository workspace support
+
 ## Short Positioning Statement
 
 AIS-RTS is a source intelligence layer for AI coding agents. It generates compact, validated, freshness-aware project maps that let agents understand scope, relationships, and change impact without rereading the entire codebase.
