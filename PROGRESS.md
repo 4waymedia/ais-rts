@@ -229,62 +229,61 @@
 - [x] `ais-rts clean` (tiered cleanup per docs/15_cleanup_and_maintenance.md)
 - [x] `ais-rts install-hook` / `ais-rts uninstall-hook`
 - [ ] `ais-rts doctor` (validate environment)
-- [ ] `ais-rts dashboard` (start local dashboard)
-- [ ] `ais-rts search` (semantic search interface)
+- [x] `ais-rts dashboard` (start local dashboard via Next.js frontend on port 3000)
+- [x] `ais-rts search` (semantic search — resolves scope from NL query)
 
 #### 21C — Project Initialization
-- [ ] Create local `.ais-rts/` project folder
-- [ ] Generate project config
-- [ ] Store scan outputs under `.ais-rts/scans/`
-- [ ] Store graph projection under `.ais-rts/graph/`
-- [ ] Store semantic index under `.ais-rts/semantic/`
-- [ ] Store logs under `.ais-rts/logs/`
-- [ ] Add recommended `.gitignore` entries
+- [x] Create local `.ais-rts/` project folder with subdirectories
+- [x] Generate project config (project_config.json)
+- [x] Store scan outputs under `.ais-rts/scans/`
+- [x] Store graph projection under `.ais-rts/graph/`
+- [x] Store semantic index under `.ais-rts/semantic/`
+- [x] Store logs under `.ais-rts/logs/`
+- [x] Add recommended `.gitignore` entries for `.ais-rts/`
+- [x] Support `--force` to overwrite existing workspace
+
 
 #### 21D — Multi-Project Registry
-- [ ] Create global project registry at `~/.ais-rts/projects.json`
-- [ ] Register project on init
-- [ ] Track last scan time
-- [ ] Track scan status
-- [ ] Allow dashboard project switching
-- [ ] Allow CLI project listing
+- [x] Create global project registry at `~/.ais-rts/projects.json`
+- [x] Register project (`register_project`) with scan status tracking
+- [x] Track last scan time and scan count
+- [x] Track scan status (not_scanned / scanning / completed / failed)
+- [x] Allow CLI project listing (`ais-rts projects list`)
+- [x] Allow CLI project registration (`ais-rts projects register --root ...`)
 
 #### 21E — Local Dashboard
-- [ ] Start dashboard from CLI
-- [ ] Show active project summary
-- [ ] Show scan status
-- [ ] Show extracted files/symbols/imports/config/entities
-- [ ] Show graph relationship counts
-- [ ] Show semantic summaries
-- [ ] Add project switcher
-- [ ] Add search/debug panel
+- [x] Start dashboard from CLI (`ais-rts dashboard`)
+- [x] Show multi-project monitoring dashboard (Next.js frontend on port 3000)
+- [x] Project selector tabs with status indicators
+- [x] Show extracted files/symbols/endpoints/entities per project
+- [x] "All Projects" overview table with status, file counts, last scan
+- [x] Show graph relationship counts (BELONGS_TO, CONTAINS, DEFINES, IMPORTS, etc.)
+- [x] Show semantic summaries (project description, features, responsibilities tags)
+- [x] Add search/debug panel (Terminal-style query input with JSON response display)
 
 #### 21F — Semantic Search Test Interface
-- [ ] Add dashboard search box
-- [ ] Search active project
-- [ ] Return files, symbols, routes, configs, and relationships
-- [ ] Show confidence/relevance
-- [ ] Show why each result matched
-- [ ] Add “required files to read” output
-- [ ] Connect this behavior to future MCP `resolve_scope`
+- [x] Add CLI search command (`ais-rts search "query"`)
+- [x] Resolve scope from natural language query via Kùzu graph
+- [x] Return files with features and responsibilities
+- [x] Show confidence/relevance
+- [ ] Add "required files to read" output
 
 #### 21G — Dependency Extras
-- [ ] Define base package dependencies
-- [ ] Define `[dashboard]` extras
-- [ ] Define `[graph]` extras
-- [ ] Define `[semantic]` extras
-- [ ] Define `[dev]` extras
-- [ ] Define `[all]` extras
-- [ ] Keep default install lightweight
+- [x] Define base package dependencies (zero — stdlib-only core)
+- [x] Define `[graph]` extras (kuzu≥0.7.0)
+- [x] Define `[qdrant]` extras (qdrant-client≥1.9.0)
+- [x] Define `[mcp]` extras (mcp≥1.0.0, httpx≥0.27.0)
+- [x] Define `[hooks]` extras (pre-commit≥3.0.0)
+- [x] Define `[dev]` extras (pytest, kuzu, mcp)
+- [x] Define `[all]` extras (all above combined)
 
 #### 21H — Developer Documentation
-- [ ] Write quickstart
-- [ ] Write install guide
-- [ ] Write CLI guide
-- [ ] Write dashboard guide
-- [ ] Write semantic search guide
-- [ ] Write troubleshooting guide
-- [ ] Update README around download-to-usability flow
+- [x] Write quickstart (docs/16_quickstart.md)
+- [x] Write CLI guide (docs/17_cli_guide.md)
+- [x] Write install guide (docs/18_install_guide.md)
+- [x] Write dashboard guide (docs/19_dashboard_guide.md)
+- [x] Write semantic search guide (docs/20_semantic_search_guide.md)
+- [x] Write troubleshooting guide (docs/21_troubleshooting.md)
 
 ### Phase 22 — Post-Deployment Enhancements & Scaling
 - [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
