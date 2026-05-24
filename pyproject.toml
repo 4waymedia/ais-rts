@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ais-rts"
+version = "1.0.0"
+description = "AI Scope Relationship Tracking System"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Paul G." }
+]
+keywords = ["ai", "scope", "relationship", "tracking", "code-intelligence", "mcp", "graph"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Code Generators",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/4waymedia/ais-rts"
+Repository = "https://github.com/4waymedia/ais-rts"
+
+[project.scripts]
+ais-rts = "src.cli.main:main"
+
+[project.optional-dependencies]
+graph = ["kuzu>=0.7.0"]
+qdrant = ["qdrant-client>=1.9.0"]
+mcp = ["mcp>=1.0.0", "httpx>=0.27.0"]
+hooks = ["pre-commit>=3.0.0"]
+dashboard = []  # frontend-only, no Python deps
+dev = ["pytest>=7.0.0", "kuzu>=0.7.0", "mcp>=1.0.0"]
+all = [
+    "kuzu>=0.7.0",
+    "qdrant-client>=1.9.0",
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "pre-commit>=3.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*", "scripts*", "hooks*"]

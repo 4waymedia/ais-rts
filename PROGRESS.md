@@ -209,7 +209,91 @@
 - [x] Phone-based auth: AuthProvider + login page (2-step phone → code verification)
 - [x] AuthGuard: Route protection — redirects unauthenticated users to /login
 
-### Phase 21 — Deployment & Production Readiness
+### Phase 21 — Developer Onboarding, Packaging & Local Dashboard Readiness
+
+#### 21A — Python Package Consolidation
+- [x] Audit current repo structure (src/, scripts/, hooks/, tests/)
+- [x] Create `pyproject.toml` (PEP 621 metadata + setuptools build backend)
+- [x] Create `setup.cfg` (declarative setuptools config: extras, entry_points, classifiers)
+- [x] Add package entrypoint: `ais-rts` → `src.cli.main:main`
+- [x] Support `pip install -e .` (editable install verified working)
+- [x] Support GitHub install (`pip install git+https://github.com/4waymedia/ais-rts.git`)
+- [x] Remove hardcoded paths from setup.py dispatch logic
+
+#### 21B — CLI Developer Experience
+- [x] `ais-rts analyze` (was `scan` — runs full extraction pipeline)
+- [x] `ais-rts scope` (natural language → scope packet)
+- [x] `ais-rts init` (progressive initialization — file/folder/request modes)
+- [x] `ais-rts project` (build/rebuild Kùzu graph)
+- [x] `ais-rts status` (project health dashboard)
+- [x] `ais-rts clean` (tiered cleanup per docs/15_cleanup_and_maintenance.md)
+- [x] `ais-rts install-hook` / `ais-rts uninstall-hook`
+- [ ] `ais-rts doctor` (validate environment)
+- [x] `ais-rts dashboard` (start local dashboard via Next.js frontend on port 3000)
+- [x] `ais-rts search` (semantic search — resolves scope from NL query)
+
+#### 21C — Project Initialization
+- [x] Create local `.ais-rts/` project folder with subdirectories
+- [x] Generate project config (project_config.json)
+- [x] Store scan outputs under `.ais-rts/scans/`
+- [x] Store graph projection under `.ais-rts/graph/`
+- [x] Store semantic index under `.ais-rts/semantic/`
+- [x] Store logs under `.ais-rts/logs/`
+- [x] Add recommended `.gitignore` entries for `.ais-rts/`
+- [x] Support `--force` to overwrite existing workspace
+
+
+#### 21D — Multi-Project Registry
+- [x] Create global project registry at `~/.ais-rts/projects.json`
+- [x] Register project (`register_project`) with scan status tracking
+- [x] Track last scan time and scan count
+- [x] Track scan status (not_scanned / scanning / completed / failed)
+- [x] Allow CLI project listing (`ais-rts projects list`)
+- [x] Allow CLI project registration (`ais-rts projects register --root ...`)
+
+#### 21E — Local Dashboard
+- [x] Start dashboard from CLI (`ais-rts dashboard`)
+- [x] Show multi-project monitoring dashboard (Next.js frontend on port 3000)
+- [x] Project selector tabs with status indicators
+- [x] Show extracted files/symbols/endpoints/entities per project
+- [x] "All Projects" overview table with status, file counts, last scan
+- [x] Show graph relationship counts (BELONGS_TO, CONTAINS, DEFINES, IMPORTS, etc.)
+- [x] Show semantic summaries (project description, features, responsibilities tags)
+- [x] Add search/debug panel (Terminal-style query input with JSON response display)
+
+#### 21F — Semantic Search Test Interface
+- [x] Add CLI search command (`ais-rts search "query"`)
+- [x] Resolve scope from natural language query via Kùzu graph
+- [x] Return files with features and responsibilities
+- [x] Show confidence/relevance
+- [ ] Add "required files to read" output
+
+#### 21G — Dependency Extras
+- [x] Define base package dependencies (zero — stdlib-only core)
+- [x] Define `[graph]` extras (kuzu≥0.7.0)
+- [x] Define `[qdrant]` extras (qdrant-client≥1.9.0)
+- [x] Define `[mcp]` extras (mcp≥1.0.0, httpx≥0.27.0)
+- [x] Define `[hooks]` extras (pre-commit≥3.0.0)
+- [x] Define `[dev]` extras (pytest, kuzu, mcp)
+- [x] Define `[all]` extras (all above combined)
+
+#### 21H — Developer Documentation
+- [x] Write quickstart (docs/16_quickstart.md)
+- [x] Write CLI guide (docs/17_cli_guide.md)
+- [x] Write install guide (docs/18_install_guide.md)
+- [x] Write dashboard guide (docs/19_dashboard_guide.md)
+- [x] Write semantic search guide (docs/20_semantic_search_guide.md)
+- [x] Write troubleshooting guide (docs/21_troubleshooting.md)
+
+### Phase 22 — Post-Deployment Enhancements & Scaling
+- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
+- [ ] Incremental extraction system + git webhook support
+- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
+- [ ] Multi-repository support
+- [ ] Backup & recovery strategy for graph database
+- [ ] Full documentation + OpenAPI/Swagger docs
+
+### Phase 23 — Deployment & Production Readiness
 - [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
 - [ ] Multi-environment configuration (local/staging/production)
 - [ ] CI/CD pipeline (GitHub Actions)
@@ -219,14 +303,6 @@
 - [ ] Production deployment guide (local vs cloud)
 - [ ] Security hardening + monitoring
 - [ ] Load testing + final performance tuning
-
-### Phase 22 — Post-Deployment Enhancements & Scaling
-- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
-- [ ] Incremental extraction system + git webhook support
-- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
-- [ ] Multi-repository support
-- [ ] Backup & recovery strategy for graph database
-- [ ] Full documentation + OpenAPI/Swagger docs
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
@@ -238,6 +314,17 @@
 ├── README.md
 ├── CLAUDE.md
 ├── docs/
+├── frontend/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── login/
+│   │   │   ├── scope/
+│   │   │   └── users/
+│   │   ├── components/
+│   │   └── lib/
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── tailwind.config.ts
 ├── src/
 │   ├── extractors/
 │   ├── classifiers/

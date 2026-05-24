@@ -528,5 +528,49 @@ def main():
     )
 
 
+def setuptools_setup():
+    """Called by setuptools during pip install."""
+    from setuptools import setup, find_packages
+
+    setup(
+        name="ais-rts",
+        version="1.0.0",
+        description="AI Scope Relationship Tracking System",
+        long_description=Path("README.md").read_text(encoding="utf-8") if Path("README.md").exists() else "",
+        long_description_content_type="text/markdown",
+        author="Paul G.",
+        python_requires=">=3.10",
+        packages=find_packages(include=["src*", "scripts*", "hooks*"]),
+        install_requires=[],
+        extras_require={
+            "graph": ["kuzu>=0.7.0"],
+            "qdrant": ["qdrant-client>=1.9.0"],
+            "mcp": ["mcp>=1.0.0", "httpx>=0.27.0"],
+            "hooks": ["pre-commit>=3.0.0"],
+            "dev": ["pytest>=7.0.0", "kuzu>=0.7.0", "mcp>=1.0.0"],
+            "all": ["kuzu>=0.7.0", "qdrant-client>=1.9.0", "mcp>=1.0.0", "httpx>=0.27.0", "pre-commit>=3.0.0"],
+        },
+        entry_points={
+            "console_scripts": [
+                "ais-rts = src.cli.main:main",
+            ],
+        },
+        classifiers=[
+            "Development Status :: 4 - Beta",
+            "Programming Language :: Python :: 3.10",
+            "Programming Language :: Python :: 3.11",
+            "Programming Language :: Python :: 3.12",
+            "License :: OSI Approved :: MIT License",
+        ],
+    )
+
+
 if __name__ == "__main__":
-    main()
+    # Distinguish between pip install (setuptools args) and manual setup
+    import re
+    setuptools_args = r"(egg_info|dist_info|bdist|sdist|develop|build|install|editable|--global-option|--build-option|clean)"
+    is_setuptools = any(re.search(setuptools_args, str(a)) for a in sys.argv[1:])
+    if is_setuptools:
+        setuptools_setup()
+    else:
+        main()

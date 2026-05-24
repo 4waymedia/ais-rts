@@ -277,6 +277,89 @@ def cmd_install_hook(args):
     print(f"   Strict mode: export AIS_RTS_STRICT=1 to block commits on validation failure")
 
 
+def cmd_clean(args):
+    """Run tiered cleanup of development artifacts."""
+    from src.cli.clean import clean_tier, cmd_status as clean_status
+
+    if getattr(args, "status", False):
+        clean_status()
+    else:
+        clean_tier(args.tier, not args.yes)
+
+
+def cmd_dashboard(args):
+    """Start the local AIS-RTS dashboard (Next.js frontend)."""
+    dashboard_dir = PROJECT_ROOT / "frontend"
+    if not dashboard_dir.exists():
+        print("Error: frontend/ directory not found", file=sys.stderr)
+        print("  The dashboard is a Next.js app in the frontend/ directory.", file=sys.stderr)
+        sys.exit(1)
+
+    npm = "npm.cmd" if sys.platform == "win32" else "npm"
+    print(f"Starting AIS-RTS dashboard on port {args.port}...")
+    print(f"  Open: http://localhost:{args.port}")
+    print(f"  Press Ctrl+C to stop")
+    _run_subprocess([npm, "run", "dev", "--", "-p", str(args.port)], "dashboard")
+
+
+def cmd_search(args):
+    """Run a semantic search query against the graph."""
+    db_path = Path(args.db_path)
+    if not db_path.exists():
+        print(f"Error: Kùzu graph not found at {db_path}", file=sys.stderr)
+        sys.exit(1)
+
+    sys.path.insert(0, str(PROJECT_ROOT / "src" / "scope"))
+    sys.path.insert(0, str(PROJECT_ROOT / "src" / "graph"))
+    from scope_engine import ScopeResolver, ScopePacketBuilder
+
+    resolver = ScopeResolver(str(db_path))
+    builder = ScopePacketBuilder(resolver)
+    packet = builder.build_scope_packet(args.query, "req_search", "ais-rts")
+    resolver.close()
+
+    stats = packet.get("statistics", {})
+    print(f"\n🔍 Search: \"{args.query}\"")
+    print(f"   Intent: {packet.get('resolved_intent', {}).get('type', 'unknown')}")
+    print(f"   Found: {stats.get('total_files', 0)} files, {stats.get('total_symbols', 0)} symbols")
+    print()
+
+    for f in packet.get("core_files", [])[:args.limit]:
+        features = ", ".join(f.get("feature_ids", []))
+        resp = ", ".join(f.get("responsibility_ids", []))
+        print(f"  📄 {f.get('file_id')}  [{features}] [{resp}]")
+
+    if packet.get("config_keys"):
+        print(f"\n  ⚙️ Config Keys: {', '.join(packet['config_keys'][:10])}")
+    if packet.get("data_entities"):
+        print(f"  🗄️ Data Entities: {len(packet['data_entities'])} entities")
+
+
+def cmd_projects(args):
+    """List or register AIS-RTS projects."""
+    from src.cli.project_registry import list_projects, register_project
+
+    if args.action == "register":
+        if not args.root:
+            print("Error: --root is required for register", file=sys.stderr)
+            sys.exit(1)
+        name = args.name or Path(args.root).resolve().name
+        result = register_project(args.root, name)
+        print(f"✅ Registered: {name}")
+    else:
+        projects = list_projects()
+        if not projects:
+            print("No projects registered.")
+            print("  Run: ais-rts init in a project directory")
+            return
+        print(f"📋 Registered Projects ({len(projects)})")
+        print("=" * 50)
+        for p in projects:
+            icon = {"completed": "✅", "scanning": "🔄", "not_scanned": "⬜"}.get(p.get("scan_status", ""), "⬜")
+            print(f"  {icon} {p['project_name']}  ({p.get('scan_status', 'unknown')})")
+            print(f"     {p['project_root']}")
+
+
 def cmd_uninstall_hook(args):
     """Remove the AIS-RTS pre-commit hook from .git/hooks/pre-commit."""
     hook_target = PROJECT_ROOT / ".git" / "hooks" / "pre-commit"
@@ -335,6 +418,32 @@ def main():
     # uninstall-hook
     p_uninstall_hook = subparsers.add_parser("uninstall-hook", help="Remove AIS-RTS pre-commit hook")
     p_uninstall_hook.set_defaults(func=cmd_uninstall_hook)
+
+    # clean
+    p_clean = subparsers.add_parser("clean", help="Clean development artifacts (Tier 1/2/3)")
+    p_clean.add_argument("--tier", type=int, choices=[1, 2, 3], default=1, help="Cleanup tier (1-3)")
+    p_clean.add_argument("--dry-run", action="store_true", default=True, help="Preview only (default)")
+    p_clean.add_argument("--yes", action="store_true", help="Execute cleanup")
+    p_clean.set_defaults(func=cmd_clean)
+
+    # dashboard
+    p_dashboard = subparsers.add_parser("dashboard", help="Start local dashboard (Next.js frontend)")
+    p_dashboard.add_argument("--port", type=int, default=3000, help="Port for dashboard (default: 3000)")
+    p_dashboard.set_defaults(func=cmd_dashboard)
+
+    # search
+    p_search = subparsers.add_parser("search", help="Semantic search (resolves scope from NL query)")
+    p_search.add_argument("query", help="Natural language search query")
+    p_search.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
+    p_search.add_argument("--limit", type=int, default=10, help="Max results")
+    p_search.set_defaults(func=cmd_search)
+
+    # projects
+    p_projects = subparsers.add_parser("projects", help="List or register projects")
+    p_projects.add_argument("action", nargs="?", choices=["list", "register"], default="list")
+    p_projects.add_argument("--root", "-r", help="Project root (for register)")
+    p_projects.add_argument("--name", "-n", help="Project name (for register)")
+    p_projects.set_defaults(func=cmd_projects)
 
     args = parser.parse_args()
     if args.command is None:
