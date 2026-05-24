@@ -242,7 +242,6 @@
 - [x] Add recommended `.gitignore` entries for `.ais-rts/`
 - [x] Support `--force` to overwrite existing workspace
 
-
 #### 21D — Multi-Project Registry
 - [x] Create global project registry at `~/.ais-rts/projects.json`
 - [x] Register project (`register_project`) with scan status tracking
@@ -286,14 +285,38 @@
 - [x] Write troubleshooting guide (docs/21_troubleshooting.md)
 
 ### Phase 22 — Post-Deployment Enhancements & Scaling
-- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
-- [ ] Incremental extraction system + git webhook support
-- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
-- [ ] Multi-repository support
-- [ ] Backup & recovery strategy for graph database
-- [ ] Full documentation + OpenAPI/Swagger docs
+- [x] Lightweight health monitoring (pipeline metrics, freshness checks, error tracking)
+- [x] Incremental extraction system + git webhook support
+  - [x] `src/extractors/incremental_extractor.py` — git diff + hash comparison change detection
+  - [x] Detects new, modified, deleted, and renamed files (separate categories)
+  - [x] Supports unstaged, staged, untracked, and committed git changes
+  - [x] Excludes build/dependency/generated directories (.venv, __pycache__, node_modules, etc.)
+  - [x] Corruption-resistant snapshot with atomic writes and recovery
+  - [x] `scripts/run_all_extractors.py --incremental` flag
+  - [x] `src/webhook/server.py` — HTTP webhook server for GitHub/GitLab/Bitbucket
+  - [x] Per-provider signature/token verification (GitHub HMAC, GitLab token, Bitbucket HMAC)
+  - [x] Provider-specific payload parsing with `is_relevant_project_file()` filter
+  - [x] Thread-safe pipeline concurrency with proper lock ordering
+  - [x] Manual trigger endpoint with Bearer auth
+  - [x] CLI: `ais-rts webhook` (start server), `ais-rts webhook --trigger` (sync pipeline)
+  - [x] Default bind to 127.0.0.1 with security warnings for public binding
+- [x] Real-time frontend updates + graph visualization (Cytoscape.js)
+  - [x] `frontend/src/components/GraphViewer.tsx` — interactive graph visualization
+  - [x] Node types color-coded: File (blue/rect), Symbol (green/circle), Config (violet/diamond), Entity (red/triangle), Endpoint (pink/pentagon)
+  - [x] Edge types styled: DEFINES (blue), LIKELY_IMPACTS (red dashed), IMPORTS (amber)
+  - [x] `frontend/src/app/api/ais-rts/graph/route.ts` — Kùzu graph data API endpoint
+  - [x] Graceful fallback when Kùzu is not installed or graph is empty
+  - [x] Sidebar nav: "Graph Viewer" link with GitBranch icon
+  - [x] `frontend/src/app/graph/page.tsx` — dedicated graph page
+  - [x] Auto-refresh toggle (10s polling) with green spinner indicator
+  - [x] Node click: shows selected node details (type, label, ID, subtype)
+  - [x] Legend panel with node shapes, colors, and edge styles
+  - [x] Dashboard auto-refresh polling status display
+- [x] Multi-repository support (`ais-rts projects scan-all`, `ais-rts projects stats`, global registry at `~/.ais-rts/projects.json`)
+- [x] Backup & recovery CLI (`ais-rts backup create/list/restore`)
+- [x] Full documentation: API reference (docs/22_api_reference.md) — all 9 MCP tools, CLI reference, Kùzu Cypher queries, planned OpenAPI/Swagger
 
-### Phase 23 — Deployment & Production Readiness
+### Version 2.0 — Phase 1 — Deployment & Production Readiness
 - [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
 - [ ] Multi-environment configuration (local/staging/production)
 - [ ] CI/CD pipeline (GitHub Actions)
@@ -304,7 +327,7 @@
 - [ ] Security hardening + monitoring
 - [ ] Load testing + final performance tuning
 
-### Future (Post-V1)
+### Version 2.0 — Phase 2 — Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Incremental extraction (only re-extract changed files)
 - [ ] Web dashboard for graph visualization
