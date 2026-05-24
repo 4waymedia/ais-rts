@@ -41,6 +41,18 @@ Natural language query input → resolve scope via AIS-RTS graph:
 - Shows resolved intent type and confidence
 - Lists primary files with features and responsibilities
 
+### Graph Viewer (`/graph`)
+Interactive Kùzu graph visualization powered by Cytoscape.js:
+- **Color-coded nodes**: File (blue rectangles), Symbol (green circles), Config (violet diamonds), Entity (red triangles), Endpoint (pink pentagons)
+- **Styled edges**: DEFINES (blue), LIKELY_IMPACTS (red dashed), IMPORTS (amber)
+- Click any node to see details: type, label, ID, subtype
+- **Real-time polling**: Toggle auto-refresh every 10 seconds
+- Force-directed auto-layout with zoom, pan, and node selection
+- Legend panel showing all node types, shapes, colors, and edge styles
+- Stats panel with node/edge counts by type
+
+Requires a built Kùzu graph (`ais-rts project`). Falls back gracefully when no graph is available.
+
 ### User Management (`/users`)
 Admin-only table with email, role, and verification status.
 

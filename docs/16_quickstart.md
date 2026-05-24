@@ -52,6 +52,40 @@ ais-rts dashboard
 # Login: 15555555555 / 123456 (Admin demo)
 ```
 
+## Incremental Extraction
+
+After your first scan, subsequent changes only require re-extracting changed files:
+
+```bash
+# Show what changed since last scan
+python src/extractors/incremental_extractor.py --status
+
+# Run incremental extraction
+ais-rts analyze --incremental
+```
+
+## Graph Viewer
+
+Explore your codebase as a color-coded relationship graph:
+
+```bash
+ais-rts dashboard
+# Visit /graph in the sidebar — click nodes, pan, zoom
+```
+
+## Webhook Server (CI/CD)
+
+Auto-trigger extraction on git push:
+
+```bash
+# Start the webhook server
+export AIS_RTS_WEBHOOK_SECRET="your-secret-here"
+ais-rts webhook
+
+# Or trigger manually
+ais-rts webhook --trigger
+```
+
 ## Install Git Hooks (optional)
 
 ```bash
