@@ -286,12 +286,29 @@
 - [x] Write troubleshooting guide (docs/21_troubleshooting.md)
 
 ### Phase 22 — Post-Deployment Enhancements & Scaling
-- [ ] Advanced monitoring & observability (Prometheus/Grafana or lightweight)
-- [ ] Incremental extraction system + git webhook support
-- [ ] Real-time frontend updates + graph visualization (React Flow / Cytoscape)
-- [ ] Multi-repository support
-- [ ] Backup & recovery strategy for graph database
-- [ ] Full documentation + OpenAPI/Swagger docs
+- [x] Lightweight health monitoring (pipeline metrics, freshness checks, error tracking)
+- [x] Incremental extraction system + git webhook support
+  - [x] `src/extractors/incremental_extractor.py` — git diff + hash comparison
+  - [x] Detects new, modified, deleted, renamed files (separate categories)
+  - [x] Supports unstaged, staged, untracked, committed git changes
+  - [x] Excludes build/dependency/generated directories
+  - [x] Corrupt snapshot recovery with atomic writes
+  - [x] `scripts/run_all_extractors.py --incremental` flag
+  - [x] `src/webhook/server.py` — HTTP webhook for GitHub/GitLab/Bitbucket
+  - [x] Per-provider auth (HMAC/token), provider-specific payload parsing
+  - [x] Thread-safe pipeline concurrency, `/health` `/webhook` `/trigger` endpoints
+  - [x] CLI: `ais-rts webhook`, `ais-rts webhook --trigger`
+- [x] Real-time frontend updates + graph visualization (Cytoscape.js)
+  - [x] `frontend/src/app/api/ais-rts/graph/route.ts` — Kùzu graph API endpoint
+  - [x] `frontend/src/components/GraphViewer.tsx` — interactive graph
+  - [x] Color-coded nodes (File/Symbol/Config/Entity/Endpoint), styled edges
+  - [x] `frontend/src/app/graph/page.tsx` — Graph Viewer page
+  - [x] Auto-refresh polling on Graph Viewer + Dashboard
+  - [x] Sidebar: "Graph Viewer" nav link
+- [x] Multi-repository support (`ais-rts projects`, global registry at `~/.ais-rts/projects.json`)
+- [x] Backup & recovery CLI (`ais-rts backup create/list/restore`)
+- [x] Full documentation: API reference (docs/22_api_reference.md) — all 9 MCP tools, webhook API, graph API, CLI reference
+- [x] README: Installation section + updated Quick Start + roadmap
 
 ### Phase 23 — Deployment & Production Readiness
 - [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
@@ -306,9 +323,12 @@
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
-- [ ] Incremental extraction (only re-extract changed files)
-- [ ] Web dashboard for graph visualization
-- [ ] Multi-repository workspaces
+- [ ] Vector embedding search for semantic scope resolution
+- [ ] Docker + Docker Compose deployment
+- [ ] CI/CD pipeline (GitHub Actions)
+- [ ] Multi-environment configuration (local/staging/production)
+- [ ] Production deployment guide + security hardening
+- [ ] Load testing + final performance tuning
 
 
 ├── README.md
