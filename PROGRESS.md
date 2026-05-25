@@ -242,7 +242,6 @@
 - [x] Add recommended `.gitignore` entries for `.ais-rts/`
 - [x] Support `--force` to overwrite existing workspace
 
-
 #### 21D — Multi-Project Registry
 - [x] Create global project registry at `~/.ais-rts/projects.json`
 - [x] Register project (`register_project`) with scan status tracking
@@ -321,7 +320,7 @@
 - [ ] Security hardening + monitoring
 - [ ] Load testing + final performance tuning
 
-### Future (Post-V1)
+### Version 2.0 — Phase 2 — Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
 - [ ] Docker + Docker Compose deployment

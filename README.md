@@ -165,7 +165,47 @@ V1 does not attempt full runtime tracing, full type inference, perfect framework
 | Impact Relationships | 31 | `impact_relationships.json` |
 | Scope Candidates | 31 | `scope_candidates.json` |
 
-## V1 Build Status (All 17 Phases Complete)
+## Installation
+
+### From GitHub (recommended)
+```bash
+# Clone the repo
+git clone https://github.com/4waymedia/ais-rts.git
+cd ais-rts
+
+# Create and activate a virtual environment
+python -m venv venv
+source venv/bin/activate          # Linux/macOS
+# .\venv\Scripts\Activate.ps1     # Windows PowerShell
+
+# Install with all optional components
+pip install -e ".[all]"
+```
+
+### Install extras selectively
+```bash
+pip install -e ".[graph]"      # Kùzu graph database
+pip install -e ".[mcp]"        # MCP server interface
+pip install -e ".[hooks]"      # Pre-commit hooks
+pip install -e ".[dev]"        # Development + testing
+pip install -e .               # Core only (stdlib — zero external deps)
+```
+
+### Direct install (no clone)
+```bash
+pip install git+https://github.com/4waymedia/ais-rts.git
+```
+
+### Verify
+```bash
+ais-rts --help
+```
+
+**Prerequisites:** Python 3.10+, Git, pip. For the dashboard: Node.js 18+.
+
+---
+
+## V1 Build Status (All 22 Phases Complete)
 
 | Phase | Description | Status |
 |-------|-------------|--------|
@@ -180,32 +220,55 @@ V1 does not attempt full runtime tracing, full type inference, perfect framework
 | 15 | MCP Interface (9 agent tools via FastMCP) | ✅ |
 | 16 | Git/Hook Integration (pre-commit validation + impact analysis) | ✅ |
 | 17 | Measurement Harness (session tracking + benchmarks) | ✅ |
-| 18 | Fix + Test + Measure (hardening) | 🔜 next |
+| 18 | Fix + Test + Measure (hardening, 9 E2E tests, 20 unit tests) | ✅ |
+| 19 | Test Infrastructure + CI Readiness | ✅ |
+| 20 | Frontend Development (Next.js + TypeScript + Tailwind) | ✅ |
+| 21 | Developer Onboarding, Packaging & Dashboard Readiness | ✅ |
+| 22 | Incremental Extraction, Webhooks, Graph Visualization | ✅ |
 
 ### Quick Start
 ```bash
 # Run full extraction pipeline
-python src/cli/main.py analyze
+ais-rts analyze
+
+# Run incremental extraction (only changed files)
+ais-rts analyze --incremental
 
 # Build Kùzu graph
-python src/cli/main.py project
+ais-rts project
 
 # Resolve scope from natural language
-python src/cli/main.py scope "refactor the auth layer" --verbose --format text
+ais-rts scope "refactor the auth layer" --verbose --format text
 
-# Show project status
-python src/cli/main.py status
+# Semantic search
+ais-rts search "add user login endpoint"
+
+# Show project status + health
+ais-rts status
+
+# Start the dashboard (Next.js on port 3000)
+ais-rts dashboard
 
 # Install pre-commit hook
-python src/cli/main.py install-hook
+ais-rts install-hook
+
+# Start git webhook server
+ais-rts webhook
+
+# Trigger webhook pipeline run
+ais-rts webhook --trigger
+
+# List registered projects
+ais-rts projects list
 ```
 
 ### Future Roadmap
 - Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - Vector embedding search for semantic scope resolution
-- Incremental extraction (only re-extract changed files)
-- Web dashboard for Kùzu graph visualization
-- Multi-repository workspace support
+- Docker + Docker Compose deployment
+- CI/CD pipeline (GitHub Actions)
+- Multi-environment configuration
+- Production deployment guide + security hardening
 
 ## Short Positioning Statement
 

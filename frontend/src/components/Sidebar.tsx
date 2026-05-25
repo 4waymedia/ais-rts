@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, Search, Users, Settings, Activity } from "lucide-react";
+import { LayoutDashboard, Search, Users, Settings, Activity, GitBranch } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard },
   { href: "/scope", label: "Scope Explorer", icon: Search },
+  { href: "/graph", label: "Graph Viewer", icon: GitBranch },
   { href: "/users", label: "Users", icon: Users },
   { href: "/settings", label: "Settings", icon: Settings },
 ];
