@@ -369,6 +369,19 @@ def cmd_webhook(args):
     _run_subprocess(cmd, "webhook server")
 
 
+def cmd_test_projects(args):
+    """Manage GitHub repos as AIS-RTS test fixtures."""
+    from src.cli.test_projects import cmd_add, cmd_list, cmd_remove, cmd_update, cmd_update_all
+    actions = {"add": cmd_add, "list": cmd_list, "remove": cmd_remove, "update": cmd_update, "update-all": cmd_update_all}
+    action = getattr(args, "action", None)
+    if action in actions:
+        actions[action](args)
+    else:
+        print("Usage: ais-rts test-projects {add|list|remove|update|update-all} [options]")
+        print("       ais-rts test-projects add --help     for detailed help")
+        sys.exit(0)
+
+
 def cmd_projects(args):
     """List or register AIS-RTS projects."""
     from src.cli.project_registry import list_projects, register_project
@@ -479,6 +492,24 @@ def main():
     p_webhook.add_argument("--trigger", action="store_true", help="Trigger a pipeline run instead of starting server")
     p_webhook.add_argument("--full", action="store_true", help="Run full (non-incremental) pipeline with --trigger")
     p_webhook.set_defaults(func=cmd_webhook)
+
+    # test-projects
+    p_test_proj = subparsers.add_parser("test-projects", help="Manage GitHub repos as AIS-RTS test fixtures")
+    test_sub = p_test_proj.add_subparsers(dest="action", help="Action")
+    p_add = test_sub.add_parser("add", help="Clone + scan a GitHub repo as a test project")
+    p_add.add_argument("url", help="GitHub URL or owner/repo (e.g., fastapi/fastapi)")
+    p_add.add_argument("--name", "-n", help="Project name (default: repo name)")
+    p_add.add_argument("--branch", "-b", help="Branch to clone")
+    p_add.add_argument("--depth", "-d", type=int, default=1, help="Shallow clone depth (default: 1)")
+    p_add.add_argument("--skip-scan", action="store_true", help="Clone only, skip extraction")
+    p_add.add_argument("--skip-pull", action="store_true", help="Skip pulling if already cloned")
+    p_list = test_sub.add_parser("list", help="List all test projects")
+    p_remove = test_sub.add_parser("remove", help="Delete clone + unregister")
+    p_remove.add_argument("name", help="Project name to remove")
+    p_update = test_sub.add_parser("update", help="Git pull + re-scan a test project")
+    p_update.add_argument("name", help="Project name to update")
+    p_update_all = test_sub.add_parser("update-all", help="Update all test projects")
+    p_test_proj.set_defaults(func=cmd_test_projects)
 
     # projects
     p_projects = subparsers.add_parser("projects", help="List or register projects")

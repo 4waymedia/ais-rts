@@ -340,13 +340,24 @@
 - [x] Security hardening (env secrets, webhook auth, bind recommendations)
 - [ ] Load testing + final performance tuning
 
-### Version 2.0 — Phase 2 — Future (Post-V1)
+### Phase 24 — GitHub Repos as Test Projects
+- [x] `src/cli/test_projects.py` — clone real GitHub repos as AIS-RTS test fixtures
+  - [x] `add` — clone (shallow depth=1 default), scan, build graph, register
+  - [x] `list` — show all test projects with source URL, commit SHA, scan status
+  - [x] `remove` — delete clone + unregister
+  - [x] `update` — git pull + re-scan incremental
+  - [x] `update-all` — update all registered test projects
+  - [x] GitHub metadata stored in `~/.ais-rts/projects.json` (source_url, source_type, commit_sha, repo_full_name)
+  - [x] Handles: already-cloned, private repos, non-Python repos, shallow clone fallback
+  - [x] Warning for >500 Python file repos
+- [x] CLI registration in `ais-rts` (`main.py` inline subparsers)
+- [x] `.gitignore` — `tests/fixtures/*` ignored except sample_project_basic + expected
+- [x] Dashboard: test projects appear automatically in multi-project table (source_type=github)
+
+### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
-- [ ] Docker + Docker Compose deployment
-- [ ] CI/CD pipeline (GitHub Actions)
-- [ ] Multi-environment configuration (local/staging/production)
-- [ ] Production deployment guide + security hardening
+- [ ] `ais-rts doctor` (validate environment)
 - [ ] Load testing + final performance tuning
 
 
