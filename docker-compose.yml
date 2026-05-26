@@ -1,0 +1,140 @@
+# =============================================================================
+# AIS-RTS Docker Compose — Production Deployment
+#
+# Services:
+#   backend  — Python MCP server + webhook + extraction pipeline
+#   frontend — Next.js dashboard (standalone output)
+#   kuzu     — Embedded in backend (file-based, no separate service)
+#
+# Usage:
+#   docker-compose up -d              # Start all services
+#   docker-compose run backend analyze # Run extraction pipeline
+#   docker-compose logs -f            # Tail logs
+#   docker-compose down               # Stop all
+# =============================================================================
+
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ais-rts-backend
+    restart: unless-stopped
+    ports:
+      - "${MCP_PORT:-8000}:8000"
+      - "${WEBHOOK_PORT:-8099}:8099"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - AIS_RTS_DATA_ROOT=/app/data
+      - AIS_RTS_WEBHOOK_SECRET=${AIS_RTS_WEBHOOK_SECRET:-}
+      - AIS_RTS_ENV=${AIS_RTS_ENV:-production}
+    volumes:
+      # Persist extracted data, graph, and tracking across restarts
+      - ais_rts_data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    networks:
+      - ais-rts
+    # Default: start MCP server. Override via command for pipeline/webhook.
+    command: >
+      sh -c "
+        if [ ! -f /app/data/graph/ais_rts.kuzudb ]; then
+          echo '🔨 First run: building Kùzu graph...';
+          ais-rts analyze --data-root /app/data 2>/dev/null || python scripts/run_all_extractors.py --data-root /app/data;
+          ais-rts project --data-root /app/data 2>/dev/null || true;
+        fi;
+        echo '🚀 Starting MCP server on port 8000...';
+        python -m src.mcp.ais_rts_server
+      "
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    container_name: ais-rts-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - ais-rts
+
+  # Optional: Webhook server (runs alongside backend via separate profile)
+  webhook:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ais-rts-webhook
+    restart: unless-stopped
+    profiles:
+      - webhook
+      - full
+    ports:
+      - "${WEBHOOK_PORT:-8099}:8099"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - AIS_RTS_DATA_ROOT=/app/data
+      - AIS_RTS_WEBHOOK_SECRET=${AIS_RTS_WEBHOOK_SECRET:-}
+      - AIS_RTS_ENV=${AIS_RTS_ENV:-production}
+    volumes:
+      - ais_rts_data:/app/data
+    command: >
+      sh -c "ais-rts webhook --port 8099 --bind 0.0.0.0"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - ais-rts
+
+  # Health monitor (cron-based maintenance)
+  health-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ais-rts-monitor
+    restart: unless-stopped
+    profiles:
+      - monitor
+      - full
+    environment:
+      - PYTHONUNBUFFERED=1
+      - AIS_RTS_DATA_ROOT=/app/data
+      - AIS_RTS_ENV=${AIS_RTS_ENV:-production}
+    volumes:
+      - ais_rts_data:/app/data
+    # Run health check every 6 hours
+    command: >
+      sh -c "
+        while true; do
+          echo '[Health Monitor] Checking pipeline freshness...';
+          python -c 'from src.cli.health import get_health_status; import json; s=get_health_status(); print(json.dumps(s,indent=2));' 2>/dev/null || true;
+          sleep 21600;
+        done
+      "
+    networks:
+      - ais-rts
+
+volumes:
+  ais_rts_data:
+    driver: local
+
+networks:
+  ais-rts:
+    driver: bridge

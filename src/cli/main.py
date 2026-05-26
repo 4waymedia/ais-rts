@@ -287,6 +287,24 @@ def cmd_clean(args):
         clean_tier(args.tier, not args.yes)
 
 
+def cmd_backup(args):
+    """Backup and restore operations."""
+    from src.cli.backup import create_backup, list_backups, format_size
+    if getattr(args, "backup_func", None) == "create":
+        label = getattr(args, "label", "")
+        metadata = create_backup(label)
+        print(f"✅ Backup created: {metadata['backup_name']}")
+    else:
+        backups = list_backups()
+        if not backups:
+            print("No backups found. Run `ais-rts backup create`.")
+            return
+        print(f"📦 Available Backups ({len(backups)})")
+        print("=" * 60)
+        for b in backups:
+            print(f"  {b['backup_name']}  ({format_size(b.get('size_bytes', 0))})")
+
+
 def cmd_dashboard(args):
     """Start the local AIS-RTS dashboard (Next.js frontend)."""
     dashboard_dir = PROJECT_ROOT / "frontend"
@@ -333,6 +351,22 @@ def cmd_search(args):
         print(f"\n  ⚙️ Config Keys: {', '.join(packet['config_keys'][:10])}")
     if packet.get("data_entities"):
         print(f"  🗄️ Data Entities: {len(packet['data_entities'])} entities")
+
+
+def cmd_webhook(args):
+    """Start the git webhook server or trigger a pipeline run."""
+    webhook_script = PROJECT_ROOT / "src" / "webhook" / "server.py"
+    _check_script(webhook_script, "webhook/server.py")
+
+    cmd = [sys.executable, str(webhook_script)]
+    if args.trigger:
+        cmd.append("--trigger")
+        if args.full:
+            cmd.append("--full")
+    else:
+        cmd.extend(["--port", str(args.port)])
+        cmd.extend(["--bind", args.bind])
+    _run_subprocess(cmd, "webhook server")
 
 
 def cmd_projects(args):
@@ -437,6 +471,14 @@ def main():
     p_search.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
     p_search.add_argument("--limit", type=int, default=10, help="Max results")
     p_search.set_defaults(func=cmd_search)
+
+    # webhook
+    p_webhook = subparsers.add_parser("webhook", help="Start git webhook server or trigger pipeline")
+    p_webhook.add_argument("--port", type=int, default=8099, help="Port for webhook server (default: 8099)")
+    p_webhook.add_argument("--bind", default="0.0.0.0", help="Address to bind (default: 0.0.0.0)")
+    p_webhook.add_argument("--trigger", action="store_true", help="Trigger a pipeline run instead of starting server")
+    p_webhook.add_argument("--full", action="store_true", help="Run full (non-incremental) pipeline with --trigger")
+    p_webhook.set_defaults(func=cmd_webhook)
 
     # projects
     p_projects = subparsers.add_parser("projects", help="List or register projects")

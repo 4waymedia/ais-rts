@@ -36,7 +36,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from typing import Optional
+from typing import Optional, List
 
 
 EXTRACTORS = [
@@ -98,6 +98,22 @@ def run_module(module_path: Optional[str], data_root: str = "data", verbose: boo
         return False
 
 
+def detect_incremental_changes(data_root: str) -> Optional[List[str]]:
+    """If an incremental snapshot exists, detect changed files. Returns None for full scan."""
+    snapshot_path = Path(data_root) / "tracking" / "incremental_snapshot.json"
+    if not snapshot_path.exists():
+        return None
+    try:
+        from src.extractors.incremental_extractor import IncrementalExtractor
+        extractor = IncrementalExtractor(data_root)
+        result = extractor.detect_changed_files()
+        if result["strategy"] == "full_scan":
+            return None
+        return result["changed_files"]
+    except ImportError:
+        return None
+
+
 def main():
     parser = argparse.ArgumentParser(description="Run all AIS-RTS extractors in order")
     parser.add_argument("--skip-validation", action="store_true", help="Skip contract validation step")
@@ -105,12 +121,33 @@ def main():
     parser.add_argument("--verbose", action="store_true", help="Show all output from extractors")
     parser.add_argument("--data-root", type=str, default="data", help="Path to data directory (default: data)")
     parser.add_argument("--strict", action="store_true", help="Fail immediately on any extractor error (exit code 1)")
+    parser.add_argument("--incremental", action="store_true", help="Only re-extract changed files (requires previous scan)")
+
 
     args = parser.parse_args()
     start_time = time.time()
     success_count = 0
     fail_count = 0
     timing: dict = {}
+
+    # Incremental mode: detect changes
+    changed_files = None
+    if args.incremental:
+        changed_files = detect_incremental_changes(args.data_root)
+        if changed_files is None:
+            print("  ⚠ No previous snapshot found — running full scan")
+        elif len(changed_files) == 0:
+            print("  ✅ No files changed since last scan. Skipping extraction.")
+            print("=" * 60)
+            print(f"  Pipeline skipped — no changes detected.")
+            print("=" * 60)
+            return 0
+        else:
+            print(f"  🔄 Incremental mode: {len(changed_files)} file(s) changed")
+            for f in changed_files[:10]:
+                print(f"    • {f}")
+            if len(changed_files) > 10:
+                print(f"    ... and {len(changed_files) - 10} more")
 
     print("=" * 60)
     print("  AIS-RTS — Run All Extractors")

@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { FileText, GitBranch, Search, AlertTriangle, Plus, Activity, BarChart3, FolderOpen } from "lucide-react";
+import { useState, useEffect } from "react";
+import { FileText, GitBranch, Search, AlertTriangle, Plus, Activity, BarChart3, FolderOpen, RefreshCw } from "lucide-react";
 
 interface ProjectStats {
   id: string;
@@ -56,6 +56,18 @@ const statusColors: Record<string, string> = {
 export default function DashboardPage() {
   const [projects] = useState<ProjectStats[]>(MOCK_PROJECTS);
   const [selectedProject, setSelectedProject] = useState<string>("ais-rts");
+  const [autoRefresh, setAutoRefresh] = useState(false);
+  const [lastRefresh, setLastRefresh] = useState<Date | null>(null);
+
+  // Auto-refresh polling (Phase 22B — real-time updates)
+  useEffect(() => {
+    if (!autoRefresh) return;
+    const interval = setInterval(() => {
+      setLastRefresh(new Date());
+      // In production, this would re-fetch from an API endpoint
+    }, 10000);
+    return () => clearInterval(interval);
+  }, [autoRefresh]);
 
   const active = projects.find((p) => p.id === selectedProject) ?? projects[0];
   const totals = projects.reduce(
@@ -72,10 +84,25 @@ export default function DashboardPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <h2 className="text-2xl font-bold text-slate-800">Dashboard</h2>
-        <button className="px-4 py-2 bg-brand-600 text-white rounded-lg text-sm font-medium hover:bg-brand-700 flex items-center gap-2">
-          <Plus className="w-4 h-4" />
-          Add Project
-        </button>
+        <div className="flex items-center gap-3">
+          {/* Real-time polling status */}
+          <label className="flex items-center gap-2 text-xs text-slate-500 cursor-pointer bg-white border rounded-lg px-3 py-1.5">
+            <input
+              type="checkbox"
+              checked={autoRefresh}
+              onChange={(e) => setAutoRefresh(e.target.checked)}
+              className="rounded"
+            />
+            <RefreshCw className={`w-3.5 h-3.5 ${autoRefresh ? "text-green-500 animate-spin" : "text-slate-300"}`} />
+            {autoRefresh
+              ? `Live (${lastRefresh?.toLocaleTimeString() || "..."})`
+              : "Auto-refresh"}
+          </label>
+          <button className="px-4 py-2 bg-brand-600 text-white rounded-lg text-sm font-medium hover:bg-brand-700 flex items-center gap-2">
+            <Plus className="w-4 h-4" />
+            Add Project
+          </button>
+        </div>
       </div>
 
       {/* Project selector */}

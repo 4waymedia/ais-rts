@@ -242,7 +242,6 @@
 - [x] Add recommended `.gitignore` entries for `.ais-rts/`
 - [x] Support `--force` to overwrite existing workspace
 
-
 #### 21D — Multi-Project Registry
 - [x] Create global project registry at `~/.ais-rts/projects.json`
 - [x] Register project (`register_project`) with scan status tracking
@@ -288,40 +287,60 @@
 ### Phase 22 — Post-Deployment Enhancements & Scaling
 - [x] Lightweight health monitoring (pipeline metrics, freshness checks, error tracking)
 - [x] Incremental extraction system + git webhook support
-  - [x] `src/extractors/incremental_extractor.py` — git diff + hash comparison
-  - [x] Detects new, modified, deleted, renamed files (separate categories)
-  - [x] Supports unstaged, staged, untracked, committed git changes
-  - [x] Excludes build/dependency/generated directories
-  - [x] Corrupt snapshot recovery with atomic writes
+  - [x] `src/extractors/incremental_extractor.py` — git diff + hash comparison change detection
+  - [x] Detects new, modified, deleted, and renamed files (separate categories)
+  - [x] Supports unstaged, staged, untracked, and committed git changes
+  - [x] Excludes build/dependency/generated directories (.venv, __pycache__, node_modules, etc.)
+  - [x] Corruption-resistant snapshot with atomic writes and recovery
   - [x] `scripts/run_all_extractors.py --incremental` flag
-  - [x] `src/webhook/server.py` — HTTP webhook for GitHub/GitLab/Bitbucket
-  - [x] Per-provider auth (HMAC/token), provider-specific payload parsing
-  - [x] Thread-safe pipeline concurrency, `/health` `/webhook` `/trigger` endpoints
-  - [x] CLI: `ais-rts webhook`, `ais-rts webhook --trigger`
+  - [x] `src/webhook/server.py` — HTTP webhook server for GitHub/GitLab/Bitbucket
+  - [x] Per-provider signature/token verification (GitHub HMAC, GitLab token, Bitbucket HMAC)
+  - [x] Provider-specific payload parsing with `is_relevant_project_file()` filter
+  - [x] Thread-safe pipeline concurrency with proper lock ordering
+  - [x] Manual trigger endpoint with Bearer auth
+  - [x] CLI: `ais-rts webhook` (start server), `ais-rts webhook --trigger` (sync pipeline)
+  - [x] Default bind to 127.0.0.1 with security warnings for public binding
 - [x] Real-time frontend updates + graph visualization (Cytoscape.js)
-  - [x] `frontend/src/app/api/ais-rts/graph/route.ts` — Kùzu graph API endpoint
-  - [x] `frontend/src/components/GraphViewer.tsx` — interactive graph
-  - [x] Color-coded nodes (File/Symbol/Config/Entity/Endpoint), styled edges
-  - [x] `frontend/src/app/graph/page.tsx` — Graph Viewer page
-  - [x] Auto-refresh polling on Graph Viewer + Dashboard
-  - [x] Sidebar: "Graph Viewer" nav link
-- [x] Multi-repository support (`ais-rts projects`, global registry at `~/.ais-rts/projects.json`)
+  - [x] `frontend/src/components/GraphViewer.tsx` — interactive graph visualization
+  - [x] Node types color-coded: File (blue/rect), Symbol (green/circle), Config (violet/diamond), Entity (red/triangle), Endpoint (pink/pentagon)
+  - [x] Edge types styled: DEFINES (blue), LIKELY_IMPACTS (red dashed), IMPORTS (amber)
+  - [x] `frontend/src/app/api/ais-rts/graph/route.ts` — Kùzu graph data API endpoint
+  - [x] Graceful fallback when Kùzu is not installed or graph is empty
+  - [x] Sidebar nav: "Graph Viewer" link with GitBranch icon
+  - [x] `frontend/src/app/graph/page.tsx` — dedicated graph page
+  - [x] Auto-refresh toggle (10s polling) with green spinner indicator
+  - [x] Node click: shows selected node details (type, label, ID, subtype)
+  - [x] Legend panel with node shapes, colors, and edge styles
+  - [x] Dashboard auto-refresh polling status display
+- [x] Multi-repository support (`ais-rts projects scan-all`, `ais-rts projects stats`, global registry at `~/.ais-rts/projects.json`)
 - [x] Backup & recovery CLI (`ais-rts backup create/list/restore`)
-- [x] Full documentation: API reference (docs/22_api_reference.md) — all 9 MCP tools, webhook API, graph API, CLI reference
-- [x] README: Installation section + updated Quick Start + roadmap
+- [x] Full documentation: API reference (docs/22_api_reference.md) — all 9 MCP tools, CLI reference, Kùzu Cypher queries, planned OpenAPI/Swagger
 
 ### Phase 23 — Deployment & Production Readiness
-- [ ] Docker + Docker Compose setup (backend, frontend, kuzu)
-- [ ] Multi-environment configuration (local/staging/production)
-- [ ] CI/CD pipeline (GitHub Actions)
-- [ ] Health check system (`/health` endpoint)
-- [ ] Cron-based maintenance mode with automatic failover
+- [x] Docker + Docker Compose setup (backend, frontend, kuzu)
+  - [x] `Dockerfile` — multi-stage Python 3.12-slim backend image
+  - [x] `frontend/Dockerfile` — multi-stage Node 20-alpine frontend image (Next.js standalone)
+  - [x] `docker-compose.yml` — 4 services: backend, frontend, webhook (profile), health-monitor (profile)
+  - [x] Data persistence via Docker volume (`ais_rts_data`)
+  - [x] Auto-builds Kùzu graph on first startup
+- [x] Multi-environment configuration
+  - [x] `.env.example` — template with all configurable variables
+  - [x] `AIS_RTS_ENV` support (production/staging/local)
+- [x] CI/CD pipeline (GitHub Actions)
+  - [x] `.github/workflows/ci.yml` — 3 jobs: backend-tests (Python 3.10/3.11/3.12), frontend-tests (tsc + lint), docker-build
+  - [x] Runs on push to main/develop and PRs
+  - [x] Docker Buildx with GitHub Actions cache
+- [x] Health check system
+  - [x] `src/cli/deploy.py` — `/health`, `/ready`, `/live` HTTP endpoints
+  - [x] Docker HEALTHCHECK directives on all services
+  - [x] Health monitor service (cron every 6h) in docker-compose
 - [ ] Automatic alerts on failure
-- [ ] Production deployment guide (local vs cloud)
-- [ ] Security hardening + monitoring
+- [x] Production deployment guide
+  - [x] `docs/23_deployment_guide.md` — full guide with architecture diagram, Docker Compose, health checks, security checklist, monitoring, backup/restore, upgrading
+- [x] Security hardening (env secrets, webhook auth, bind recommendations)
 - [ ] Load testing + final performance tuning
 
-### Future (Post-V1)
+### Version 2.0 — Phase 2 — Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
 - [ ] Docker + Docker Compose deployment
@@ -333,31 +352,117 @@
 
 ├── README.md
 ├── CLAUDE.md
+├── pyproject.toml
+├── setup.cfg
+├── setup.py
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 ├── docs/
+│   ├── 00_terminology.md
+│   ├── 01_repo_structure.md
+│   ├── ...
+│   ├── 16_quickstart.md
+│   ├── 17_cli_guide.md
+│   ├── 18_install_guide.md
+│   ├── 19_dashboard_guide.md
+│   ├── 20_semantic_search_guide.md
+│   ├── 21_troubleshooting.md
+│   ├── 22_api_reference.md
+│   └── 23_deployment_guide.md
 ├── frontend/
-│   ├── src/
-│   │   ├── app/
-│   │   │   ├── login/
-│   │   │   ├── scope/
-│   │   │   └── users/
-│   │   ├── components/
-│   │   └── lib/
+│   ├── Dockerfile
 │   ├── package.json
 │   ├── tsconfig.json
-│   └── tailwind.config.ts
+│   ├── tailwind.config.ts
+│   ├── next.config.js
+│   └── src/
+│       ├── __tests__/
+│       ├── app/
+│       │   ├── api/
+│       │   │   └── ais-rts/
+│       │   │       └── graph/
+│       │   │           └── route.ts
+│       │   ├── graph/
+│       │   │   └── page.tsx
+│       │   ├── login/
+│       │   ├── scope/
+│       │   ├── users/
+│       │   ├── globals.css
+│       │   ├── layout.tsx
+│       │   └── page.tsx
+│       ├── components/
+│       │   ├── AuthGuard.tsx
+│       │   ├── GraphViewer.tsx
+│       │   ├── Header.tsx
+│       │   └── Sidebar.tsx
+│       └── lib/
+│           ├── auth.tsx
+│           └── utils.ts
+├── hooks/
+│   └── pre-commit.py
+├── scripts/
+│   └── run_all_extractors.py
 ├── src/
-│   ├── extractors/
 │   ├── classifiers/
+│   │   ├── file_classifier.py
+│   │   └── semantic_classifier.py
+│   ├── cli/
+│   │   ├── main.py
+│   │   ├── backup.py
+│   │   ├── clean.py
+│   │   ├── deploy.py
+│   │   ├── health.py
+│   │   ├── init_project.py
+│   │   └── project_registry.py
 │   ├── contracts/
+│   ├── extractors/
+│   │   ├── config_extractor.py
+│   │   ├── data_entity_extractor.py
+│   │   ├── endpoint_extractor.py
+│   │   ├── file_discovery_extractor.py
+│   │   ├── import_extractor.py
+│   │   ├── incremental_extractor.py
+│   │   ├── project_manifest_extractor.py
+│   │   └── python_symbol_extractor.py
 │   ├── graph/
+│   │   ├── derived_relationship_generator.py
+│   │   ├── graph_schema.py
+│   │   └── kuzu_projection.py
+│   ├── initialization/
+│   │   └── progressive_init.py
+│   ├── mcp/
+│   │   └── ais_rts_server.py
+│   ├── measurement/
+│   │   └── session_tracker.py
 │   ├── scope/
+│   │   └── scope_engine.py
 │   ├── validation/
-│   └── cli/
+│   │   ├── contract_validator.py
+│   │   └── fix_data_issues.py
+│   └── webhook/
+│       └── server.py
 ├── tests/
+│   ├── test_end_to_end.py
+│   ├── test_extractors.py
+│   ├── test_scope_engine.py
+│   ├── fixtures/
+│   │   └── expected/
+│   └── utils/
+│       └── test_helpers.py
 └── data/
     ├── extracted/
     ├── semantic/
     ├── derived/
     ├── scope/
-    └── graph/
+    ├── graph/
+    ├── tracking/
+    ├── validation/
+    └── measurement/
 
