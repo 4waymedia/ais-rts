@@ -78,7 +78,7 @@ def run_module(module_path: Optional[str], data_root: str = "data", verbose: boo
     if verbose:
         print(f"  Running: {' '.join(cmd)}")
     try:
-        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=60)
+        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300)
         if result.returncode != 0:
             error = result.stderr.strip() if result.stderr else "Unknown error"
             print(f"  FAILED: {error[:200]}")
@@ -87,7 +87,7 @@ def run_module(module_path: Optional[str], data_root: str = "data", verbose: boo
             return False
         return True
     except subprocess.TimeoutExpired:
-        print(f"  TIMED OUT (60s)")
+        print(f"  TIMED OUT (300s)")
         if strict:
             sys.exit(1)
         return False
