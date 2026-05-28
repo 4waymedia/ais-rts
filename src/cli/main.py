@@ -171,30 +171,70 @@ def _print_scope_json(packet: dict):
 
 
 def cmd_init(args):
-    """Run progressive initialization."""
-    init_script = PROJECT_ROOT / "src" / "initialization" / "progressive_init.py"
-    _check_script(init_script, "progressive_init.py")
+    """Bootstrap a project for AIS-RTS — creates .ais-rts/, scans, builds graph."""
+    project_root = Path(args.project_root or ".").resolve()
+    project_name = args.name or project_root.name
+    data_dir = args.data_root or ".ais-rts/data"
 
-    # Check graph exists
-    db_path = Path(args.db_path)
-    if not db_path.exists():
-        print(f"Error: Kùzu graph not found at {db_path}", file=sys.stderr)
-        print(f"  Run: python src/graph/kuzu_projection.py --data-root data first", file=sys.stderr)
-        sys.exit(1)
+    # Step 1: Create directory structure + config
+    print(f"\n🚀 Bootstrapping AIS-RTS for: {project_name}")
+    print(f"   Root: {project_root}")
+    print()
 
-    cmd = [
-        sys.executable, str(init_script),
-        "--mode", args.mode,
-        "--db-path", args.db_path,
-        "--depth", str(args.depth),
-    ]
-    if args.target:
-        cmd.extend(["--target", args.target])
-    if args.request:
-        cmd.extend(["--request", args.request])
-    if args.output:
-        cmd.extend(["--output", args.output])
-    _run_subprocess(cmd, "progressive initialization")
+    from src.cli.init_project import init_project
+    result = init_project(str(project_root), project_name, force=args.force)
+    if result["status"] == "already_initialized" and not args.force:
+        print(f"⚠ {result['warnings'][0]}")
+        print("   Run 'ais-rts init --force' to reinitialize, or just run:")
+        print(f"   ais-rts analyze --data-root {data_dir}")
+        print(f"   ais-rts project --data-root {data_dir}")
+        return
+
+    print(f"✅ Created .ais-rts/ workspace ({len(result['created_paths'])} directories)")
+
+    # Step 2: Run extraction pipeline
+    if not args.skip_scan:
+        print(f"\n🔬 Scanning project...")
+        scan_result = subprocess.run(
+            [sys.executable, str(PROJECT_ROOT / "scripts" / "run_all_extractors.py"),
+             "--data-root", data_dir],
+            capture_output=False, cwd=str(project_root),
+        )
+        if scan_result.returncode != 0:
+            print(f"⚠ Extraction completed with warnings (exit {scan_result.returncode})")
+        else:
+            print(f"✅ Extraction complete")
+
+        # Step 3: Build Kùzu graph
+        if not args.skip_graph:
+            print(f"\n🧠 Building Kùzu graph...")
+            graph_result = subprocess.run(
+                [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"),
+                 "--data-root", data_dir],
+                capture_output=False, cwd=str(project_root),
+            )
+            if graph_result.returncode != 0:
+                print(f"⚠ Graph build had issues (exit {graph_result.returncode})")
+            else:
+                print(f"✅ Graph built")
+
+    # Step 4: Register in global project registry
+    if not args.skip_register:
+        from src.cli.project_registry import register_project, update_scan_status
+        register_project(str(project_root), project_name,
+                         scan_status="completed" if not args.skip_scan else "not_scanned")
+        print(f"\n📋 Registered in project registry")
+
+    # Step 5: Summary
+    print(f"\n{'='*50}")
+    print(f"✅ {project_name} is ready for AIS-RTS!")
+    print()
+    print(f"  📊 View status:   ais-rts status")
+    print(f"  🔍 Scope query:   ais-rts scope \"refactor the auth layer\" --verbose")
+    print(f"  🔎 Quick search:  ais-rts search \"auth endpoints\"")
+    print(f"  🖥 Dashboard:      ais-rts dashboard")
+    print(f"  🔄 Re-scan:       ais-rts analyze --incremental")
+    print(f"{'='*50}")
 
 
 def cmd_project(args):
@@ -449,13 +489,14 @@ def main():
     p_scope.set_defaults(func=cmd_scope)
 
     # init
-    p_init = subparsers.add_parser("init", help="Progressive initialization scan")
-    p_init.add_argument("--mode", "-m", choices=["file", "folder", "request"], default="file")
-    p_init.add_argument("--target", "-t", default=None, help="Target file or folder path")
-    p_init.add_argument("--request", "-r", default=None, help="Natural language request (for request mode)")
-    p_init.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
-    p_init.add_argument("--depth", "-d", type=int, default=1, help="Relationship depth")
-    p_init.add_argument("--output", "-o", default=None, help="Output file path")
+    p_init = subparsers.add_parser("init", help="Bootstrap a project for AIS-RTS (setup + scan + graph)")
+    p_init.add_argument("--project-root", "-p", default=None, help="Project root (default: current directory)")
+    p_init.add_argument("--name", "-n", default=None, help="Project name (default: directory name)")
+    p_init.add_argument("--data-root", "-d", default=None, help="Data directory (default: .ais-rts/data)")
+    p_init.add_argument("--force", "-f", action="store_true", help="Overwrite existing .ais-rts/")
+    p_init.add_argument("--skip-scan", action="store_true", help="Skip extraction pipeline")
+    p_init.add_argument("--skip-graph", action="store_true", help="Skip Kùzu graph build")
+    p_init.add_argument("--skip-register", action="store_true", help="Skip project registry")
     p_init.set_defaults(func=cmd_init)
 
     # project

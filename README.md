@@ -242,40 +242,33 @@ ais-rts --help
 | 21 | Developer Onboarding, Packaging & Dashboard Readiness | ✅ |
 | 22 | Incremental Extraction, Webhooks, Graph Visualization | ✅ |
 
-### Quick Start
+📖 **New to AIS-RTS? Read the full setup guide:** [`docs/00_getting_started.md`](docs/00_getting_started.md)
+
+### Quick Start (after installation)
+
 ```bash
-# Run full extraction pipeline
-ais-rts analyze
+# Self-scan demo (from inside the ais-rts directory)
+ais-rts analyze && ais-rts project
+ais-rts scope "refactor the scope engine" --verbose --format text
 
-# Run incremental extraction (only changed files)
-ais-rts analyze --incremental
+# Scan your own project
+cd /path/to/your/project
+ais-rts analyze --data-root .ais-rts/data
+ais-rts project --data-root .ais-rts/data
+ais-rts scope "change the login flow" --verbose
 
-# Build Kùzu graph
-ais-rts project
+# Set up MCP server for AI agents
+python -m src.mcp.ais_rts_server
 
-# Resolve scope from natural language
-ais-rts scope "refactor the auth layer" --verbose --format text
-
-# Semantic search
-ais-rts search "add user login endpoint"
-
-# Show project status + health
-ais-rts status
-
-# Start the dashboard (Next.js on port 3000)
+# Start dashboard
 ais-rts dashboard
 
-# Install pre-commit hook
-ais-rts install-hook
+# Test against any public GitHub repo
+ais-rts test-projects add pytest-dev/iniconfig
 
-# Start git webhook server
-ais-rts webhook
-
-# Trigger webhook pipeline run
-ais-rts webhook --trigger
-
-# List registered projects
-ais-rts projects list
+# Monitoring + alerts
+ais-rts alerts
+ais-rts alerts --test
 ```
 
 ### Future Roadmap

@@ -383,6 +383,7 @@
 │   └── workflows/
 │       └── ci.yml
 ├── docs/
+│   ├── 00_getting_started.md
 │   ├── 00_terminology.md
 │   ├── 01_repo_structure.md
 │   ├── ...
