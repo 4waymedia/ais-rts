@@ -286,6 +286,8 @@ class KuzuProjection:
         batch_size = 200
         batch_statements = []
         seen_ids = set()
+        total_records = len(records)
+        last_report = 0
 
         for record in records:
             if isinstance(record, str):
@@ -324,6 +326,10 @@ class KuzuProjection:
                 except Exception as e:
                     if count == 0:
                         print(f"    Error inserting into {table}: {e}")
+                if count - last_report >= 5000:
+                    pct = int(count / total_records * 100) if total_records else 0
+                    print(f"    {count:,}/{total_records:,} {table} nodes ({pct}%)", flush=True)
+                    last_report = count
                 batch_statements = []
 
         # Flush remaining
@@ -336,6 +342,8 @@ class KuzuProjection:
                 if count == 0:
                     print(f"    Error inserting into {table}: {e}")
 
+        if count > 0:
+            print(f"    {count:,} {table} nodes loaded", flush=True)
         return count
 
     def insert_relationships(
