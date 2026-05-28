@@ -208,9 +208,11 @@ def cmd_init(args):
         # Step 3: Build Kùzu graph
         if not args.skip_graph:
             print(f"\n🧠 Building Kùzu graph...")
+            db_path = str(Path(data_dir) / "graph" / "ais_rts.kuzudb")
             graph_result = subprocess.run(
                 [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"),
-                 "--data-root", data_dir],
+                 "--data-root", data_dir,
+                 "--db-path", db_path],
                 capture_output=False, cwd=str(project_root),
             )
             if graph_result.returncode != 0:
@@ -241,7 +243,10 @@ def cmd_project(args):
     """Build or rebuild the Kùzu graph projection."""
     proj_script = PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"
     _check_script(proj_script, "kuzu_projection.py")
-    _run_subprocess([sys.executable, str(proj_script), "--data-root", args.data_root],
+    db_path = str(Path(args.data_root) / "graph" / "ais_rts.kuzudb")
+    _run_subprocess([sys.executable, str(proj_script),
+                     "--data-root", args.data_root,
+                     "--db-path", db_path],
                     "graph projection")
 
 
