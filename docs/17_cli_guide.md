@@ -17,6 +17,7 @@
 | `ais-rts webhook` | Start git webhook server (port 8099) |
 | `ais-rts webhook --trigger` | Trigger pipeline via webhook |
 | `ais-rts webhook --trigger --full` | Trigger full (non-incremental) pipeline |
+| `ais-rts uninstall` | Remove AIS-RTS from a project |
 | `ais-rts install-hook` | Install pre-commit hook |
 | `ais-rts uninstall-hook` | Remove pre-commit hook |
 
