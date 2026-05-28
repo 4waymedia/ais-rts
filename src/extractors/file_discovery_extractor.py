@@ -48,6 +48,8 @@ class FileDiscoveryExtractor:
     def discover(self) -> None:
         """Traverses the filesystem and populates folders and files lists."""
         visited_folders: Set[str] = set()
+        py_count = 0
+        total_files = 0
 
         for base_path in self.included_paths:
             if not base_path.exists():
@@ -93,8 +95,14 @@ class FileDiscoveryExtractor:
                             "line_count": self._get_line_count(file_path),
                             "hash": self._get_file_hash(file_path)
                         })
+                        total_files += 1
+                        if file_path.suffix == ".py":
+                            py_count += 1
+                            if py_count % 50 == 0:
+                                print(f"    ... {py_count} Python files processed ({total_files} total)...", flush=True)
                     except Exception as e:
                         print(f"Error processing file {file_path}: {e}")
+        print(f"    Scanned {total_files} files ({py_count} Python) across {len(visited_folders)} folders", flush=True)
 
     def save(self, output_dir: str) -> None:
         """Saves the discovered folders and files to JSON."""
