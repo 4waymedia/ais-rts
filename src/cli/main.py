@@ -174,11 +174,12 @@ def cmd_init(args):
     """Bootstrap a project for AIS-RTS — creates .ais-rts/, scans, builds graph."""
     project_root = Path(args.project_root or ".").resolve()
     project_name = args.name or project_root.name
-    data_dir = args.data_root or ".ais-rts/data"
+    data_dir = str(Path(args.data_root or ".ais-rts/data").resolve())
 
     # Step 1: Create directory structure + config
     print(f"\n🚀 Bootstrapping AIS-RTS for: {project_name}")
     print(f"   Root: {project_root}")
+    print(f"   Data:  {data_dir}")
     print()
 
     from src.cli.init_project import init_project
