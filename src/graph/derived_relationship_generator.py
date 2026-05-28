@@ -190,8 +190,13 @@ class DerivedRelationshipGenerator:
             self.symbol_by_qualified_name[qn] = s
 
         for c in self.config_keys:
-            cid = c.get("config_key_id", "")
-            self.config_key_by_id[cid] = c
+            if isinstance(c, str):
+                # config_keys.json stores plain strings (the key name itself)
+                cid = c
+                self.config_key_by_id[cid] = cid
+            else:
+                cid = c.get("config_key_id", "")
+                self.config_key_by_id[cid] = c
             self.config_key_ids.add(cid)
 
         for de in self.data_entities:
@@ -511,7 +516,7 @@ class DerivedRelationshipGenerator:
                     config_names = []
                     for cid in shared:
                         cfg = self.config_key_by_id.get(cid, {})
-                        config_names.append(cfg.get("name", cid))
+                        config_names.append(cfg if isinstance(cfg, str) else cfg.get("name", cid))
                     config_str = ", ".join(sorted(config_names)[:3])
 
                     pair = (file_a, file_b, "config")

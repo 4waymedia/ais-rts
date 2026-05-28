@@ -125,6 +125,8 @@ services:
         while true; do
           echo '[Health Monitor] Checking pipeline freshness...';
           python -c 'from src.cli.health import get_health_status; import json; s=get_health_status(); print(json.dumps(s,indent=2));' 2>/dev/null || true;
+          echo '[Alerts] Running alert check...';
+          python -m src.cli.alerts check 2>/dev/null || true;
           sleep 21600;
         done
       "

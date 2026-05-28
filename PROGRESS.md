@@ -334,19 +334,37 @@
   - [x] `src/cli/deploy.py` — `/health`, `/ready`, `/live` HTTP endpoints
   - [x] Docker HEALTHCHECK directives on all services
   - [x] Health monitor service (cron every 6h) in docker-compose
-- [ ] Automatic alerts on failure
+- [x] Automatic alerts on failure
+  - [x] `src/cli/alerts.py` — webhook alerts for pipeline failures + graph staleness (Slack/Discord)
+  - [x] CLI: `ais-rts alerts`, `ais-rts alerts --test`
+  - [x] Docker health-monitor runs `python -m src.cli.alerts check` every 6h
+  - [x] Cooldown-based deduplication (prevents alert storms)
 - [x] Production deployment guide
   - [x] `docs/23_deployment_guide.md` — full guide with architecture diagram, Docker Compose, health checks, security checklist, monitoring, backup/restore, upgrading
 - [x] Security hardening (env secrets, webhook auth, bind recommendations)
-- [ ] Load testing + final performance tuning
+- [x] Load testing + final performance tuning
+  - [x] `scripts/benchmark_load.py` — extraction, incremental extraction, graph projection, scope resolution, health check benchmarks
+  - [x] `--quick` mode for 30s smoke test, configurable `--scopes N`
+  - [x] Results saved to `data/tracking/benchmarks/`
 
-### Version 2.0 — Phase 2 — Future (Post-V1)
+### Phase 24 — GitHub Repos as Test Projects
+- [x] `src/cli/test_projects.py` — clone real GitHub repos as AIS-RTS test fixtures
+  - [x] `add` — clone (shallow depth=1 default), scan, build graph, register
+  - [x] `list` — show all test projects with source URL, commit SHA, scan status
+  - [x] `remove` — delete clone + unregister
+  - [x] `update` — git pull + re-scan incremental
+  - [x] `update-all` — update all registered test projects
+  - [x] GitHub metadata stored in `~/.ais-rts/projects.json` (source_url, source_type, commit_sha, repo_full_name)
+  - [x] Handles: already-cloned, private repos, non-Python repos, shallow clone fallback
+  - [x] Warning for >500 Python file repos
+- [x] CLI registration in `ais-rts` (`main.py` inline subparsers)
+- [x] `.gitignore` — `tests/fixtures/*` ignored except sample_project_basic + expected
+- [x] Dashboard: test projects appear automatically in multi-project table (source_type=github)
+
+### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
-- [ ] Docker + Docker Compose deployment
-- [ ] CI/CD pipeline (GitHub Actions)
-- [ ] Multi-environment configuration (local/staging/production)
-- [ ] Production deployment guide + security hardening
+- [ ] `ais-rts doctor` (validate environment)
 - [ ] Load testing + final performance tuning
 
 
@@ -365,6 +383,7 @@
 │   └── workflows/
 │       └── ci.yml
 ├── docs/
+│   ├── 00_getting_started.md
 │   ├── 00_terminology.md
 │   ├── 01_repo_structure.md
 │   ├── ...

@@ -76,7 +76,7 @@ NODE_TABLES = [
     ("Project", "id STRING PRIMARY KEY"),
     ("Folder", "id STRING PRIMARY KEY"),
     ("File", "id STRING PRIMARY KEY, path STRING, name STRING, extension STRING, line_count INT64, hash STRING"),
-    ("Symbol", "id STRING PRIMARY KEY"),
+    ("Symbol", "id STRING PRIMARY KEY, name STRING, qualified_name STRING, symbol_type STRING"),
     ("Import", "id STRING PRIMARY KEY"),
     ("ConfigKey", "id STRING PRIMARY KEY"),
     ("DataEntity", "id STRING PRIMARY KEY"),
@@ -204,6 +204,7 @@ class KuzuProjection:
             print(f"  Removed existing database: {self.db_path}")
 
         print(f"  Creating Kùzu database at: {self.db_path}")
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.db = kuzu.Database(str(self.db_path))
         self.conn = kuzu.Connection(self.db)
         print("  Kùzu database opened successfully")
@@ -226,7 +227,7 @@ class KuzuProjection:
         props_str = f", {props}" if props else ""
         query = f"CREATE REL TABLE IF NOT EXISTS {name} (FROM {src} TO {dst}{props_str})"
         self.conn.execute(query)
-        print(f"  Created rel table: {name} ({src} → {dst})")
+        print(f"  Created rel table: {name} ({src} -> {dst})")
 
     def create_schema(self) -> None:
         """Create all node and relationship tables."""
@@ -247,7 +248,7 @@ class KuzuProjection:
                 if path.exists():
                     break
         if not path.exists():
-            print(f"  ⚠ File not found: {filename}")
+            print(f"  [WARN] File not found: {filename}")
             return []
 
         with open(path, "r", encoding="utf-8") as f:
