@@ -91,7 +91,10 @@ def run_module(name: str, module_path: str, extra_args: List[str],
             resolved_args.append(str(Path(data_root) / arg[5:]))
         else:
             resolved_args.append(arg)
-    cmd = [sys.executable, "-m", module_path, "--data-root", data_root] + resolved_args
+    if extra_args:
+        cmd = [sys.executable, "-m", module_path] + resolved_args
+    else:
+        cmd = [sys.executable, "-m", module_path, "--data-root", data_root] + resolved_args
     if verbose:
         print(f"  Running: {' '.join(cmd)}")
     try:
