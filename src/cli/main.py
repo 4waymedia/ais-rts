@@ -192,13 +192,20 @@ def cmd_init(args):
 
     print(f"✅ Created .ais-rts/ workspace ({len(result['created_paths'])} directories)")
 
+    # Set PYTHONPATH so src.* imports work
+    import os
+    init_env = os.environ.copy()
+    existing = init_env.get("PYTHONPATH", "")
+    proj_str = str(PROJECT_ROOT)
+    init_env["PYTHONPATH"] = f"{proj_str}{os.pathsep}{existing}" if existing else proj_str
+
     # Step 2: Run extraction pipeline
     if not args.skip_scan:
         print(f"\n🔬 Scanning project...")
         scan_result = subprocess.run(
             [sys.executable, str(PROJECT_ROOT / "scripts" / "run_all_extractors.py"),
              "--data-root", data_dir],
-            capture_output=False, cwd=str(project_root),
+            capture_output=False, cwd=str(project_root), env=init_env,
         )
         if scan_result.returncode != 0:
             print(f"⚠ Extraction completed with warnings (exit {scan_result.returncode})")
@@ -213,7 +220,7 @@ def cmd_init(args):
                 [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"),
                  "--data-root", data_dir,
                  "--db-path", db_path],
-                capture_output=False, cwd=str(project_root),
+                capture_output=False, cwd=str(project_root), env=init_env,
             )
             if graph_result.returncode != 0:
                 print(f"⚠ Graph build had issues (exit {graph_result.returncode})")
