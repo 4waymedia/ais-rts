@@ -95,10 +95,16 @@ def run_module(name: str, module_path: str, extra_args: List[str],
         cmd = [sys.executable, "-m", module_path] + resolved_args
     else:
         cmd = [sys.executable, "-m", module_path, "--data-root", data_root] + resolved_args
+    # Add project root to PYTHONPATH so src.* imports work from any directory
+    import os
+    env = os.environ.copy()
+    proj_root = str(Path(__file__).parent.parent)
+    existing = env.get("PYTHONPATH", "")
+    env["PYTHONPATH"] = f"{proj_root}{os.pathsep}{existing}" if existing else proj_root
     if verbose:
         print(f"  Running: {' '.join(cmd)}")
     try:
-        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300)
+        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300, env=env)
         if result.returncode != 0:
             error = result.stderr.strip() if result.stderr else "Unknown error"
             print(f"  FAILED: {error[:1000]}")
