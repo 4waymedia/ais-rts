@@ -101,7 +101,7 @@ def run_module(name: str, module_path: str, extra_args: List[str],
         result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300)
         if result.returncode != 0:
             error = result.stderr.strip() if result.stderr else "Unknown error"
-            print(f"  FAILED: {error[:200]}")
+            print(f"  FAILED: {error[:1000]}")
             if strict:
                 sys.exit(1)
             return False
