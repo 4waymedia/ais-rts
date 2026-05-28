@@ -50,8 +50,8 @@ EXTRACTORS = [
 ]
 
 CLASSIFIERS = [
-    ("File Types", None, "Updates files.json with file_type"),
-    ("Semantic Labels", None, "Generates semantic/*.json"),
+    ("File Types", "src.extractors.file_classifier", "Updates files.json with file_type"),
+    ("Semantic Labels", "src.classifiers.semantic_classifier", "Generates semantic/*.json"),
 ]
 
 VALIDATORS = [
