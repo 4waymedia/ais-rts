@@ -36,30 +36,39 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from typing import Optional, List
+from typing import Optional, List, Tuple
 
+# (display_name, module_path, extra_args, description)
+ModuleSpec = Tuple[str, str, List[str], str]
 
-EXTRACTORS = [
-    ("Project Manifest", "src.extractors.project_manifest_extractor", "Generates project_manifest.json"),
-    ("File Discovery", "src.extractors.file_discovery_extractor", "Generates folders.json, files.json"),
-    ("Python Symbols", "src.extractors.python_symbol_extractor", "Generates symbols.json"),
-    ("Imports", "src.extractors.import_extractor", "Generates imports.json, external_dependencies.json"),
-    ("Config Keys", "src.extractors.config_extractor", "Generates config_keys.json, config_usages.json"),
-    ("Data Entities", "src.extractors.data_entity_extractor", "Generates data_entities.json, data_entity_usages.json"),
-    ("Endpoints", "src.extractors.endpoint_extractor", "Generates endpoints.json, endpoint_bindings.json"),
+EXTRACTORS: List[ModuleSpec] = [
+    ("Project Manifest", "src.extractors.project_manifest_extractor", [], "Generates project_manifest.json"),
+    ("File Discovery", "src.extractors.file_discovery_extractor", [], "Generates folders.json, files.json"),
+    ("Python Symbols", "src.extractors.python_symbol_extractor", [], "Generates symbols.json"),
+    ("Imports", "src.extractors.import_extractor", [], "Generates imports.json, external_dependencies.json"),
+    ("Config Keys", "src.extractors.config_extractor", [], "Generates config_keys.json, config_usages.json"),
+    ("Data Entities", "src.extractors.data_entity_extractor", [], "Generates data_entities.json, data_entity_usages.json"),
+    ("Endpoints", "src.extractors.endpoint_extractor", [], "Generates endpoints.json, endpoint_bindings.json"),
 ]
 
-CLASSIFIERS = [
-    ("File Types", "src.extractors.file_classifier", "Updates files.json with file_type"),
-    ("Semantic Labels", "src.classifiers.semantic_classifier", "Generates semantic/*.json"),
+CLASSIFIERS: List[ModuleSpec] = [
+    ("File Types", "src.extractors.file_classifier",
+     ["--project-root", ".", "--input", "data/extracted/files.json",
+      "--output", "data/extracted/file_type_classifications.json"],
+     "Updates files.json with file_type"),
+    ("Semantic Labels", "src.classifiers.semantic_classifier",
+     ["--project-root", ".", "--input", "data/extracted/files.json",
+      "--symbols-input", "data/extracted/symbols.json",
+      "--output-dir", "data/semantic"],
+     "Generates semantic/*.json"),
 ]
 
-VALIDATORS = [
-    ("Contract Validation", "src.validation.contract_validator", "Validates all canonical contracts"),
+VALIDATORS: List[ModuleSpec] = [
+    ("Contract Validation", "src.validation.contract_validator", [], "Validates all canonical contracts"),
 ]
 
-DERIVED = [
-    ("Derived Relationships", "src.graph.derived_relationship_generator", "Generates data/derived/*.json"),
+DERIVED: List[ModuleSpec] = [
+    ("Derived Relationships", "src.graph.derived_relationship_generator", [], "Generates data/derived/*.json"),
 ]
 
 
@@ -70,11 +79,19 @@ def print_header(text: str) -> None:
     print(f"{'=' * width}")
 
 
-def run_module(module_path: Optional[str], data_root: str = "data", verbose: bool = False, strict: bool = False) -> bool:
+def run_module(name: str, module_path: str, extra_args: List[str],
+               data_root: str = "data", verbose: bool = False, strict: bool = False) -> bool:
     """Run a Python module and return success status."""
-    if module_path is None:
+    if not module_path:
         return True
-    cmd = [sys.executable, "-m", module_path, "--data-root", data_root]
+    # Build path substitutions into extra_args: replace data/ with the actual data_root
+    resolved_args = []
+    for arg in extra_args:
+        if arg.startswith("data/") or arg.startswith("data\\"):
+            resolved_args.append(str(Path(data_root) / arg[5:]))
+        else:
+            resolved_args.append(arg)
+    cmd = [sys.executable, "-m", module_path, "--data-root", data_root] + resolved_args
     if verbose:
         print(f"  Running: {' '.join(cmd)}")
     try:
@@ -155,7 +172,7 @@ def main():
     print(f"  Started: {time.strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 60)
 
-    stages = [
+    stages: List[Tuple[str, List[ModuleSpec]]] = [
         ("STAGE 1: Extractors (Phases 1-7)", EXTRACTORS),
         ("STAGE 2: Classifiers (Phases 8-9)", CLASSIFIERS),
     ]
@@ -167,10 +184,10 @@ def main():
 
     for stage_title, modules in stages:
         print_header(stage_title)
-        for name, module, desc in modules:
+        for name, module, extra_args, desc in modules:
             print(f"  [{name}] {desc}")
             t0 = time.time()
-            ok = run_module(module, args.data_root, args.verbose, args.strict)
+            ok = run_module(name, module, extra_args, args.data_root, args.verbose, args.strict)
             t1 = time.time()
             timing[name] = round(t1 - t0, 1)
             if ok:
