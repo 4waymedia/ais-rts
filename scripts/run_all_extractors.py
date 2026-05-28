@@ -104,7 +104,7 @@ def run_module(name: str, module_path: str, extra_args: List[str],
     if verbose:
         print(f"  Running: {' '.join(cmd)}")
     try:
-        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300, env=env)
+        result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=600, env=env)
         if result.returncode != 0:
             error = result.stderr.strip() if result.stderr else "Unknown error"
             # Classifiers are optional — fail gracefully
