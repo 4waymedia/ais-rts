@@ -174,12 +174,11 @@ def cmd_init(args):
     """Bootstrap a project for AIS-RTS — creates .ais-rts/, scans, builds graph."""
     project_root = Path(args.project_root or ".").resolve()
     project_name = args.name or project_root.name
-    data_dir = str(Path(args.data_root or ".ais-rts/data").resolve())
+    data_dir = str(Path(args.data_root or "data").resolve())
 
     # Step 1: Create directory structure + config
     print(f"\n🚀 Bootstrapping AIS-RTS for: {project_name}")
     print(f"   Root: {project_root}")
-    print(f"   Data:  {data_dir}")
     print()
 
     from src.cli.init_project import init_project
@@ -187,8 +186,8 @@ def cmd_init(args):
     if result["status"] == "already_initialized" and not args.force:
         print(f"⚠ {result['warnings'][0]}")
         print("   Run 'ais-rts init --force' to reinitialize, or just run:")
-        print(f"   ais-rts analyze --data-root {data_dir}")
-        print(f"   ais-rts project --data-root {data_dir}")
+        print(f"   ais-rts analyze")
+        print(f"   ais-rts project")
         return
 
     print(f"✅ Created .ais-rts/ workspace ({len(result['created_paths'])} directories)")
@@ -204,8 +203,7 @@ def cmd_init(args):
     if not args.skip_scan:
         print(f"\n🔬 Scanning project...")
         scan_result = subprocess.run(
-            [sys.executable, str(PROJECT_ROOT / "scripts" / "run_all_extractors.py"),
-             "--data-root", data_dir],
+            [sys.executable, str(PROJECT_ROOT / "scripts" / "run_all_extractors.py")],
             capture_output=False, cwd=str(project_root), env=init_env,
         )
         if scan_result.returncode != 0:
@@ -216,11 +214,8 @@ def cmd_init(args):
         # Step 3: Build Kùzu graph
         if not args.skip_graph:
             print(f"\n🧠 Building Kùzu graph...")
-            db_path = str(Path(data_dir) / "graph" / "ais_rts.kuzudb")
             graph_result = subprocess.run(
-                [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"),
-                 "--data-root", data_dir,
-                 "--db-path", db_path],
+                [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py")],
                 capture_output=False, cwd=str(project_root), env=init_env,
             )
             if graph_result.returncode != 0:
