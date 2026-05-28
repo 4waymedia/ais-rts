@@ -456,6 +456,54 @@ def cmd_projects(args):
             print(f"     {p['project_root']}")
 
 
+def cmd_uninstall(args):
+    """Uninstall AIS-RTS from the current project."""
+    project_root = Path(args.project_root or ".").resolve()
+    import shutil
+
+    removed = []
+
+    # 1. Remove .ais-rts/ directory
+    ais_dir = project_root / ".ais-rts"
+    if ais_dir.exists():
+        shutil.rmtree(ais_dir, ignore_errors=True)
+        removed.append(f".ais-rts/ ({ais_dir})")
+
+    # 2. Remove data/ directory (default output)
+    data_dir = project_root / "data"
+    extracted = data_dir / "extracted"
+    if extracted.exists():
+        shutil.rmtree(data_dir, ignore_errors=True)
+        removed.append(f"data/ ({data_dir})")
+
+    # 3. Remove pre-commit hook
+    hook_target = project_root / ".git" / "hooks" / "pre-commit"
+    if hook_target.exists():
+        hook_target.unlink()
+        removed.append("pre-commit hook")
+
+    # 4. Unregister from global project registry
+    from src.cli.project_registry import _load_registry, _save_registry
+    registry = _load_registry()
+    project_id = str(project_root)
+    if project_id in registry.get("projects", {}):
+        del registry["projects"][project_id]
+        _save_registry(registry)
+        removed.append("project registry entry")
+
+    if removed:
+        print(f"✅ AIS-RTS uninstalled from: {project_root.name}")
+        for item in removed:
+            print(f"   • Removed {item}")
+    else:
+        print(f"Nothing to uninstall in: {project_root}")
+
+    # 5. Optional: pip uninstall
+    if args.pip:
+        print(f"\n📦 To uninstall the ais-rts package itself:")
+        print(f"   pip uninstall ais-rts")
+
+
 def cmd_uninstall_hook(args):
     """Remove the AIS-RTS pre-commit hook from .git/hooks/pre-commit."""
     hook_target = PROJECT_ROOT / ".git" / "hooks" / "pre-commit"
@@ -511,6 +559,12 @@ def main():
     # install-hook
     p_install_hook = subparsers.add_parser("install-hook", help="Install AIS-RTS pre-commit hook")
     p_install_hook.set_defaults(func=cmd_install_hook)
+
+    # uninstall
+    p_uninstall = subparsers.add_parser("uninstall", help="Uninstall AIS-RTS from the current project")
+    p_uninstall.add_argument("--project-root", "-p", default=None, help="Project root (default: current directory)")
+    p_uninstall.add_argument("--pip", action="store_true", help="Show pip uninstall instructions")
+    p_uninstall.set_defaults(func=cmd_uninstall)
 
     # uninstall-hook
     p_uninstall_hook = subparsers.add_parser("uninstall-hook", help="Remove AIS-RTS pre-commit hook")
