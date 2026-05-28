@@ -361,62 +361,65 @@ class KuzuProjection:
             return 0
 
         count = 0
-        batch_size = 100
+        total = len(records)
+        batch_queries = []
+        last_report = 0
 
-        for i in range(0, len(records), batch_size):
-            batch = records[i : i + batch_size]
-            values_list = []
+        for record in records:
+            src_id = record.get(src_id_field)
+            dst_id = record.get(dst_id_field)
+            if not src_id or not dst_id:
+                continue
 
-            for record in batch:
-                src_id = record.get(src_id_field)
-                dst_id = record.get(dst_id_field)
-                if not src_id or not dst_id:
-                    continue
+            props = []
+            if extra_fields:
+                for field in extra_fields:
+                    if field in record:
+                        props.append(f"{field}: {self.escape_value(record[field])}")
+            props_str = " {" + ", ".join(props) + "}" if props else ""
 
-                # Build the relationship properties
-                props = []
-                if extra_fields:
-                    for field in extra_fields:
-                        if field in record:
-                            props.append(f"{field}: {self.escape_value(record[field])}")
+            query = (
+                f"MATCH (s:{src_table} {{id: {self.escape_value(src_id)}}}), "
+                f"(d:{dst_table} {{id: {self.escape_value(dst_id)}}}) "
+                f"CREATE (s)-[:{table}{props_str}]->(d)"
+            )
+            batch_queries.append(query)
 
-                props_str = ", {" + ", ".join(props) + "}" if props else ""
+            if len(batch_queries) >= 200:
+                combined = "; ".join(batch_queries)
+                try:
+                    self.conn.execute(combined)
+                    count += len(batch_queries)
+                except Exception:
+                    # Fall back to one-at-a-time if batch fails
+                    for q in batch_queries:
+                        try:
+                            self.conn.execute(q)
+                            count += 1
+                        except Exception:
+                            pass
+                if count - last_report >= 5000 and total > 0:
+                    pct = int(count / total * 100)
+                    print(f"    {count:,}/{total:,} {table} edges ({pct}%)", flush=True)
+                    last_report = count
+                batch_queries = []
 
-                values_list.append(
-                    f"(MATCH (s:{src_table} {{id: {self.escape_value(src_id)}}}), "
-                    f"MATCH (d:{dst_table} {{id: {self.escape_value(dst_id)}}}) "
-                    f"CREATE (s)-[{table}{props_str}]->(d))"
-                )
-
-            if values_list:
-                # Use a different approach: create relationships one at a time for reliability
-                for record in batch:
-                    src_id = record.get(src_id_field)
-                    dst_id = record.get(dst_id_field)
-                    if not src_id or not dst_id:
-                        continue
-
-                    props = []
-                    if extra_fields:
-                        for field in extra_fields:
-                            if field in record:
-                                props.append(f"{field}: {self.escape_value(record[field])}")
-
-                    props_str = " {" + ", ".join(props) + "}" if props else ""
-
-                    query = (
-                        f"MATCH (s:{src_table} {{id: {self.escape_value(src_id)}}}), "
-                        f"(d:{dst_table} {{id: {self.escape_value(dst_id)}}}) "
-                        f"CREATE (s)-[:{table}{props_str}]->(d)"
-                    )
+        # Flush remaining
+        if batch_queries:
+            combined = "; ".join(batch_queries)
+            try:
+                self.conn.execute(combined)
+                count += len(batch_queries)
+            except Exception:
+                for q in batch_queries:
                     try:
-                        self.conn.execute(query)
+                        self.conn.execute(q)
                         count += 1
-                    except Exception as e:
-                        if count < 3:  # Print first few errors for debugging
-                            print(f"    Rel insert error ({table}): {e}")
-                            print(f"    Query: {query[:300]}")
+                    except Exception:
+                        pass
 
+        if count > 0 and total > 0:
+            print(f"    {count:,} {table} edges loaded", flush=True)
         return count
 
     def project_project(self) -> int:
