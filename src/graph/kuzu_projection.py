@@ -248,7 +248,10 @@ class KuzuProjection:
                 if path.exists():
                     break
         if not path.exists():
-            print(f"  [WARN] File not found: {filename}")
+            # Semantic files are optional — skip warnings for them
+            optional_files = {"responsibilities.json", "features.json", "file_semantics.json", "symbol_semantics.json"}
+            if filename not in optional_files:
+                print(f"  [WARN] File not found: {filename}")
             return []
 
         with open(path, "r", encoding="utf-8") as f:
@@ -280,13 +283,14 @@ class KuzuProjection:
 
         count = 0
         schema = get_node_schema(table)
+        batch_size = 200
+        batch_statements = []
+        seen_ids = set()
 
         for record in records:
-            # Handle string records (e.g., config_keys.json is a list of strings)
             if isinstance(record, str):
                 projected = {"id": record}
             elif isinstance(record, dict):
-                # Try schema-based projection first
                 if schema:
                     projected = project_node_for_kuzu(table, record)
                     if not projected:
@@ -301,21 +305,36 @@ class KuzuProjection:
 
             if "id" not in projected or not projected.get("id"):
                 continue
+            rid = projected["id"]
+            if rid in seen_ids:
+                continue
+            seen_ids.add(rid)
 
-            # Build the property string from projected fields
             fields = []
             for key, value in projected.items():
                 fields.append(f"{key}: {self.escape_value(value)}")
-
             props = "{" + ", ".join(fields) + "}"
-            query = f"CREATE (n:{table} {props})"
+            batch_statements.append(f"CREATE (n:{table} {props})")
+
+            if len(batch_statements) >= batch_size:
+                query = "; ".join(batch_statements)
+                try:
+                    self.conn.execute(query)
+                    count += len(batch_statements)
+                except Exception as e:
+                    if count == 0:
+                        print(f"    Error inserting into {table}: {e}")
+                batch_statements = []
+
+        # Flush remaining
+        if batch_statements:
+            query = "; ".join(batch_statements)
             try:
                 self.conn.execute(query)
-                count += 1
+                count += len(batch_statements)
             except Exception as e:
-                if count == 0:  # Print first error only
+                if count == 0:
                     print(f"    Error inserting into {table}: {e}")
-                    print(f"    Query: {query[:200]}")
 
         return count
 
