@@ -107,6 +107,10 @@ def run_module(name: str, module_path: str, extra_args: List[str],
         result = subprocess.run(cmd, capture_output=not verbose, text=True, timeout=300, env=env)
         if result.returncode != 0:
             error = result.stderr.strip() if result.stderr else "Unknown error"
+            # Classifiers are optional — fail gracefully
+            if "classifier" in name.lower() or "semantic" in name.lower() or "file type" in name.lower():
+                print(f"  [WARN] {name} skipped (optional): {error[:300]}")
+                return True
             print(f"  FAILED: {error[:1000]}")
             if strict:
                 sys.exit(1)

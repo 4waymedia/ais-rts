@@ -437,6 +437,7 @@ def cmd_alerts(args):
 
 def cmd_test_projects(args):
     """Manage GitHub repos as AIS-RTS test fixtures."""
+    sys.path.insert(0, str(PROJECT_ROOT))
     from src.cli.test_projects import cmd_add, cmd_list, cmd_remove, cmd_update, cmd_update_all
     actions = {"add": cmd_add, "list": cmd_list, "remove": cmd_remove, "update": cmd_update, "update-all": cmd_update_all}
     action = getattr(args, "action", None)
