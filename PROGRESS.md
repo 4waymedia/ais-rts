@@ -334,11 +334,18 @@
   - [x] `src/cli/deploy.py` — `/health`, `/ready`, `/live` HTTP endpoints
   - [x] Docker HEALTHCHECK directives on all services
   - [x] Health monitor service (cron every 6h) in docker-compose
-- [ ] Automatic alerts on failure
+- [x] Automatic alerts on failure
+  - [x] `src/cli/alerts.py` — webhook alerts for pipeline failures + graph staleness (Slack/Discord)
+  - [x] CLI: `ais-rts alerts`, `ais-rts alerts --test`
+  - [x] Docker health-monitor runs `python -m src.cli.alerts check` every 6h
+  - [x] Cooldown-based deduplication (prevents alert storms)
 - [x] Production deployment guide
   - [x] `docs/23_deployment_guide.md` — full guide with architecture diagram, Docker Compose, health checks, security checklist, monitoring, backup/restore, upgrading
 - [x] Security hardening (env secrets, webhook auth, bind recommendations)
-- [ ] Load testing + final performance tuning
+- [x] Load testing + final performance tuning
+  - [x] `scripts/benchmark_load.py` — extraction, incremental extraction, graph projection, scope resolution, health check benchmarks
+  - [x] `--quick` mode for 30s smoke test, configurable `--scopes N`
+  - [x] Results saved to `data/tracking/benchmarks/`
 
 ### Phase 24 — GitHub Repos as Test Projects
 - [x] `src/cli/test_projects.py` — clone real GitHub repos as AIS-RTS test fixtures

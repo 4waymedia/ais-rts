@@ -369,6 +369,15 @@ def cmd_webhook(args):
     _run_subprocess(cmd, "webhook server")
 
 
+def cmd_alerts(args):
+    """Run health check and send alerts on failure/staleness."""
+    from src.cli.alerts import cmd_check, cmd_test
+    if getattr(args, "test", False):
+        cmd_test(args)
+    else:
+        cmd_check(args)
+
+
 def cmd_test_projects(args):
     """Manage GitHub repos as AIS-RTS test fixtures."""
     from src.cli.test_projects import cmd_add, cmd_list, cmd_remove, cmd_update, cmd_update_all
@@ -492,6 +501,11 @@ def main():
     p_webhook.add_argument("--trigger", action="store_true", help="Trigger a pipeline run instead of starting server")
     p_webhook.add_argument("--full", action="store_true", help="Run full (non-incremental) pipeline with --trigger")
     p_webhook.set_defaults(func=cmd_webhook)
+
+    # alerts
+    p_alerts = subparsers.add_parser("alerts", help="Health check + alert notifications (Slack/Discord)")
+    p_alerts.add_argument("--test", action="store_true", help="Send a test alert to verify webhook config")
+    p_alerts.set_defaults(func=cmd_alerts)
 
     # test-projects
     p_test_proj = subparsers.add_parser("test-projects", help="Manage GitHub repos as AIS-RTS test fixtures")

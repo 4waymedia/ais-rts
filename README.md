@@ -112,18 +112,34 @@ Project intelligence can grow from a single file, to a folder, to a subsystem, t
 
 ## Documentation Map
 
+### For Users
+
+| Guide | File |
+|-------|------|
+| Quick Start (5-minute setup) | `docs/16_quickstart.md` |
+| Installation Guide | `docs/18_install_guide.md` |
+| CLI Command Reference | `docs/17_cli_guide.md` |
+| Dashboard Guide | `docs/19_dashboard_guide.md` |
+| Semantic Search Guide | `docs/20_semantic_search_guide.md` |
+| Test Projects (GitHub repos as fixtures) | `docs/24_test_projects_guide.md` |
+| Production Deployment Guide | `docs/23_deployment_guide.md` |
+| API Reference (MCP + CLI + Graph) | `docs/22_api_reference.md` |
+| Troubleshooting | `docs/21_troubleshooting.md` |
+
+### For Developers
+
 Read these docs in order:
 
-1. `docs/implementation_spec.md`
-2. `docs/v1_entities_and_relationships.md`
-3. `docs/canonical_json_contracts.md`
-4. `docs/progressive_initialization.md`
-5. `docs/intent_to_scope_engine.md`
-6. `docs/agent_protocol.md`
-7. `docs/v1_build_plan.md`
-8. `docs/scope_response_examples.md`
-9. `docs/tooling_and_integration_notes.md`
-10. `docs/measurement_and_validation.md`
+1. `docs/06_implementation_spec.md`
+2. `docs/05_v1_entities_and_relationships.md`
+3. `docs/04_canonical_json_contracts.md`
+4. `docs/03_progressive_initialization.md`
+5. `docs/08_intent_to_scope_engine.md`
+6. `docs/07_agent_protocol.md`
+7. `docs/02_v1_build_plan.md`
+8. `docs/09_scope_response_examples.md`
+9. `docs/11_tooling_and_integration_notes.md`
+10. `docs/10_measurement_and_validation.md`
 11. `docs/14_testing_guide.md`
 
 AI coding agents should read `CLAUDE.md` before making changes.
