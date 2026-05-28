@@ -360,6 +360,17 @@ def cmd_dashboard(args):
         sys.exit(1)
 
     npm = "npm.cmd" if sys.platform == "win32" else "npm"
+
+    # Auto-install frontend dependencies if missing
+    if not (dashboard_dir / "node_modules").exists():
+        print("  📦 Installing frontend dependencies (one-time setup)...")
+        result = subprocess.run([npm, "install"], cwd=str(dashboard_dir), capture_output=False)
+        if result.returncode != 0:
+            print("Error: Failed to install frontend dependencies", file=sys.stderr)
+            print("  Run manually: cd frontend && npm install", file=sys.stderr)
+            sys.exit(1)
+        print("  ✅ Frontend dependencies installed")
+
     print(f"Starting AIS-RTS dashboard on port {args.port}...")
     print(f"  Open: http://localhost:{args.port}")
     print(f"  Press Ctrl+C to stop")
