@@ -243,11 +243,12 @@ def cmd_project(args):
     """Build or rebuild the Kùzu graph projection."""
     proj_script = PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"
     _check_script(proj_script, "kuzu_projection.py")
-    db_path = str(Path(args.data_root) / "graph" / "ais_rts.kuzudb")
-    _run_subprocess([sys.executable, str(proj_script),
-                     "--data-root", args.data_root,
-                     "--db-path", db_path],
-                    "graph projection")
+    # Resolve to absolute paths so the subprocess always finds files
+    abs_data = str(Path(args.data_root).resolve())
+    abs_db = str(Path(abs_data) / "graph" / "ais_rts.kuzudb")
+    subprocess.run([sys.executable, str(proj_script),
+                    "--data-root", abs_data,
+                    "--db-path", abs_db])
 
 
 def cmd_status(args):
