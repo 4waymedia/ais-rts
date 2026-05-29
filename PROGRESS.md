@@ -361,11 +361,83 @@
 - [x] `.gitignore` — `tests/fixtures/*` ignored except sample_project_basic + expected
 - [x] Dashboard: test projects appear automatically in multi-project table (source_type=github)
 
+### Phase 25 — Graph Architecture Refactor
+*(See docs/25_graph_architecture_refactor.md for full plan)*
+
+**Core Problem:** The Kùzu graph projection (`kuzu_projection.py`) and the graph API (`route.ts`) did not share a reliable contract — mismatched table names, relationship types, and DB paths. `LIKELY_IMPACTS` edge explosion (millions of weak inferred edges) destroyed projection performance.
+
+**Design Principle (Going Forward):** AIS-RTS should store facts, not guesses. Impact analysis should be computed at query time via bounded traversal over factual edges.
+
+#### Sprint 1 — Graph Contract Repair (COMPLETE)
+- [x] Create `src/graph/graph_registry.py` — canonical single source of truth for 15 node types and 14 relationship types
+- [x] Remove `LIKELY_IMPACTS` from `graph_schema.py` `REL_SCHEMAS`
+- [x] Remove `LIKELY_IMPACTS` from `kuzu_projection.py` `REL_TABLES` (retained for `--graph-mode full` only)
+- [x] Import `NODE_TYPES`, `RELATIONSHIP_TYPES`, `DEFAULT_DB_PATH` from registry in `kuzu_projection.py`
+- [x] Fix `route.ts` bugs:
+  - [x] Correct DB path: `data/graph/ais_rts.kuzudb` → `.ais-rts/data/graph/graph.kuzudb`
+  - [x] Replace hardcoded 13-name rel skip list with canonical `RELATIONSHIP_TYPES`
+  - [x] Query ALL 14 relationship types (was only 4: BelongsTo, Defines, Imports, LikelyImpacts)
+  - [x] Fix `${limit}` template literal nesting bug in embedded Python string
+  - [x] Add `os.path.exists()` check before connecting to DB
+  - [x] Extract reusable `runPythonScript()` helper
+  - [x] Add `db_not_found` error handling
+- [x] Create `frontend/src/app/api/ais-rts/graph/health/route.ts` — health endpoint (`GET /api/ais-rts/graph/health`)
+  - [x] Cross-checks expected tables against actual Kùzu tables
+  - [x] Returns node/rel counts, missing_expected_tables, unexpected_tables
+- [x] Inline canonical registry constants in TypeScript (mirrors Python `graph_registry.py`)
+
+#### Sprint 2 — Bounded Traversal (PLANNED)
+**Goal:** Add query-time impact analysis using existing factual edges. Replace massive stored `LIKELY_IMPACTS` with computed, explainable traversal results.
+- [ ] Create `src/scope/traversal.py` — bounded graph traversal engine
+- [ ] Implement traversal controls:
+  - [ ] `max_depth` — limit traversal depth (default: 3)
+  - [ ] `max_nodes` — limit total visited nodes (default: 150)
+  - [ ] `visited_set` — cycle detection and prevention
+  - [ ] `edge_type_allowlist` — only traverse allowed edge types
+  - [ ] `stop_conditions` — halt at external_dependency, vendor, node_modules, etc.
+- [ ] Support traversal directions: forward, reverse, both
+- [ ] Return explainable paths with source → intermediate → target chains
+- [ ] Expose as scope API endpoint for runtime impact queries
+- [ ] Default edge allowlist: DEFINES, IMPORTS, USES_CONFIG, USES_ENTITY, BINDS_TO, DEPENDS_ON_FILE
+
+#### Sprint 3 — Actual Usage Edges (PLANNED)
+**Goal:** Add fine-grained edges (CALLS, INSTANTIATES, EXTENDS) incrementally, starting with the highest-value ones.
+- [ ] `CALLS` — Function → Function (function A calls function B)
+  - [ ] AST-based call detection in Python symbol extractor
+  - [ ] Resolve calls to symbol definitions where possible
+  - [ ] Project CALLS edges into Kùzu graph
+  - [ ] Add reverse caller query to scope engine
+- [ ] `INSTANTIATES` — Function → Class (function instantiates this class)
+- [ ] `EXTENDS` — Class → Class (class extends another class)
+- [ ] `READS_CONFIG` / `USES_ENTITY` refinements (granular per-symbol tracking)
+- [ ] Register all new edge types in `graph_registry.py` and TypeScript
+
+#### Sprint 4 — GraphViewer Update (PLANNED)
+**Goal:** Frontend reflects the stabilized, correct graph with all 14 edge types and traversal result support.
+- [ ] Render all 14 relationship edge types with distinct colors/styles
+- [ ] Visually distinguish stored factual edges from computed traversal results
+- [ ] Add edge type filters (checkboxes per edge type)
+- [ ] Add depth controls for traversal queries
+- [ ] Show explainable paths in UI (source → intermediate → target)
+- [ ] Update legend to reflect all edge types
+
+#### Files Changed (Sprint 1)
+| File | Action |
+|------|--------|
+| `src/graph/graph_registry.py` | **NEW** |
+| `src/graph/graph_schema.py` | MODIFIED |
+| `src/graph/kuzu_projection.py` | MODIFIED |
+| `frontend/src/app/api/ais-rts/graph/route.ts` | REWRITTEN |
+| `frontend/src/app/api/ais-rts/graph/health/route.ts` | **NEW** |
+| `docs/25_graph_architecture_refactor.md` | **NEW** |
+
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
 - [ ] `ais-rts doctor` (validate environment)
-- [ ] Load testing + final performance tuning
+- [ ] Sprint 2: Bounded traversal (query-time impact analysis)
+- [ ] Sprint 3: Actual usage edges (CALLS, INSTANTIATES, EXTENDS)
+- [ ] Sprint 4: GraphViewer update
 
 
 ├── README.md
