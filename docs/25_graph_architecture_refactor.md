@@ -1,6 +1,6 @@
 # Graph Architecture Refactor Plan
 
-**Status:** Sprint 1, 2, & 3 (CALLS) Complete — Sprint 4 Planned  
+**Status:** All 4 Sprints Complete  
 **Created:** 2026-05-29  
 **Branch:** `fix/graph-contract`  
 **Goal:** Restore speed + correctness before expanding intelligence.
@@ -90,15 +90,24 @@ The Kùzu graph projection (`kuzu_projection.py`) and the graph API (`route.ts`)
 
 ---
 
-### Sprint 4 — GraphViewer Update (PLANNED)
+### Sprint 4 — GraphViewer Update (COMPLETE)
 **Focus:** Frontend reflects the stabilized, correct graph.
 
 | # | Task | Files | Status |
 |---|------|-------|--------|
-| 4.1 | Update `GraphViewer.tsx` edge type rendering (all 14 real types) | `frontend/src/components/GraphViewer.tsx` | [ ] |
-| 4.2 | Distinguish stored factual edges from traversal results | `GraphViewer.tsx` | [ ] |
-| 4.3 | Add edge type filters and depth controls | `GraphViewer.tsx` | [ ] |
-| 4.4 | Show explainable paths in UI | `GraphViewer.tsx` | [ ] |
+| 4.1 | Update `GraphViewer.tsx` edge type rendering (all 16 edge types) | `frontend/src/components/GraphViewer.tsx` | [x] |
+| 4.2 | Distinguish stored factual edges from traversal results | `GraphViewer.tsx` | [x] |
+| 4.3 | Add edge type filters and depth controls | `GraphViewer.tsx` | [x] |
+| 4.4 | Show explainable paths in UI | `GraphViewer.tsx` | [x] |
+
+**Acceptance Criteria:**
+- [x] 16 edge types with distinct colors via `EDGE_COLORS` + `EDGE_STYLES` (dash/width per type)
+- [x] Traversal result edges visually distinguished (dotted + rose color)
+- [x] Checkbox filters per edge type with Eye/EyeOff show-all/hide-all buttons
+- [x] Depth 1–4 selector for impact analysis queries
+- [x] Explainable path toggle per impact candidate (edge chain + confidence %)
+- [x] Dynamic `buildStylesheet()` applies per-edge-type visibility in real-time
+- [x] Legend updated: 8 edge types (was 3)
 
 ---
 
