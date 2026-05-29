@@ -418,32 +418,24 @@
 - [ ] `EXTENDS` — Class → Class (class extends another class) — planned
 - [ ] `READS_CONFIG` / `USES_ENTITY` refinements (granular per-symbol tracking) — planned
 
-#### Sprint 4 — GraphViewer Update (PLANNED)
-**Goal:** Frontend reflects the stabilized, correct graph with all 14 edge types and traversal result support.
-- [ ] Render all 14 relationship edge types with distinct colors/styles
-- [ ] Visually distinguish stored factual edges from computed traversal results
-- [ ] Add edge type filters (checkboxes per edge type)
-- [ ] Add depth controls for traversal queries
-- [ ] Show explainable paths in UI (source → intermediate → target)
-- [ ] Update legend to reflect all edge types
-
-#### Files Changed (Sprint 1)
-| File | Action |
-|------|--------|
-| `src/graph/graph_registry.py` | **NEW** |
-| `src/graph/graph_schema.py` | MODIFIED |
-| `src/graph/kuzu_projection.py` | MODIFIED |
-| `frontend/src/app/api/ais-rts/graph/route.ts` | REWRITTEN |
-| `frontend/src/app/api/ais-rts/graph/health/route.ts` | **NEW** |
-| `docs/25_graph_architecture_refactor.md` | **NEW** |
+#### Sprint 4 — GraphViewer Update (COMPLETE)
+**Goal:** Frontend reflects the stabilized, correct graph with all 16 edge types and traversal result support.
+- [x] Render all 16 edge types (15 stored + LIKELY_IMPACTS) with distinct colors via `EDGE_COLORS` + `EDGE_STYLES` (dash/width per type)
+- [x] Visually distinguish stored factual edges from computed traversal results (dotted + rose color for traversal edges)
+- [x] Add edge type filters (checkboxes per edge type with Eye/EyeOff show-all/hide-all)
+- [x] Add depth controls for traversal queries (Depth 1–4 selector)
+- [x] Show explainable paths in UI (toggle per impact candidate, edge chain + confidence %)
+- [x] Dynamic `buildStylesheet()` applies per-edge-type visibility in real-time
+- [x] Update legend with 8 edge types displayed (was 3)
+- [x] `GraphViewer.tsx` rewritten — `EDGE_COLORS`, `EDGE_STYLES`, `EDGE_LABELS` maps for all 16 types
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
 - [ ] `ais-rts doctor` (validate environment)
-- [ ] Sprint 2: Bounded traversal (query-time impact analysis)
-- [ ] Sprint 3: Actual usage edges (CALLS, INSTANTIATES, EXTENDS)
-- [ ] Sprint 4: GraphViewer update
+- [ ] INSTANTIATES / EXTENDS edge extraction
+- [ ] READS_CONFIG / USES_ENTITY per-symbol refinement
+- [ ] Reverse caller query in scope engine
 
 
 ├── README.md
