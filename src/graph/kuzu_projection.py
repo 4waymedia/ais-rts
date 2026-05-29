@@ -197,10 +197,19 @@ class KuzuProjection:
     def open(self, recreate: bool = True) -> None:
         """Open (or recreate) the Kùzu database."""
         if recreate and self.db_path.exists():
-            if self.db_path.is_dir():
-                shutil.rmtree(self.db_path)
-            else:
-                self.db_path.unlink()
+            try:
+                if self.db_path.is_dir():
+                    shutil.rmtree(self.db_path)
+                else:
+                    self.db_path.unlink()
+            except (OSError, PermissionError):
+                # Locked by a previous run — clean up to a temp name
+                stale = self.db_path.parent / f"{self.db_path.name}.stale"
+                try:
+                    self.db_path.rename(stale)
+                    shutil.rmtree(stale, ignore_errors=True)
+                except OSError:
+                    pass
             print(f"  Removed existing database: {self.db_path}")
 
         print(f"  Creating Kùzu database at: {self.db_path}")
