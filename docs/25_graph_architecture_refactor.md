@@ -1,6 +1,6 @@
 # Graph Architecture Refactor Plan
 
-**Status:** Sprint 1 Complete — Sprint 2 Planned  
+**Status:** Sprint 1 & 2 Complete — Sprint 3 Planned  
 **Created:** 2026-05-29  
 **Branch:** `fix/graph-contract`  
 **Goal:** Restore speed + correctness before expanding intelligence.
@@ -44,21 +44,28 @@ The Kùzu graph projection (`kuzu_projection.py`) and the graph API (`route.ts`)
 
 ---
 
-### Sprint 2 — Bounded Traversal (PLANNED)
+### Sprint 2 — Bounded Traversal (COMPLETE)
 **Focus:** Add query-time impact analysis using existing factual edges.
 
 | # | Task | Files | Status |
 |---|------|-------|--------|
-| 2.1 | Implement bounded traversal function | `src/scope/traversal.py` (NEW) | [ ] |
-| 2.2 | Add traversal controls (max_depth, max_nodes, visited_set, edge allowlist, stop conditions) | `src/scope/traversal.py` | [ ] |
-| 2.3 | Expose traversal as scope API endpoint | `src/scope/__init__.py`, `route.ts` | [ ] |
-| 2.4 | Return explainable paths with confidence scores | `src/scope/traversal.py` | [ ] |
+| 2.1 | Implement bounded traversal function | `src/scope/traversal.py` (NEW) | [x] |
+| 2.2 | Add traversal controls (max_depth, max_nodes, max_edges, visited_set, edge allowlist, stop conditions) | `src/scope/traversal.py` | [x] |
+| 2.3 | Expose traversal as scope API endpoint | `frontend/src/app/api/ais-rts/traverse/route.ts` (NEW) | [x] |
+| 2.4 | Return explainable paths with confidence scores | `src/scope/traversal.py` | [x] |
 
 **Acceptance Criteria:**
-- Given a file/symbol, returns bounded impact map with paths
-- Cycle detection prevents infinite recursion
-- Edge allowlists control traversal scope
-- `max_depth`, `max_nodes`, and `visited_set` enforced
+- [x] Given a file/symbol, returns bounded impact map with paths
+- [x] Cycle detection prevents infinite recursion
+- [x] Edge allowlists control traversal scope (default 8 types, expanded 13)
+- [x] `max_depth`, `max_nodes`, `max_edges`, and `visited_set` enforced
+- [x] `NeighborEntry` dataclass replaces fragile `REV_` string prefix
+- [x] `NodeCacheEntry` + UNION query optimization for node type resolution
+- [x] `TraversalStats` summary with nodes_by_type and edges_by_type
+- [x] `EDGE_TYPE_WEIGHTS` for weighted impact ranking
+- [x] `traversal_to_impact_candidates()` as direct `LIKELY_IMPACTS` replacement
+- [x] Context manager support (`with BoundedGraphTraversal(...) as t:`)
+- [x] CLI: `python -m src.scope.traversal --seed file_xxx --impact`
 
 ---
 
@@ -168,12 +175,17 @@ Returns:
 - [x] **1.5** Add `GET /api/ais-rts/graph/health` endpoint
 - [x] **1.6** Inline canonical registry constants in TypeScript
 
-#### Sprint 2 — Bounded Traversal (PLANNED)
+#### Sprint 2 — Bounded Traversal (COMPLETE)
 
-- [ ] **2.1** Create `src/scope/traversal.py`
-- [ ] **2.2** Implement `traverse_graph()` with controls
-- [ ] **2.3** Add scope API endpoint
-- [ ] **2.4** Return explainable paths
+- [x] **2.1** Create `src/scope/traversal.py` — BFS traversal engine with hard controls
+- [x] **2.2** Implement traversal controls (max_depth, max_nodes, max_edges, visited_set, edge allowlist, stop conditions)
+- [x] **2.3** Add traversal API endpoint (`GET /api/ais-rts/traverse?seed=...&impact=true`)
+- [x] **2.4** Return explainable paths with confidence scores
+- [x] **2.5** NeighborEntry dataclass (replaces fragile REV_ prefix)
+- [x] **2.6** NodeCacheEntry + UNION query optimization
+- [x] **2.7** TraversalStats summary
+- [x] **2.8** EDGE_TYPE_WEIGHTS for weighted impact ranking
+- [x] **2.9** traversal_to_impact_candidates() — LIKELY_IMPACTS replacement
 
 #### Sprint 3 — Actual Usage Edges (PLANNED)
 

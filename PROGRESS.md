@@ -386,19 +386,24 @@
   - [x] Returns node/rel counts, missing_expected_tables, unexpected_tables
 - [x] Inline canonical registry constants in TypeScript (mirrors Python `graph_registry.py`)
 
-#### Sprint 2 — Bounded Traversal (PLANNED)
+#### Sprint 2 — Bounded Traversal (COMPLETE)
 **Goal:** Add query-time impact analysis using existing factual edges. Replace massive stored `LIKELY_IMPACTS` with computed, explainable traversal results.
-- [ ] Create `src/scope/traversal.py` — bounded graph traversal engine
-- [ ] Implement traversal controls:
-  - [ ] `max_depth` — limit traversal depth (default: 3)
-  - [ ] `max_nodes` — limit total visited nodes (default: 150)
-  - [ ] `visited_set` — cycle detection and prevention
-  - [ ] `edge_type_allowlist` — only traverse allowed edge types
-  - [ ] `stop_conditions` — halt at external_dependency, vendor, node_modules, etc.
-- [ ] Support traversal directions: forward, reverse, both
-- [ ] Return explainable paths with source → intermediate → target chains
-- [ ] Expose as scope API endpoint for runtime impact queries
-- [ ] Default edge allowlist: DEFINES, IMPORTS, USES_CONFIG, USES_ENTITY, BINDS_TO, DEPENDS_ON_FILE
+- [x] Create `src/scope/traversal.py` — bounded BFS traversal engine with hard controls
+- [x] Implement traversal controls:
+  - [x] `max_depth` — limit traversal depth (default: 3)
+  - [x] `max_nodes` — limit total visited nodes (default: 150)
+  - [x] `visited_set` — cycle detection and prevention via BFS visited set
+  - [x] `edge_type_allowlist` — only traverse allowed edge types (default: 8 types)
+  - [x] `stop_conditions` — halt at external_dependency, vendor, node_modules, .venv, etc.
+- [x] Support traversal directions: forward, reverse, both
+- [x] Return explainable `TraversalPath` objects with source → intermediate → target chains
+- [x] `traversal_to_impact_candidates()` — ranked, explainable LIKELY_IMPACTS replacement
+- [x] Expose as API endpoint: `GET /api/ais-rts/traverse?seed=...&depth=3&impact=true`
+- [x] Default edge allowlist: DEFINES, IMPORTS, USES_CONFIG, USES_ENTITY, BINDS_TO, DEPENDS_ON_FILE
+- [x] Expanded allowlist option (`--expanded` / `?expanded=true`): adds DEPENDS_ON_PKG, HAS_SEMANTICS, SYMBOL_HAS_SEMANTICS, BELONGS_TO, CONTAINS
+- [x] Confidence scoring: forward edges 1.0, reverse 0.85, degrading with depth
+- [x] CLI: `python -m src.scope.traversal --seed file_xxx --impact`
+- [x] Stop conditions: per-node-type (ExternalDependency, semantics) and per-path-pattern
 
 #### Sprint 3 — Actual Usage Edges (PLANNED)
 **Goal:** Add fine-grained edges (CALLS, INSTANTIATES, EXTENDS) incrementally, starting with the highest-value ones.
