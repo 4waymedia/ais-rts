@@ -63,6 +63,7 @@ RELATIONSHIP_TYPES: List[str] = [
     "SYMBOL_HAS_SEMANTICS",  # Symbol → SymbolSemantics (symbol has these semantics)
     "DEPENDS_ON_PKG",        # Import → ExternalDependency (import resolves to external pkg)
     "DEPENDS_ON_FILE",       # File → File (file depends on another file)
+    "CALLS",                 # File → File (file A calls a function defined in file B)
 ]
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -82,8 +83,8 @@ RELATIONSHIP_TABLE_SET: FrozenSet[str] = frozenset(RELATIONSHIP_TYPES)
 
 # Future actual-usage edge types (Sprint 3 — NOT YET PROJECTED)
 # These will be added incrementally after graph contract is stable:
+# NOTE: CALLS is now an active stored edge (moved to RELATIONSHIP_TYPES in Sprint 3)
 FUTURE_USAGE_EDGES: List[str] = [
-    "CALLS",           # Function → Function (function A calls function B)
     "INSTANTIATES",    # Function → Class (function instantiates this class)
     "EXTENDS",         # Class → Class (class extends another class)
     "IMPLEMENTS",      # Class → Interface (class implements this interface)
@@ -128,6 +129,7 @@ EDGE_LABEL_MAP: Dict[str, str] = {
     "DEPENDS_ON_PKG": "depends on pkg",
     "DEPENDS_ON_FILE": "depends on file",
     "LIKELY_IMPACTS": "likely impacts",
+    "CALLS": "calls",
 }
 
 # ── DB Path Resolution ───────────────────────────────────────────────────────

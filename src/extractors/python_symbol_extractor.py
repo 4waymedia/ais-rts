@@ -49,6 +49,9 @@ class SymbolVisitor(ast.NodeVisitor):
         self.symbols: List[Dict[str, Any]] = []
         self.current_class: Optional[str] = None
         self.current_function_stack: List[str] = []
+        # Sprint 3: call tracking
+        self.calls: List[Dict[str, Any]] = []
+        self._call_id_counter = 0
 
     # -------------------------------------------------------------------------
     # General helpers
@@ -236,6 +239,79 @@ class SymbolVisitor(ast.NodeVisitor):
         self.generic_visit(node)
         self.current_function_stack.pop()
 
+    def visit_Call(self, node: ast.Call) -> None:
+        """Track function/method calls within functions and methods."""
+        # Only track calls that occur inside a function/method body
+        if not self.current_class and not self.current_function_stack:
+            self.generic_visit(node)
+            return
+
+        # Determine the caller: the innermost function on the stack
+        if self.current_function_stack:
+            caller_name = self._build_qualified_name(self.current_function_stack[-1])
+        elif self.current_class:
+            # Class-level call (e.g., in a class body, not inside a method)
+            self.generic_visit(node)
+            return
+        else:
+            self.generic_visit(node)
+            return
+
+        # Determine the callee from the call expression
+        callee_expr, callee_qualified = self._resolve_call_target(node.func)
+
+        if callee_expr:
+            self._call_id_counter += 1
+            call_id = f"call_{self._make_symbol_id(caller_name + '->' + callee_expr, 'call', node.lineno)}"
+
+            call_record = {
+                "call_id": call_id,
+                "file_id": self.file_id,
+                "caller_qualified_name": caller_name,
+                "callee_expression": callee_expr,
+                "callee_qualified_name": callee_qualified,
+                "start_line": node.lineno,
+            }
+            self.calls.append(call_record)
+
+        self.generic_visit(node)
+
+    def _resolve_call_target(self, func_node: ast.AST) -> tuple:
+        """Resolve a call's target to a string expression and optional qualified name.
+        
+        Returns:
+            (expression_string, qualified_name_or_None)
+        """
+        if isinstance(func_node, ast.Name):
+            # Simple call: foo()
+            return (func_node.id, func_node.id)
+
+        if isinstance(func_node, ast.Attribute):
+            # Method/attribute call: obj.method() or module.func()
+            parts = []
+            current = func_node
+            while isinstance(current, ast.Attribute):
+                parts.insert(0, current.attr)
+                current = current.value
+            if isinstance(current, ast.Name):
+                parts.insert(0, current.id)
+                full = ".".join(parts)
+                return (full, full)
+            # Fallback: just the attribute chain without a root name
+            full = ".".join(parts)
+            return (full, None)
+
+        if isinstance(func_node, ast.Subscript):
+            # Subscripted call: dict['key']() — skip for now
+            return (None, None)
+
+        if isinstance(func_node, ast.Call):
+            # Chained call: foo()() — skip the inner resolution
+            return (None, None)
+
+        # Lambdas, comprehensions, etc. — skip
+        return (None, None)
+
     def visit_Assign(self, node: ast.Assign) -> None:
         """Extract only module-level constants from simple assignments."""
         if self.current_class or self.current_function_stack:
@@ -294,17 +370,19 @@ class SymbolVisitor(ast.NodeVisitor):
 
 class PythonSymbolExtractor:
     """
-    Extracts Python symbols from files discovered by the AIS-RTS file scanner.
+    Extracts Python symbols and function calls from files discovered by the AIS-RTS file scanner.
     """
 
     def __init__(self, project_root: str, files_metadata: List[Dict[str, Any]]):
         self.project_root = Path(project_root).resolve()
         self.files_metadata = files_metadata
         self.symbols: List[Dict[str, Any]] = []
+        self.calls: List[Dict[str, Any]] = []
 
     def extract(self) -> List[Dict[str, Any]]:
         """Extract symbols from all Python files in the provided file metadata."""
         self.symbols = []
+        self.calls = []
 
         for file_info in self.files_metadata:
             if file_info.get("extension") != ".py":
@@ -320,8 +398,12 @@ class PythonSymbolExtractor:
 
         return self.symbols
 
+    def extract_calls(self) -> List[Dict[str, Any]]:
+        """Extract function calls from all Python files (must call extract() first)."""
+        return self.calls
+
     def _process_file(self, file_path: Path, file_info: Dict[str, Any]) -> None:
-        """Parse a Python file and collect its symbols."""
+        """Parse a Python file and collect its symbols and calls."""
         try:
             source = file_path.read_text(encoding="utf-8", errors="replace")
             tree = ast.parse(source, filename=str(file_path))
@@ -333,6 +415,7 @@ class PythonSymbolExtractor:
             )
             visitor.visit(tree)
             self.symbols.extend(visitor.symbols)
+            self.calls.extend(visitor.calls)
         except SyntaxError as error:
             print(f"Syntax error parsing {file_path}: {error}")
         except Exception as error:
@@ -355,6 +438,16 @@ class PythonSymbolExtractor:
 
         with out_path.open("w", encoding="utf-8") as file:
             json.dump(self.symbols, file, indent=2)
+
+        return out_path
+
+    def save_calls(self, output_dir: str) -> Path:
+        """Save extracted calls to calls.json and return the output path."""
+        out_path = Path(output_dir) / "calls.json"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+
+        with out_path.open("w", encoding="utf-8") as file:
+            json.dump(self.calls, file, indent=2)
 
         return out_path
 
