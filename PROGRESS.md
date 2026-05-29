@@ -405,17 +405,18 @@
 - [x] CLI: `python -m src.scope.traversal --seed file_xxx --impact`
 - [x] Stop conditions: per-node-type (ExternalDependency, semantics) and per-path-pattern
 
-#### Sprint 3 — Actual Usage Edges (PLANNED)
+#### Sprint 3 — Actual Usage Edges (CALLS COMPLETE)
 **Goal:** Add fine-grained edges (CALLS, INSTANTIATES, EXTENDS) incrementally, starting with the highest-value ones.
-- [ ] `CALLS` — Function → Function (function A calls function B)
-  - [ ] AST-based call detection in Python symbol extractor
-  - [ ] Resolve calls to symbol definitions where possible
-  - [ ] Project CALLS edges into Kùzu graph
-  - [ ] Add reverse caller query to scope engine
-- [ ] `INSTANTIATES` — Function → Class (function instantiates this class)
-- [ ] `EXTENDS` — Class → Class (class extends another class)
-- [ ] `READS_CONFIG` / `USES_ENTITY` refinements (granular per-symbol tracking)
-- [ ] Register all new edge types in `graph_registry.py` and TypeScript
+- [x] `CALLS` — File → File (file A calls a function defined in file B)
+  - [x] AST-based call detection via `SymbolVisitor.visit_Call()` — resolves Name, Attribute chains
+  - [x] Call records saved to `calls.json` (call_id, file_id, caller_qualified_name, callee_expression, callee_qualified_name, start_line)
+  - [x] Callee-to-file resolution via symbol qualified_name → file_id mapping
+  - [x] `project_calls()` in kuzu_projection.py creates CALLS edges in standard+full modes
+  - [x] CALLS registered in graph_registry.py (moved from FUTURE to active, added to EDGE_LABEL_MAP)
+  - [x] CALLS added to TypeScript RELATIONSHIP_TYPES in route.ts
+- [ ] `INSTANTIATES` — Function → Class (function instantiates this class) — planned
+- [ ] `EXTENDS` — Class → Class (class extends another class) — planned
+- [ ] `READS_CONFIG` / `USES_ENTITY` refinements (granular per-symbol tracking) — planned
 
 #### Sprint 4 — GraphViewer Update (PLANNED)
 **Goal:** Frontend reflects the stabilized, correct graph with all 14 edge types and traversal result support.

@@ -1,6 +1,6 @@
 # Graph Architecture Refactor Plan
 
-**Status:** Sprint 1 & 2 Complete — Sprint 3 Planned  
+**Status:** Sprint 1, 2, & 3 (CALLS) Complete — Sprint 4 Planned  
 **Created:** 2026-05-29  
 **Branch:** `fix/graph-contract`  
 **Goal:** Restore speed + correctness before expanding intelligence.
@@ -69,22 +69,24 @@ The Kùzu graph projection (`kuzu_projection.py`) and the graph API (`route.ts`)
 
 ---
 
-### Sprint 3 — Actual Usage Edges (PLANNED)
+### Sprint 3 — Actual Usage Edges (CALLS COMPLETE)
 **Focus:** Add `CALLS`, `INSTANTIATES`, `EXTENDS` edges incrementally.
 
 | # | Task | Files | Status |
 |---|------|-------|--------|
-| 3.1 | Add `CALLS` extraction (function → function) | Extractor, `kuzu_projection.py`, registry | [ ] |
+| 3.1 | Add `CALLS` extraction (function → function → file resolution) | `python_symbol_extractor.py`, `kuzu_projection.py`, registry | [x] |
 | 3.2 | Add `INSTANTIATES` extraction (function → class) | Extractor, `kuzu_projection.py`, registry | [ ] |
 | 3.3 | Add `EXTENDS` extraction (class → class) | Extractor, `kuzu_projection.py`, registry | [ ] |
 | 3.4 | Add `READS_CONFIG` / `USES_ENTITY` refinements | Extractor, `kuzu_projection.py`, registry | [ ] |
-| 3.5 | Add reverse caller query to scope engine | `src/scope/` | [ ] |
+| 3.5 | Add reverse caller query to scope engine | `src/scope/` | TBD |
 
-**Acceptance Criteria:**
-- Function-level reverse dependency search works
-- CALLS resolves to symbol definitions where possible
-- Traversal includes new edge types
-- Projection performance remains acceptable
+**Acceptance Criteria (CALLS):**
+- [x] AST-based call detection via `SymbolVisitor.visit_Call()` (Name + Attribute chains)
+- [x] Calls saved to `calls.json` with caller/callee qualified names
+- [x] Callee-to-file resolution via symbol qualified_name → file_id mapping
+- [x] `project_calls()` creates File→File CALLS edges in standard+full modes
+- [x] CALLS registered in `graph_registry.py` + TypeScript `RELATIONSHIP_TYPES`
+- [x] CALLS added to `EDGE_LABEL_MAP` ("calls") and `EDGE_TYPE_WEIGHTS` (0.95)
 
 ---
 

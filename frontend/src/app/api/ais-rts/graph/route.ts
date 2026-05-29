@@ -44,6 +44,7 @@ const RELATIONSHIP_TYPES = [
   "SYMBOL_HAS_SEMANTICS",
   "DEPENDS_ON_PKG",
   "DEPENDS_ON_FILE",
+  "CALLS",
 ];
 
 // Relationship types that should NOT be treated as node tables

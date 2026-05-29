@@ -184,6 +184,12 @@ REL_TABLES = [
         "File",
         "relationship_id STRING",
     ),
+    (
+        "CALLS",
+        "File",
+        "File",
+        "caller_qualified_name STRING, callee_expression STRING, callee_qualified_name STRING, start_line UINT32",
+    ),
 ]
 
 
@@ -799,6 +805,69 @@ class KuzuProjection:
             ["relationship_id"],
         )
 
+    def project_calls(self) -> int:
+        """Project File → File CALLS relationships from extracted calls.json.
+        
+        Each call record has: call_id, file_id, caller_qualified_name,
+        callee_expression, callee_qualified_name, start_line.
+        
+        The edge connects file A (where the call happens) to file B
+        (where the callee is defined), based on symbol resolution.
+        For now, we create File→File edges using file_id as both source
+        and the callee resolution target. When a callee can be resolved
+        to a known file_id via the graph, we use that; otherwise self-referencing
+        edges are skipped.
+        """
+        calls = self.load_json("calls.json")
+        if not calls:
+            return 0
+
+        # Build caller file → callee file mapping via symbol resolution
+        # First, load all symbols to resolve callee names to file_ids
+        symbols = self.load_json("symbols.json")
+        name_to_file: Dict[str, str] = {}
+        for s in symbols:
+            qname = s.get("qualified_name", "")
+            if qname:
+                name_to_file[qname] = s.get("file_id", "")
+
+        rels = []
+        for c in calls:
+            caller_file = c.get("file_id", "")
+            callee_qname = c.get("callee_qualified_name", "")
+
+            # Try to resolve callee to a file via symbol lookup
+            target_file = ""
+            if callee_qname and callee_qname in name_to_file:
+                target_file = name_to_file[callee_qname]
+
+            # If callee is external (no file_id resolution), skip
+            if not target_file:
+                continue
+
+            # Don't create self-referencing edges unless it's a recursive call pattern
+            if caller_file == target_file:
+                continue
+
+            rels.append({
+                "file_id": caller_file,
+                "target_id": target_file,
+                "caller_qualified_name": c.get("caller_qualified_name", ""),
+                "callee_expression": c.get("callee_expression", ""),
+                "callee_qualified_name": callee_qname,
+                "start_line": c.get("start_line", 0),
+            })
+
+        return self.insert_relationships(
+            "CALLS",
+            "File",
+            "File",
+            rels,
+            "file_id",
+            "target_id",
+            ["caller_qualified_name", "callee_expression", "callee_qualified_name", "start_line"],
+        )
+
     # ── Main Projection ─────────────────────────────────────────────────────
 
     def project_all(self, graph_mode: str = "standard") -> Dict[str, int]:
@@ -849,6 +918,12 @@ class KuzuProjection:
             stats["DEPENDS_ON_FILE"] = self.project_file_dependencies()
         else:
             stats["DEPENDS_ON_FILE"] = 0
+
+        # Sprint 3: CALLS edge projection (File→File from function call extraction)
+        if graph_mode in {"standard", "full"}:
+            stats["CALLS"] = self.project_calls()
+        else:
+            stats["CALLS"] = 0
 
         if graph_mode == "full":
             stats["LIKELY_IMPACTS"] = self.project_likely_impacts()
