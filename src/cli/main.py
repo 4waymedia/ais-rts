@@ -16,6 +16,17 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 
+# Project-local AIS-RTS artifacts should live under .ais-rts/ by default.
+# Kùzu 0.11.3 on Windows can crash for the specific filename
+# `ais_rts.kuzudb` in some project paths, so use a neutral filename.
+DEFAULT_DATA_ROOT = ".ais-rts/data"
+DEFAULT_GRAPH_DB_NAME = "graph.kuzudb"
+
+
+def _default_db_path(data_root: str) -> Path:
+    """Return the default Kùzu database path for a data root."""
+    return Path(data_root).resolve() / "graph" / DEFAULT_GRAPH_DB_NAME
+
 
 def _run_subprocess(cmd: list, description: str) -> int:
     """Run a subprocess and handle errors consistently."""
@@ -174,7 +185,7 @@ def cmd_init(args):
     """Bootstrap a project for AIS-RTS — creates .ais-rts/, scans, builds graph."""
     project_root = Path(args.project_root or ".").resolve()
     project_name = args.name or project_root.name
-    data_dir = str(Path(args.data_root or "data").resolve())
+    data_dir = str(Path(args.data_root or DEFAULT_DATA_ROOT).resolve())
 
     # Step 1: Create directory structure + config
     print(f"\n🚀 Bootstrapping AIS-RTS for: {project_name}")
@@ -203,7 +214,12 @@ def cmd_init(args):
     if not args.skip_scan:
         print(f"\n🔬 Scanning project...")
         scan_result = subprocess.run(
-            [sys.executable, str(PROJECT_ROOT / "scripts" / "run_all_extractors.py")],
+            [
+                sys.executable,
+                str(PROJECT_ROOT / "scripts" / "run_all_extractors.py"),
+                "--data-root",
+                data_dir,
+            ],
             capture_output=False, cwd=str(project_root), env=init_env,
         )
         if scan_result.returncode != 0:
@@ -214,8 +230,11 @@ def cmd_init(args):
         # Step 3: Build Kùzu graph
         if not args.skip_graph:
             print(f"\n🧠 Building Kùzu graph...")
+            graph_db = str(Path(data_dir) / "graph" / DEFAULT_GRAPH_DB_NAME)
             graph_result = subprocess.run(
-                [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py")],
+                [sys.executable, str(PROJECT_ROOT / "src" / "graph" / "kuzu_projection.py"),
+                 "--data-root", data_dir,
+                 "--db-path", graph_db],
                 capture_output=False, cwd=str(project_root), env=init_env,
             )
             if graph_result.returncode != 0:
@@ -248,7 +267,7 @@ def cmd_project(args):
     _check_script(proj_script, "kuzu_projection.py")
     # Resolve to absolute paths so the subprocess always finds files
     abs_data = str(Path(args.data_root).resolve())
-    abs_db = str(Path(abs_data) / "graph" / "ais_rts.kuzudb")
+    abs_db = str(Path(args.db_path).resolve()) if getattr(args, "db_path", None) else str(_default_db_path(abs_data))
     subprocess.run([sys.executable, str(proj_script),
                     "--data-root", abs_data,
                     "--db-path", abs_db])
@@ -544,13 +563,13 @@ def main():
 
     # analyze
     p_analyze = subparsers.add_parser("analyze", help="Run full extraction pipeline")
-    p_analyze.add_argument("--data-root", default="data", help="Data directory")
+    p_analyze.add_argument("--data-root", default=DEFAULT_DATA_ROOT, help=f"Data directory (default: {DEFAULT_DATA_ROOT})")
     p_analyze.set_defaults(func=cmd_analyze)
 
     # scope
     p_scope = subparsers.add_parser("scope", help="Resolve scope for a natural language query")
     p_scope.add_argument("request", help="Natural language request")
-    p_scope.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
+    p_scope.add_argument("--db-path", default=str(_default_db_path(DEFAULT_DATA_ROOT)))
     p_scope.add_argument("--output", "-o", default=None, help="Output file path")
     p_scope.add_argument("--verbose", "-v", action="store_true", help="Show intent analysis and strategy details")
     p_scope.add_argument("--format", "-f", choices=["json", "text", "markdown"], default="json",
@@ -570,7 +589,8 @@ def main():
 
     # project
     p_proj = subparsers.add_parser("project", help="Build/rebuild Kùzu graph projection")
-    p_proj.add_argument("--data-root", default="data")
+    p_proj.add_argument("--data-root", default=DEFAULT_DATA_ROOT)
+    p_proj.add_argument("--db-path", default=None, help="Kùzu database path (default: <data-root>/graph/graph.kuzudb)")
     p_proj.set_defaults(func=cmd_project)
 
     # status
@@ -606,7 +626,7 @@ def main():
     # search
     p_search = subparsers.add_parser("search", help="Semantic search (resolves scope from NL query)")
     p_search.add_argument("query", help="Natural language search query")
-    p_search.add_argument("--db-path", default="data/graph/ais_rts.kuzudb")
+    p_search.add_argument("--db-path", default=str(_default_db_path(DEFAULT_DATA_ROOT)))
     p_search.add_argument("--limit", type=int, default=10, help="Max results")
     p_search.set_defaults(func=cmd_search)
 

@@ -20,8 +20,9 @@
 #   - SymbolSemantics
 #   - ExternalDependency
 #
-# Relationship Tables:
-#   - CONTAINS (Folder → File, Folder → Folder)
+# Relationship Tables (stored factual edges only):
+#   - CONTAINS (Folder → File)
+#   - FOLDER_CONTAINS (Folder → Folder)
 #   - BELONGS_TO (File → Folder)
 #   - DEFINES (File → Symbol)
 #   - IMPORTS (File → Import)
@@ -32,9 +33,11 @@
 #   - BELONGS_TO_FEATURE (File → Feature)
 #   - HAS_SEMANTICS (File → FileSemantics)
 #   - SYMBOL_HAS_SEMANTICS (Symbol → SymbolSemantics)
-#   - DEPENDS_ON (Import → ExternalDependency)
-#   - LIKELY_IMPACTS (File → File, from derived relationships)
+#   - DEPENDS_ON_PKG (Import → ExternalDependency)
 #   - DEPENDS_ON_FILE (File → File, from resolved dependencies)
+#
+# NOTE: LIKELY_IMPACTS is NOT a stored edge. It is computed at query
+# time via bounded traversal (see Sprint 2 in refactor plan).
 #
 # Usage:
 #   python src/graph/kuzu_projection.py --data-root data
@@ -58,6 +61,11 @@ import kuzu
 import sys
 sys.path.insert(0, str(Path(__file__).parent))
 
+from graph_registry import (
+    NODE_TYPES,
+    RELATIONSHIP_TYPES,
+    DEFAULT_DB_PATH,
+)
 from graph_schema import (
     NODE_SCHEMAS,
     REL_SCHEMAS,
@@ -169,12 +177,6 @@ REL_TABLES = [
         "Import",
         "ExternalDependency",
         "",
-    ),
-    (
-        "LIKELY_IMPACTS",
-        "File",
-        "File",
-        "strength FLOAT, reason STRING, relationship_id STRING",
     ),
     (
         "DEPENDS_ON_FILE",
@@ -799,8 +801,18 @@ class KuzuProjection:
 
     # ── Main Projection ─────────────────────────────────────────────────────
 
-    def project_all(self) -> Dict[str, int]:
-        """Run full projection pipeline."""
+    def project_all(self, graph_mode: str = "standard") -> Dict[str, int]:
+        """Run graph projection pipeline.
+
+        Modes:
+          minimal: factual/core relationships only
+          standard: minimal + structural derived relationships (default)
+          full: includes broad inferred LIKELY_IMPACTS edges
+
+        LIKELY_IMPACTS is intentionally excluded from standard because real
+        projects can produce millions of weak inferred edges, turning Phase 12
+        into bulk ingestion rather than scope intelligence.
+        """
         stats = {}
 
         print("\n  Loading node tables...")
@@ -833,8 +845,16 @@ class KuzuProjection:
         stats["BELONGS_TO_FEATURE"] = self.project_file_feature_rels()
         stats["HAS_SEMANTICS"] = self.project_file_semantics_rels()
         stats["SYMBOL_HAS_SEMANTICS"] = self.project_symbol_semantics_rels()
-        stats["LIKELY_IMPACTS"] = self.project_likely_impacts()
-        stats["DEPENDS_ON_FILE"] = self.project_file_dependencies()
+        if graph_mode in {"standard", "full"}:
+            stats["DEPENDS_ON_FILE"] = self.project_file_dependencies()
+        else:
+            stats["DEPENDS_ON_FILE"] = 0
+
+        if graph_mode == "full":
+            stats["LIKELY_IMPACTS"] = self.project_likely_impacts()
+        else:
+            stats["LIKELY_IMPACTS"] = 0
+            print("    Skipped LIKELY_IMPACTS edges (use --graph-mode full to include)", flush=True)
 
         return stats
 
@@ -844,14 +864,20 @@ def main():
     parser.add_argument(
         "--data-root",
         type=str,
-        default="data",
-        help="Path to data directory (default: data)",
+        default=".ais-rts/data",
+        help="Path to data directory (default: .ais-rts/data)",
     )
     parser.add_argument(
         "--db-path",
         type=str,
-        default="data/graph/ais_rts.kuzudb",
-        help="Path to Kùzu database directory (default: data/graph/ais_rts.kuzudb)",
+        default=".ais-rts/data/graph/graph.kuzudb",
+        help="Path to Kùzu database directory (default: .ais-rts/data/graph/graph.kuzudb)",
+    )
+    parser.add_argument(
+        "--graph-mode",
+        choices=["minimal", "standard", "full"],
+        default="standard",
+        help="Projection mode: minimal/core, standard/structural (default), or full including LIKELY_IMPACTS",
     )
 
     args = parser.parse_args()
@@ -862,6 +888,7 @@ def main():
     print("=" * 60)
     print(f"  Data root: {args.data_root}")
     print(f"  Database path: {args.db_path}")
+    print(f"  Graph mode: {args.graph_mode}")
 
     projector = KuzuProjection(args.db_path, args.data_root)
 
@@ -870,7 +897,7 @@ def main():
         projector.create_schema()
 
         print("\n  Projecting data into graph...")
-        stats = projector.project_all()
+        stats = projector.project_all(args.graph_mode)
 
         elapsed = time.time() - start_time
 

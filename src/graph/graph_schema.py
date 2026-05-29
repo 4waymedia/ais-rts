@@ -233,13 +233,6 @@ REL_SCHEMAS: Dict[str, Dict[str, Any]] = {
         "to_key": "symbol_semantic_id",
         "properties": {},
     },
-    "LIKELY_IMPACTS": {
-        "from_node": "File",
-        "to_node": "File",
-        "from_key": "source_id",
-        "to_key": "target_id",
-        "properties": {"strength": "FLOAT", "reason": "STRING", "relationship_id": "STRING"},
-    },
     "DEPENDS_ON_FILE": {
         "from_node": "File",
         "to_node": "File",
