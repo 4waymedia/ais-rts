@@ -429,10 +429,37 @@
 - [x] Update legend with 8 edge types displayed (was 3)
 - [x] `GraphViewer.tsx` rewritten — `EDGE_COLORS`, `EDGE_STYLES`, `EDGE_LABELS` maps for all 16 types
 
+### Phase 26 — Optimization, Testing & System Verification
+*(See docs/26_optimization_plan.md for full plan)*
+
+**Goal:** Harden the codebase after Phase 25's graph architecture refactor. Clean up diagnostic artifacts, add tests for new code, verify end-to-end system health.
+
+#### Sprint 1 — Code Hygiene & Cleanup (COMPLETE)
+- [x] 1.1 Remove diagnostic files from repo root (7 files)
+- [x] 1.2 Remove diagnostic scripts from `src/` (3 files)
+- [x] 1.3 Fix stale DB path in `scope_engine.py`
+- [x] 1.4 Replace LIKELY_IMPACTS queries in scope engine with traversal
+- [x] 1.5 Fix `progressive_init.py` LIKELY_IMPACTS reference (no refs found — already clean)
+- [x] 1.6 Clean unused import in `kuzu_projection.py` (no unused import found)
+- [x] 1.7 Update `.gitignore`
+
+#### Sprint 2 — Testing (PLANNED)
+- [ ] 2.1 `tests/test_graph_registry.py` — registry constant validation
+- [ ] 2.2 `tests/test_traversal.py` — BFS engine unit tests
+- [ ] 2.3 `tests/test_calls_extraction.py` — AST call extraction tests
+- [ ] 2.4 `tests/test_contract_consistency.py` — Python/TS cross-verification
+- [ ] 2.5 Run existing test suite (regression check)
+
+#### Sprint 3 — Verification & Hardening (PLANNED)
+- [ ] 3.1 Pipeline smoke test (analyze → project → health → traverse → API)
+- [ ] 3.2 Build `ais-rts doctor` CLI
+- [ ] 3.3 Migrate scope engine from LIKELY_IMPACTS to traversal
+- [ ] 3.4 Performance baseline benchmark
+- [ ] 3.5 Documentation update
+
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)
 - [ ] Vector embedding search for semantic scope resolution
-- [ ] `ais-rts doctor` (validate environment)
 - [ ] INSTANTIATES / EXTENDS edge extraction
 - [ ] READS_CONFIG / USES_ENTITY per-symbol refinement
 - [ ] Reverse caller query in scope engine

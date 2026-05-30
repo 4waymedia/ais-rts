@@ -51,6 +51,13 @@ frontend/next-env.d.ts
 
 # Temp diagnostic files
 _diag_test_db
+check_phase*.py
+test_debug.py
+test_print.py
+output.txt
+src/test_config_usage.py
+src/test_data_entity_usage.py
+src/test_endpoint_usage.py
 
 # Cloned test project repos (from ais-rts test-projects add)
 tests/fixtures/*
