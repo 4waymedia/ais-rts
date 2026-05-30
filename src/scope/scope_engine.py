@@ -21,7 +21,9 @@ import kuzu
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "graph"))
 
+from graph_registry import DEFAULT_DB_PATH
 from graph_schema import NODE_SCHEMAS
+from traversal import BoundedGraphTraversal
 
 
 # ── Intent Classification ──────────────────────────────────────────────────
@@ -273,13 +275,23 @@ class ScopeResolver:
         )
         result["folder_id"] = rows[0][0] if (rows := folders) and rows else None
 
-        # Get likely impacts
-        impacts = self._execute(
-            f"MATCH (f:File)-[:LIKELY_IMPACTS]->(target:File) "
-            f"WHERE f.id = '{file_id}' "
-            f"RETURN target.id"
-        )
-        result["likely_impacts"] = [row[0] for row in impacts if row]
+        # Get likely impacts via bounded traversal (replaces old LIKELY_IMPACTS table)
+        try:
+            traversal = BoundedGraphTraversal(str(self.db_path))
+            traversal.open()
+            try:
+                impact_result = traversal.traversal_to_impact_candidates(
+                    seed_id=file_id,
+                    max_depth=3,
+                    max_nodes=100,
+                )
+                result["likely_impacts"] = [
+                    c["file_id"] for c in impact_result.get("impact_candidates", [])
+                ]
+            finally:
+                traversal.close()
+        except Exception:
+            result["likely_impacts"] = []
 
         return result
 
@@ -477,7 +489,7 @@ def main():
     parser.add_argument(
         "--db-path",
         type=str,
-        default="data/graph/ais_rts.kuzudb",
+        default=".ais-rts/data/graph/graph.kuzudb",
         help="Path to Kùzu database",
     )
     parser.add_argument(
