@@ -109,6 +109,8 @@ NODE_LABEL_MAP: Dict[str, str] = {
     "ExternalDependency": "id",
     "Project": "id",
     "Folder": "id",
+    "ConfigUsage": "id",
+    "DataEntityUsage": "id",
     "Info": "id",
 }
 

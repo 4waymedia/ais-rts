@@ -46,6 +46,7 @@ EDGE_TYPE_WEIGHTS: Dict[str, float] = {
     "BELONGS_TO": 0.4,
     "HAS_SEMANTICS": 0.4,
     "SYMBOL_HAS_SEMANTICS": 0.4,
+    "CALLS": 0.95,
 }
 
 # Forward-only edges (from→to relationship):
@@ -230,6 +231,7 @@ class TraversalResult:
         "visited_count",
         "max_depth_reached",
         "traversal_config",
+        "stats",
     )
 
     def __init__(self, seed_id: str):
@@ -310,33 +312,37 @@ class BoundedGraphTraversal:
         return value.replace("'", "''").replace("\\", "\\\\")
 
     def _resolve_node_info(self, node_id: str) -> Optional[NodeCacheEntry]:
-        """Resolve node type, label, and path in a single query batch.
-        
-        Uses a UNION query to check all node types at once, then
-        fetches label/path based on the resolved type. Results are cached.
+        """Resolve node type, label, and path. Results are cached.
+
+        Probes each node table individually since Kùzu v0.11 does not
+        reliably support UNION ALL across different node tables.
         """
         if node_id in self._node_cache:
             return self._node_cache[node_id]
 
         nid_escaped = self._escape(node_id)
 
-        # Build a UNION query across all node types to find the matching one
-        union_parts = [
-            f"MATCH (n:{nt} {{id: '{nid_escaped}'}}) RETURN '{nt}' AS ntype LIMIT 1"
-            for nt in NODE_TYPES
-        ]
-        union_query = " UNION ALL ".join(union_parts) + " LIMIT 1"
-        
+        # Probe each node type individually (stop at first match)
+        node_type = None
+        for nt in NODE_TYPES:
+            try:
+                rows = self._execute(
+                    f"MATCH (n:{nt} {{id: '{nid_escaped}'}}) RETURN n.id LIMIT 1"
+                )
+                if rows and rows[0]:
+                    node_type = nt
+                    break
+            except Exception:
+                continue
+
+        if node_type is None:
+            return None
+
+        label = node_id
+        path = ""
+
+        # Fetch display label
         try:
-            rows = self._execute(union_query)
-            if not rows:
-                return None
-            node_type = str(rows[0][0])
-
-            label = node_id
-            path = ""
-
-            # Fetch label
             if node_type == "File":
                 label_rows = self._execute(
                     f"MATCH (n:File {{id: '{nid_escaped}'}}) RETURN n.name, n.path LIMIT 1"
@@ -350,12 +356,12 @@ class BoundedGraphTraversal:
                 )
                 if label_rows and label_rows[0][0]:
                     label = str(label_rows[0][0])
-
-            entry = NodeCacheEntry(type=node_type, label=label, path=path)
-            self._node_cache[node_id] = entry
-            return entry
         except Exception:
-            return None
+            pass
+
+        entry = NodeCacheEntry(type=node_type, label=label, path=path)
+        self._node_cache[node_id] = entry
+        return entry
 
     def _get_node_type(self, node_id: str) -> Optional[str]:
         """Determine the type of a node (uses cache)."""
@@ -487,13 +493,13 @@ class BoundedGraphTraversal:
                         rows = self._execute(
                             f"MATCH (a {{id: '{self._escape(current_id)}'}})"
                             f"-[r:{edge_type}]->(b) "
-                            f"RETURN b.id, {self._get_type_label_for_query('b')}, labels(b) "
-                            f"LIMIT 50"
+                            f"RETURN b.id LIMIT 50"
                         )
                         for row in rows:
                             neighbor_id = str(row[0])
-                            neighbor_label = str(row[1]) if len(row) > 1 and row[1] else neighbor_id
-                            neighbor_type = str(row[2][0]) if len(row) > 2 and row[2] else "Unknown"
+                            info = self._resolve_node_info(neighbor_id)
+                            neighbor_type = info.type if info else "Unknown"
+                            neighbor_label = info.label if info else neighbor_id
                             neighbor_batches.append((neighbor_id, neighbor_type, neighbor_label, edge_type))
                     except Exception:
                         pass
@@ -504,13 +510,13 @@ class BoundedGraphTraversal:
                     try:
                         rows = self._execute(
                             f"MATCH (a)-[r:{edge_type}]->(b {{id: '{self._escape(current_id)}'}}) "
-                            f"RETURN a.id, {self._get_type_label_for_query('a')}, labels(a) "
-                            f"LIMIT 50"
+                            f"RETURN a.id LIMIT 50"
                         )
                         for row in rows:
                             neighbor_id = str(row[0])
-                            neighbor_label = str(row[1]) if len(row) > 1 and row[1] else neighbor_id
-                            neighbor_type = str(row[2][0]) if len(row) > 2 and row[2] else "Unknown"
+                            info = self._resolve_node_info(neighbor_id)
+                            neighbor_type = info.type if info else "Unknown"
+                            neighbor_label = info.label if info else neighbor_id
                             neighbor_batches.append(
                                 (neighbor_id, neighbor_type, neighbor_label, f"REV_{edge_type}")
                             )
@@ -575,6 +581,17 @@ class BoundedGraphTraversal:
 
             if result.truncated:
                 break
+
+        # Sync stats into the TraversalStats object
+        result.stats.total_nodes_visited = result.visited_count
+        result.stats.total_edges_traversed = len(result.edges)
+        result.stats.total_paths_recorded = len(result.paths)
+        result.stats.truncated = result.truncated
+        result.stats.max_depth_reached = result.max_depth_reached
+        for n in result.nodes:
+            result.stats.nodes_by_type[n.type] = result.stats.nodes_by_type.get(n.type, 0) + 1
+        for e in result.edges:
+            result.stats.edges_by_type[e.label] = result.stats.edges_by_type.get(e.label, 0) + 1
 
         return result
 

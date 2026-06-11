@@ -1,0 +1,415 @@
+{
+  "project_root": "F:\\Script-Projects\\ais-rts\\tests\\fixtures\\sample_project_basic",
+  "classification_count": 13,
+  "classifications": [
+    {
+      "classification_id": "cc0b23e542411b33",
+      "file_id": "a3046da0d15a27e8",
+      "path": ".env.example",
+      "extension": ".example",
+      "file_type": "config",
+      "confidence": 0.98,
+      "matched_rule": "(^|.*/)\\.env(\\..*)?$",
+      "matched_rule_type": "name",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".example"
+        },
+        {
+          "signal": "filename",
+          "value": ".env.example"
+        },
+        {
+          "signal": "classified_as",
+          "value": "config"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)\\.env(\\..*)?$",
+          "rule_type": "name"
+        }
+      ]
+    },
+    {
+      "classification_id": "3d665b6f15636195",
+      "file_id": "4d7c51b1efe9043e",
+      "path": "requirements.txt",
+      "extension": ".txt",
+      "file_type": "config",
+      "confidence": 0.9,
+      "matched_rule": "(^|.*/)requirements.*\\.txt$",
+      "matched_rule_type": "name",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".txt"
+        },
+        {
+          "signal": "filename",
+          "value": "requirements.txt"
+        },
+        {
+          "signal": "classified_as",
+          "value": "config"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)requirements.*\\.txt$",
+          "rule_type": "name"
+        }
+      ]
+    },
+    {
+      "classification_id": "b5205c4a25f38151",
+      "file_id": "be5b1caf241bcd1e",
+      "path": "app/config.py",
+      "extension": ".py",
+      "file_type": "config",
+      "confidence": 0.98,
+      "matched_rule": "(^|.*/)(config|settings|conf|constants|env|environment).*\\.py$",
+      "matched_rule_type": "name",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "config.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "config"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)(config|settings|conf|constants|env|environment).*\\.py$",
+          "rule_type": "name"
+        }
+      ]
+    },
+    {
+      "classification_id": "6b86022fd3f59b22",
+      "file_id": "727290d1242cb545",
+      "path": "app/main.py",
+      "extension": ".py",
+      "file_type": "cli",
+      "confidence": 0.8,
+      "matched_rule": "(^|.*/)main\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "main.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "cli"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)main\\.py$",
+          "rule_type": "path"
+        }
+      ]
+    },
+    {
+      "classification_id": "74309793bf30cccf",
+      "file_id": "53a33d32b36c4fae",
+      "path": "app/__init__.py",
+      "extension": ".py",
+      "file_type": "service",
+      "confidence": 0.78,
+      "matched_rule": "(^|.*/)app/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "__init__.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "service"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)app/.*\\.py$",
+          "rule_type": "path"
+        }
+      ]
+    },
+    {
+      "classification_id": "0026377095b456f4",
+      "file_id": "3cc4430a51c880d6",
+      "path": "app/models/user.py",
+      "extension": ".py",
+      "file_type": "model",
+      "confidence": 0.97,
+      "matched_rule": "(^|.*/)models?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "user.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "model"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)models?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "models"
+        }
+      ]
+    },
+    {
+      "classification_id": "20f5f03bdb395cbf",
+      "file_id": "f9c7e50b16823d89",
+      "path": "app/models/__init__.py",
+      "extension": ".py",
+      "file_type": "model",
+      "confidence": 0.97,
+      "matched_rule": "(^|.*/)models?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "__init__.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "model"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)models?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "models"
+        }
+      ]
+    },
+    {
+      "classification_id": "c5d0f805cdd59f61",
+      "file_id": "6461cddc98bf638c",
+      "path": "app/routes/auth.py",
+      "extension": ".py",
+      "file_type": "route",
+      "confidence": 0.98,
+      "matched_rule": "(^|.*/)routes?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "auth.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "route"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)routes?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "routes"
+        }
+      ]
+    },
+    {
+      "classification_id": "839551de3a01e93b",
+      "file_id": "0313f5bb49397f09",
+      "path": "app/routes/users.py",
+      "extension": ".py",
+      "file_type": "route",
+      "confidence": 0.98,
+      "matched_rule": "(^|.*/)routes?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "users.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "route"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)routes?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "routes"
+        }
+      ]
+    },
+    {
+      "classification_id": "c9001c13297bd983",
+      "file_id": "46e89519f8347877",
+      "path": "app/routes/__init__.py",
+      "extension": ".py",
+      "file_type": "route",
+      "confidence": 0.98,
+      "matched_rule": "(^|.*/)routes?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "__init__.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "route"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)routes?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "routes"
+        }
+      ]
+    },
+    {
+      "classification_id": "5fecf4f8d80a8802",
+      "file_id": "e0bd25ce35c31b60",
+      "path": "app/services/auth_service.py",
+      "extension": ".py",
+      "file_type": "service",
+      "confidence": 0.96,
+      "matched_rule": "(^|.*/)services?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "auth_service.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "service"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)services?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "services"
+        }
+      ]
+    },
+    {
+      "classification_id": "117962e67b672135",
+      "file_id": "6b00064a82034f19",
+      "path": "app/services/user_service.py",
+      "extension": ".py",
+      "file_type": "service",
+      "confidence": 0.96,
+      "matched_rule": "(^|.*/)services?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "user_service.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "service"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)services?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "services"
+        }
+      ]
+    },
+    {
+      "classification_id": "b5e316b9e03d7f9d",
+      "file_id": "784bad41d5bf3b59",
+      "path": "app/services/__init__.py",
+      "extension": ".py",
+      "file_type": "service",
+      "confidence": 0.96,
+      "matched_rule": "(^|.*/)services?/.*\\.py$",
+      "matched_rule_type": "path",
+      "signals": [
+        {
+          "signal": "extension",
+          "value": ".py"
+        },
+        {
+          "signal": "filename",
+          "value": "__init__.py"
+        },
+        {
+          "signal": "classified_as",
+          "value": "service"
+        },
+        {
+          "signal": "matched_rule",
+          "value": "(^|.*/)services?/.*\\.py$",
+          "rule_type": "path"
+        },
+        {
+          "signal": "directory_keyword",
+          "value": "services"
+        }
+      ]
+    }
+  ]
+}

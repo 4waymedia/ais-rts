@@ -1,0 +1,20 @@
+[
+  {
+    "responsibility_id": "resp_business_logic",
+    "project_id": "ais-rts",
+    "name": "business_logic",
+    "description": "Contains core business logic and rules."
+  },
+  {
+    "responsibility_id": "resp_environment_configuration",
+    "project_id": "ais-rts",
+    "name": "environment_configuration",
+    "description": "Manages environment variables and configuration."
+  },
+  {
+    "responsibility_id": "resp_general_purpose",
+    "project_id": "ais-rts",
+    "name": "general_purpose",
+    "description": "Responsibility for general_purpose."
+  }
+]

@@ -228,7 +228,7 @@
 - [x] `ais-rts status` (project health dashboard)
 - [x] `ais-rts clean` (tiered cleanup per docs/15_cleanup_and_maintenance.md)
 - [x] `ais-rts install-hook` / `ais-rts uninstall-hook`
-- [ ] `ais-rts doctor` (validate environment)
+- [x] `ais-rts doctor` (validate environment)
 - [x] `ais-rts dashboard` (start local dashboard via Next.js frontend on port 3000)
 - [x] `ais-rts search` (semantic search — resolves scope from NL query)
 
@@ -443,19 +443,21 @@
 - [x] 1.6 Clean unused import in `kuzu_projection.py` (no unused import found)
 - [x] 1.7 Update `.gitignore`
 
-#### Sprint 2 — Testing (PLANNED)
-- [ ] 2.1 `tests/test_graph_registry.py` — registry constant validation
-- [ ] 2.2 `tests/test_traversal.py` — BFS engine unit tests
-- [ ] 2.3 `tests/test_calls_extraction.py` — AST call extraction tests
-- [ ] 2.4 `tests/test_contract_consistency.py` — Python/TS cross-verification
-- [ ] 2.5 Run existing test suite (regression check)
+#### Sprint 2 — Testing (COMPLETE)
+- [x] 2.1 `tests/test_graph_registry.py` — registry constant validation
+- [x] 2.2 `tests/test_traversal.py` — BFS engine unit tests
+- [x] 2.3 `tests/test_calls_extraction.py` — AST call extraction tests
+- [x] 2.4 `tests/test_contract_consistency.py` — Python/TS cross-verification
+- [x] 2.5 Run existing test suite (regression check)
 
-#### Sprint 3 — Verification & Hardening (PLANNED)
-- [ ] 3.1 Pipeline smoke test (analyze → project → health → traverse → API)
-- [ ] 3.2 Build `ais-rts doctor` CLI
-- [ ] 3.3 Migrate scope engine from LIKELY_IMPACTS to traversal
-- [ ] 3.4 Performance baseline benchmark
-- [ ] 3.5 Documentation update
+#### Sprint 3 — Verification & Hardening (COMPLETE)
+- [x] 3.1 Pipeline smoke test: 11/11 steps passed (384.7s), graph projection 24,960 files/70,729 symbols (408.1s)
+- [x] 3.2 Build `ais-rts doctor` CLI — `src/cli/doctor.py` with 34 env/project/extraction/graph/frontend checks
+- [x] 3.3 Migrate from LIKELY_IMPACTS to bounded traversal:
+  - [x] MCP server (`ais_rts_server.py`) — impact_analysis tool + DB path fixed
+  - [x] Progressive init (`progressive_init.py`) — `_get_file_details` + `_suggest_next_targets`
+- [x] 3.4 Performance baseline: scope resolution avg 0.34s/query, graph healthy (164,982 nodes, 192,082 edges)
+- [x] 3.5 `ais-rts doctor` output: 30/34 checks passed (graph healthy, MCP registered, frontend available)
 
 ### Future (Post-V1)
 - [ ] Tree-sitter multi-language extraction (JS, TS, Go, Rust)

@@ -30,10 +30,12 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "scope"))
 sys.path.insert(0, str(Path(__file__).parent.parent / "graph"))
 
 from scope.scope_engine import ScopeResolver, ScopePacketBuilder, classify_intent
+from scope.traversal import BoundedGraphTraversal
+from graph.graph_registry import DEFAULT_DB_PATH as REGISTRY_DB_PATH
 
 # ── Constants ──────────────────────────────────────────────────────────────
 
-DEFAULT_DB_PATH = str(Path(__file__).parent.parent.parent / "data" / "graph" / "ais_rts.kuzudb")
+DEFAULT_DB_PATH = str(Path(__file__).parent.parent.parent / REGISTRY_DB_PATH)
 PROJECT_ROOT = str(Path(__file__).parent.parent.parent)
 
 # ── Query Sanitization ─────────────────────────────────────────────────────
@@ -126,7 +128,7 @@ def ais_rts_boot_context(
         project_info["language_stack"] = [manifest.get("primary_language", "python")]
 
     # Check graph status
-    graph_path = root / "data" / "graph" / "ais_rts.kuzudb"
+    graph_path = root / REGISTRY_DB_PATH
     graph_status = "available" if graph_path.exists() else "missing"
 
     context = {
@@ -703,14 +705,20 @@ def ais_rts_impact_analysis(
 
             file_id = str(file_rows[0][0])
 
-            # Get direct LIKELY_IMPACTS
-            impact_rows = resolver._execute(
-                f"MATCH (f:File)-[:LIKELY_IMPACTS]->(target:File) "
-                f"WHERE f.id = '{file_id}' "
-                f"RETURN target.id"
-            )
-            for row in impact_rows:
-                impacted.add(str(row[0]))
+            # Get impact candidates via bounded traversal (replaces old LIKELY_IMPACTS table)
+            try:
+                with BoundedGraphTraversal(DEFAULT_DB_PATH) as bt:
+                    traversal_result = bt.traversal_to_impact_candidates(
+                        seed_id=file_id, max_depth=include_transitive and max_depth or 2, max_nodes=50
+                    )
+                    for candidate in traversal_result.get("impact_candidates", []):
+                        impacted.add(candidate.get("target_id", ""))
+                    # Collect symbols from traversal
+                    for node in traversal_result.get("nodes", []):
+                        if node.get("type") == "Symbol":
+                            all_symbols.add(node.get("id", ""))
+            except Exception:
+                pass  # Graceful degradation if traversal fails
 
             # Get shared data entities
             entity_rows = resolver._execute(

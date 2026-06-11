@@ -22,21 +22,41 @@ class FileDiscoveryExtractor:
         relative_path = path.relative_to(self.project_root)
         return hashlib.sha256(str(relative_path).encode("utf-8")).hexdigest()[:16]
 
-    def _get_file_hash(self, filepath: Path) -> str:
-        """Generates a SHA-256 hash of the file content."""
+    def _get_file_stats(self, filepath: Path) -> Tuple[str, int]:
+        """Reads file once, computes SHA-256 hash and line count in a single pass.
+        
+        Returns (hash_hex, line_count). For non-text files, skips line counting.
+        """
         hasher = hashlib.sha256()
-        with open(filepath, "rb") as f:
-            for chunk in iter(lambda: f.read(4096), b""):
-                hasher.update(chunk)
-        return hasher.hexdigest()
-
-    def _get_line_count(self, filepath: Path) -> int:
-        """Counts the number of lines in a file."""
+        line_count = 0
+        is_text = filepath.suffix in {".py", ".js", ".ts", ".tsx", ".jsx", ".json", ".yaml", ".yml",
+                                       ".md", ".txt", ".rst", ".cfg", ".toml", ".ini", ".html",
+                                       ".css", ".scss", ".less", ".sh", ".bat", ".ps1", ".xml",
+                                       ".sql", ".graphql", ".proto", ".env", ".gitignore", ".yml"}
         try:
-            with open(filepath, "r", encoding="utf-8", errors="replace") as f:
-                return sum(1 for _ in f)
-        except Exception:
-            return 0
+            with open(filepath, "rb") as f:
+                # Read first 8KB to determine if binary
+                first_chunk = f.read(8192)
+                hasher.update(first_chunk)
+                
+                # Detect binary: if null byte in first chunk, skip line counting
+                if is_text and b"\x00" not in first_chunk:
+                    line_count = first_chunk.count(b"\n")
+                
+                # Read remainder
+                for chunk in iter(lambda: f.read(65536), b""):
+                    hasher.update(chunk)
+                    if is_text:
+                        line_count += chunk.count(b"\n")
+                        
+                # If file doesn't end with newline, still counts as one line
+                if is_text and first_chunk and not first_chunk.endswith(b"\n"):
+                    line_count += 1
+                    
+        except (OSError, PermissionError):
+            pass  # Return empty hash and line_count=0 for unreadable files
+            
+        return hasher.hexdigest(), line_count
 
     def _is_excluded(self, path: Path) -> bool:
         """Checks if a path is in the excluded list."""
@@ -86,14 +106,15 @@ class FileDiscoveryExtractor:
 
                     try:
                         stats = file_path.stat()
+                        file_hash, line_count = self._get_file_stats(file_path)
                         self.files.append({
                             "file_id": self._generate_id(file_path),
                             "path": str(file_path.relative_to(self.project_root)),
                             "name": file,
                             "extension": file_path.suffix,
                             "size_bytes": stats.st_size,
-                            "line_count": self._get_line_count(file_path),
-                            "hash": self._get_file_hash(file_path)
+                            "line_count": line_count,
+                            "hash": file_hash
                         })
                         total_files += 1
                         if file_path.suffix == ".py":

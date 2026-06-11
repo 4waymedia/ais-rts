@@ -19,6 +19,7 @@ from typing import Any, Dict, List, Optional, Set
 
 import kuzu
 
+sys.path.insert(0, str(Path(__file__).parent))  # for traversal.py
 sys.path.insert(0, str(Path(__file__).parent.parent / "graph"))
 
 from graph_registry import DEFAULT_DB_PATH

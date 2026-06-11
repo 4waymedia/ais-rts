@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+src/**/__pycache__/
 
 # Virtual environments
 venv/
@@ -27,6 +28,10 @@ data/extracted/
 data/semantic/
 data/derived/
 data/validation/
+data/tracking/
+
+# AIS-RTS workspace (generated at runtime)
+.ais-rts/
 
 # Test artifacts
 .pytest_cache/

@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "graph"))
 sys.path.insert(0, str(Path(__file__).parent.parent / "scope"))
 
 from scope_engine import classify_intent
+from traversal import BoundedGraphTraversal
 
 
 # ── Priority Ranking Constants ──────────────────────────────────────────────
@@ -391,11 +392,17 @@ class ProgressiveInitEngine:
         )
         result["endpoint_ids"] = [str(row[0]) for row in rows if row]
 
-        # Likely impacts
-        rows = self._execute(
-            f"MATCH (f:File)-[:LIKELY_IMPACTS]->(target:File) WHERE f.id = '{file_id}' RETURN target.id"
-        )
-        result["likely_impacts"] = [str(row[0]) for row in rows if row]
+        # Impact candidates via bounded traversal (replaces old LIKELY_IMPACTS table)
+        try:
+            with BoundedGraphTraversal(str(self.db_path)) as bt:
+                traversal_result = bt.traversal_to_impact_candidates(
+                    seed_id=file_id, max_depth=2, max_nodes=30
+                )
+                result["likely_impacts"] = [
+                    c.get("target_id", "") for c in traversal_result.get("impact_candidates", [])
+                ]
+        except Exception:
+            result["likely_impacts"] = []
 
         # Features
         rows = self._execute(
@@ -469,19 +476,23 @@ class ProgressiveInitEngine:
         """
         suggestions: List[Dict[str, str]] = []
 
-        # Get likely impacts of the seed file (these are highest priority)
-        impacts = self._execute(
-            f"MATCH (f:File)-[:LIKELY_IMPACTS]->(target:File) WHERE f.id = '{seed_id}' RETURN target.id"
-        )
-        for row in impacts:
-            target_id = str(row[0])
-            if target_id not in explored_ids:
-                suggestions.append({
-                    "target_type": "file",
-                    "target_id": target_id,
-                    "priority": PRIORITY_HIGH,
-                    "reason": "Likely impacted by changes to this file",
-                })
+        # Get impact candidates via bounded traversal (replaces old LIKELY_IMPACTS table)
+        try:
+            with BoundedGraphTraversal(str(self.db_path)) as bt:
+                traversal_result = bt.traversal_to_impact_candidates(
+                    seed_id=seed_id, max_depth=2, max_nodes=30
+                )
+                for candidate in traversal_result.get("impact_candidates", []):
+                    target_id = candidate.get("target_id", "")
+                    if target_id and target_id not in explored_ids:
+                        suggestions.append({
+                            "target_type": "file",
+                            "target_id": target_id,
+                            "priority": PRIORITY_HIGH,
+                            "reason": f"Likely impacted via {candidate.get('edge_count', 0)} edges",
+                        })
+        except Exception:
+            pass
 
         # Get files that share features
         seed_details = self._get_file_details(seed_id)

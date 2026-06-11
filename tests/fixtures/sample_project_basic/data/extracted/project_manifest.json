@@ -1,16 +1,11 @@
 {
-  "project_name": "ais-rts",
+  "project_name": "test",
   "root_path": "F:\\Script-Projects\\ais-rts\\tests\\fixtures\\sample_project_basic",
   "primary_language": "python",
   "included_paths": [
     "."
   ],
-  "excluded_paths": [
-    "venv",
-    ".git",
-    "__pycache__",
-    "data"
-  ],
-  "scan_timestamp": "2026-05-24T20:32:14.320938+00:00",
+  "excluded_paths": [],
+  "scan_timestamp": "2026-06-05T18:25:21.929146+00:00",
   "scan_version": "1.0.0"
 }

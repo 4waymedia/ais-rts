@@ -496,6 +496,13 @@ def cmd_projects(args):
             print(f"     {p['project_root']}")
 
 
+def cmd_doctor(args):
+    """Run environment validation and diagnose issues."""
+    from src.cli.doctor import run_doctor
+    root = Path(args.project_root).resolve() if args.project_root else PROJECT_ROOT
+    run_doctor(project_root=root, fix=args.fix, json_output=args.json)
+
+
 def cmd_uninstall(args):
     """Uninstall AIS-RTS from the current project."""
     project_root = Path(args.project_root or ".").resolve()
@@ -660,6 +667,13 @@ def main():
     p_update.add_argument("name", help="Project name to update")
     p_update_all = test_sub.add_parser("update-all", help="Update all test projects")
     p_test_proj.set_defaults(func=cmd_test_projects)
+
+    # doctor
+    p_doctor = subparsers.add_parser("doctor", help="Validate environment and diagnose issues")
+    p_doctor.add_argument("--project-root", "-p", default=None, help="Project root directory")
+    p_doctor.add_argument("--fix", action="store_true", help="Attempt to fix fixable issues")
+    p_doctor.add_argument("--json", action="store_true", help="Output as JSON")
+    p_doctor.set_defaults(func=cmd_doctor)
 
     # projects
     p_projects = subparsers.add_parser("projects", help="List or register projects")
